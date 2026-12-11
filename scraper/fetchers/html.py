@@ -2,6 +2,7 @@
 
 sources.yaml fields:
   list_url     page that lists announcements (default: url)
+  list_urls    several such pages (same item selector); used instead of list_url
   item         CSS selector for each item: an <a>, or a container holding one
   title_strip  optional regex removed from the title (e.g. a leading date/category)
   include / exclude  optional regex filters on the item text
@@ -22,11 +23,15 @@ def fetch(source: dict, http: Http) -> list[RawItem]:
     selector = source.get("item")
     if not selector:
         raise ValueError("method=html 需要 item（CSS selector）欄位")
-    list_url = source.get("list_url") or source["url"]
-    resp = http.get(list_url)
-    soup = BeautifulSoup(resp.text, "lxml")
-
+    pages = source.get("list_urls") or [source.get("list_url") or source["url"]]
     by_url: dict[str, RawItem] = {}
+    for page in pages:
+        _collect(http.get(page), selector, source, by_url)
+    return list(by_url.values())[: int(source.get("max_items", 60))]
+
+
+def _collect(resp, selector: str, source: dict, by_url: dict[str, RawItem]) -> None:
+    soup = BeautifulSoup(resp.text, "lxml")
     for node in soup.select(selector):
         a = node if node.name == "a" else node.find("a", href=True)
         if a is None or not a.get("href") or a["href"].startswith(("javascript:", "#", "mailto:")):
@@ -45,4 +50,3 @@ def fetch(source: dict, http: Http) -> list[RawItem]:
         if prev is None or len(title) > len(prev.title):
             by_url[url] = RawItem(source_id=source["id"], title=title, url=url,
                                   date=date or (prev.date if prev else ""))
-    return list(by_url.values())[: int(source.get("max_items", 60))]

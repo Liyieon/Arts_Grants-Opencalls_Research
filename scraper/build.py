@@ -118,6 +118,8 @@ def run(fetch: bool, max_fetch: int) -> int:
                     print(f"  詳情頁失敗 {source['id']}: {raw['title'][:40]} — {err}")
                 text_hash = sha(f"{raw['title']}\n{text}")
                 rule = rule_record(raw, text, source, today)
+                if source.get("trust_relevance"):   # list is already a curated open-call category
+                    rule["relevant"] = True
                 rec, enriched = merge_ai(rule, load_json(AI / f"{key}.json", None), text_hash)
 
                 if not enriched:

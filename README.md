@@ -39,11 +39,22 @@ py -m venv .venv
 | method | 用途 | 必填欄位 |
 |---|---|---|
 | `rss` | RSS / Atom | `feed` |
-| `html` | 一般列表頁 | `item`（CSS selector），可加 `list_url`、`title_strip`、`include`、`exclude` |
+| `html` | 一般列表頁 | `item`（CSS selector），可加 `list_url` 或 `list_urls`（多頁）、`title_strip`、`include`、`exclude`、`trust_relevance` |
 | `moc_api` | 文化部獎補助資訊網專用 | — |
 | `manual` | 不自動抓（如 Cloudflare 擋機器人），走提交表單 | — |
 
 新增來源：在 `sources.yaml` 填好 `list_url` 與 `item`，先用 `--dry-run --source <id>` 看結果，確認後把 `verified` 改成 `true`。
+
+### 來源現況（2026-12-11 實測）
+
+| 狀態 | 來源 |
+|---|---|
+| 自動抓取 | 國藝會、臺北市文化局（最新消息＋轉知訊息）、C-LAB（徵件公告）、北美館（首頁消息）、國美館（公告）、Ars Electronica、transmediale、e-flux、ArtConnect、Eyebeam、TransArtists |
+| 暫停：robots.txt 禁止 | 文化部獎補助資訊網（2026-12-11 起 robots.txt 改為禁止所有爬蟲；已收錄項目保留到截止或 8 週） |
+| 人工提交 | 文策院、Rhizome（Cloudflare 擋）、高美館（JavaScript 載入）、數位藝術基金會（robots 禁止，相關網站 RSS 疑遭入侵）、Creative Capital、Lumen Prize（每年一次，無列表） |
+| 停用 | STRP（已停辦） |
+
+抓到 0 筆不代表壞掉：北美館、transmediale、e-flux 只留標題含徵件字樣的項目，當週沒有就是 0。
 
 ## 整理與變更偵測（第三階段）
 

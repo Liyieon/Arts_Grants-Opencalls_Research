@@ -81,6 +81,7 @@ def run(selected: list[str], dry_run: bool) -> int:
             need = REQUIRED.get(method)
             if fetch is None or (need and not src.get(need)):
                 row["note"] = row["note"] or ("人工提交" if method == "manual" else "待設定抓取規則")
+                row.update(last_ok=None, item_count=None, page_hash=None)   # not scraped: no stale "OK"
                 print(f"- {sid:18} 略過（{row['note']}）")
                 rows.append(row)
                 continue

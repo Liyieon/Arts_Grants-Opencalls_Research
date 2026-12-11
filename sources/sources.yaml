@@ -14,6 +14,8 @@
 #   note      顯示在來源頁的說明
 #   default_tags  該來源預設帶入的標籤
 #   verified  網址與抓取方式是否已實測（第二階段逐一確認後改 true）
+#   list_urls 多個列表頁（共用 item selector），取代 list_url
+#   trust_relevance  true 表示列表本身就是徵件分類，規則層一律視為相關
 
 sources:
   # ── 台灣：政府 / 法人 ──
@@ -44,28 +46,38 @@ sources:
     category: gov
     region: 台灣
     url: https://taicca.tw
-    method: html
+    method: manual
+    note: 網站有 Cloudflare 機器人阻擋（回 403），不自動抓取；文策院補助多數也會出現在文化部獎補助資訊網。其他消息請用提交表單
     default_tags: [補助]
-    verified: false
-
+    verified: true           # 2026-12-11 實測 403
   - id: taipei-culture
     name: 臺北市政府文化局
     category: gov
     region: 台灣
     url: https://culture.gov.taipei
     method: html
+    list_urls:
+      - https://culture.gov.taipei/News.aspx?n=63F36AA6E434AD08&sms=78D644F2755ACCAA   # 最新消息
+      - https://culture.gov.taipei/News.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428   # 轉知訊息
+    item: td.CCMS_jGridView_td_Class_1 a
+    title_strip: '^【轉知】\s*'
+    include: '徵件|徵選|甄選|徵求|徵稿|補助|駐村|駐館|獎助|計畫申請|open ?call'
+    exclude: '結果|名單|揭曉|得獎|入選|評審|成果|說明會紀錄|詐騙|採購|招標|標案|徵才|職缺|面試|志工|失物|拾得|休館|閉館|開館'
     default_tags: [補助]
-    verified: false
-
+    verified: true           # 2026-12-11 實測
   - id: clab
     name: 臺灣當代文化實驗場 C-LAB
     category: institution
     region: 台灣
     url: https://clab.org.tw
     method: html
+    list_url: https://clab.org.tw/news?category=open-calls&page=1
+    item: div.NewsTileItem a
+    title_strip: '\s*徵件公告\s*\d{4}/\d{1,2}/\d{1,2}\s*$'
+    exclude: '結果|名單|揭曉|入選|獲選|評審'
+    trust_relevance: true    # 「徵件公告」分類本身就是徵件，不用再判斷相關性（AI 校對仍可改判）
     default_tags: [科技藝術]
-    verified: false
-
+    verified: true           # 2026-12-11 實測（徵件公告分類）
   # ── 台灣：館方 / 機構 ──
   - id: tfam
     name: 臺北市立美術館
@@ -73,35 +85,43 @@ sources:
     region: 台灣
     url: https://www.tfam.museum
     method: html
+    list_url: https://www.tfam.museum/index.aspx?ddlLang=zh-tw   # 最新消息列表頁由 JS 載入，首頁的消息區塊是靜態的
+    item: a[href*="News_page.aspx"]
+    title_strip: '^\d{4}/\d{1,2}/\d{1,2}\s*\S+公告\s*|^\d{4}/\d{1,2}/\d{1,2}\s*\S+\s*'
+    include: '徵件|徵選|甄選|徵求|徵稿|補助|駐村|駐館|獎助|計畫申請|open ?call|X-site|Net\.Open'
+    exclude: '結果|名單|揭曉|得獎|入選|評審|成果|說明會紀錄|詐騙|採購|招標|標案|徵才|職缺|面試|志工|失物|拾得|休館|閉館|開館'
     default_tags: []
-    verified: false
-
+    verified: true           # 2026-12-11 實測；首頁只列最近幾則
   - id: ntmofa
     name: 國立臺灣美術館
     category: museum
     region: 台灣
     url: https://www.ntmofa.gov.tw
     method: html
+    list_url: https://www.ntmofa.gov.tw/News.aspx?n=1383&sms=11440   # 公告
+    item: td.CCMS_jGridView_td_Class_1 a
+    include: '徵件|徵選|甄選|徵求|徵稿|補助|駐村|駐館|獎助|計畫申請|open ?call|雙年展|典藏'
+    exclude: '結果|名單|揭曉|得獎|入選|評審|成果|說明會紀錄|詐騙|採購|招標|標案|徵才|職缺|面試|志工|失物|拾得|休館|閉館|開館'
     default_tags: []
-    verified: false
-
+    verified: true           # 2026-12-11 實測；「展覽徵件」頁只有圖片連結，改抓公告
   - id: kmfa
     name: 高雄市立美術館
     category: museum
     region: 台灣
     url: https://www.kmfa.gov.tw
-    method: html
+    method: manual
+    note: 網站內容由 JavaScript 載入，靜態抓取拿不到列表；請用提交表單
     default_tags: []
-    verified: false
-
+    verified: true           # 2026-12-11 實測
   - id: daf
     name: 數位藝術基金會
     category: institution
     region: 台灣
-    url: ""   # 待確認官網網址
-    method: html
+    url: https://dac.tw
+    method: manual
+    note: 數位藝術基金會官網 robots.txt 禁止抓取；其台灣數位藝術中心網站 RSS 目前全是賭場垃圾文（疑似被入侵），不自動抓取。請用提交表單
     default_tags: [新媒體]
-    verified: false
+    verified: true           # 2026-12-11 實測
 
   # ── 國際 ──
   - id: ars-electronica
@@ -121,19 +141,25 @@ sources:
     region: 歐洲
     url: https://transmediale.de
     method: html
+    list_url: https://transmediale.de/en/news
+    item: ul.list li.item a.item
+    title_strip: '^/\S+\s+\d{1,2}\.\d{1,2}\.\d{4}\s*'
+    include: 'open call|call for|residen|apply|application|fellowship'
+    exclude: 'volunteer|announcing|participants|accreditation|residents\b'
     default_tags: [新媒體]
-    verified: false
-
+    verified: true           # 2026-12-11 實測
   - id: e-flux
     name: e-flux announcements
     category: platform
     region: 全球/線上
     url: https://www.e-flux.com/announcements/
-    method: rss
-    feed: ""   # /rss/announcements 回 404，待找正確 RSS 網址
+    method: html
+    list_url: https://www.e-flux.com/announcements/
+    item: div.featured-projects__cell-title a
+    include: 'open call|call for|residenc|grant|award|prize|fellowship|competition|application|apply'
     default_tags: []
-    verified: false
-
+    note: 沒有公開 RSS；首頁公告多為展覽，只留標題含徵件字樣的項目
+    verified: true           # 2026-12-11 實測
   - id: rhizome
     name: Rhizome
     category: institution
@@ -160,38 +186,44 @@ sources:
     name: Creative Capital
     category: institution
     region: 北美
-    url: https://creative-capital.org
-    method: html
+    url: https://creative-capital.org/creative-capital-award/
+    method: manual
+    note: 每年開放一次申請，官網沒有公告列表；開放時請用提交表單
     default_tags: [補助]
-    verified: false
-
+    verified: true
   - id: lumen-prize
     name: Lumen Prize
     category: institution
     region: 全球/線上
-    url: https://www.lumenprize.com
-    method: html
+    url: https://lumenprize.org
+    method: manual
+    note: 每年開放一次報名，官網沒有公告列表；開放時請用提交表單
     default_tags: [獎項, 科技藝術]
-    verified: false
-
+    verified: true
   - id: eyebeam
     name: Eyebeam
     category: institution
     region: 北美
-    url: https://www.eyebeam.org
+    url: https://eyebeam.org
     method: html
+    list_urls:
+      - https://eyebeam.org/
+      - https://eyebeam.org/news
+    item: a[href*="/articles/"]
+    title_strip: '^Open Call\s+Applications (?:open|close)\s+\w+ \d{1,2}, \d{4}\s*'
+    include: 'open call|call for|residenc|application|apply|fellowship|grant'
+    exclude: 'archive'
     default_tags: [科技藝術]
-    verified: false
-
+    verified: true           # 2026-12-11 實測
   - id: strp
     name: STRP
     category: institution
     region: 歐洲
     url: https://strp.nl
-    method: html
+    method: manual
+    note: STRP 已於 2026 年宣布停辦（官網公告），不再抓取
     default_tags: [科技藝術]
-    verified: false
-
+    verified: true
   - id: transartists
     name: TransArtists（駐村資料庫）
     category: platform

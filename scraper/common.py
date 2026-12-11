@@ -102,6 +102,8 @@ _DATE_PATTERNS = [
     (re.compile(r"(20\d{2})[/.\-](\d{1,2})[/.\-](\d{1,2})"), lambda m: (int(m[1]), int(m[2]), int(m[3]))),
     # 民國年 e.g. 115/12/11
     (re.compile(r"\b(1\d{2})[/.\-](\d{1,2})[/.\-](\d{1,2})\b"), lambda m: (int(m[1]) + 1911, int(m[2]), int(m[3]))),
+    # European day.month.year, e.g. 07.12.2026
+    (re.compile(r"\b(\d{1,2})\.(\d{1,2})\.(20\d{2})\b"), lambda m: (int(m[3]), int(m[2]), int(m[1]))),
 ]
 
 
