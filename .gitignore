@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.claude/
+Arts_Grants&Opencalls_Research/
+_site/

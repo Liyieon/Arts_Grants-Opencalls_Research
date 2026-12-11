@@ -1,0 +1,222 @@
+# 消息來源清單（人工維護）
+# 欄位：
+#   id        唯一代號（英數小寫）
+#   name      顯示名稱
+#   category  gov 政府/法人 | institution 藝術/設計機構 | museum 館方 | platform 徵件平台 | social 社群
+#   region    台灣 | 亞洲 | 歐洲 | 北美 | 全球/線上
+#   url       列表頁或首頁
+#   method    rss | html | moc_api | instagram | manual
+#   feed      method=rss 時的 RSS 網址
+#   list_url  method=html 時的公告列表頁（預設用 url）
+#   item      method=html 時，每個項目的 CSS selector（<a> 或包含 <a> 的容器）
+#   title_strip  從標題移除的 regex（例如開頭日期）
+#   include / exclude  以 regex 篩選項目文字
+#   note      顯示在來源頁的說明
+#   default_tags  該來源預設帶入的標籤
+#   verified  網址與抓取方式是否已實測（第二階段逐一確認後改 true）
+
+sources:
+  # ── 台灣：政府 / 法人 ──
+  - id: moc-grants
+    name: 文化部獎補助資訊網
+    category: gov
+    region: 台灣
+    url: https://grants.moc.gov.tw/Web/PointList.jsp
+    method: moc_api          # 列表由 API/PointListData.jsp 載入，見 scraper/fetchers/moc_api.py
+    default_tags: [補助]
+    verified: true           # 2026-12-11 實測；涵蓋文化部所有補助，相關性於第三階段由 AI 判斷
+
+  - id: ncaf
+    name: 國家文化藝術基金會（國藝會）
+    category: gov
+    region: 台灣
+    url: https://www.ncafroc.org.tw
+    method: html
+    list_url: https://www.ncafroc.org.tw/news.html?categoryId=002   # 補助訊息
+    item: div.newsCard a
+    title_strip: '^\d{4}/\d{1,2}/\d{1,2}\s*補助訊息\s*'
+    exclude: '結果|名單|揭曉|得獎|評審|成果|^(?!.*(?:受理|徵件)).*說明會'   # 排除結果公告與單純說明會，只留徵件/受理公告
+    default_tags: [補助]
+    verified: true
+
+  - id: taicca
+    name: 文化內容策進院（文策院）
+    category: gov
+    region: 台灣
+    url: https://taicca.tw
+    method: html
+    default_tags: [補助]
+    verified: false
+
+  - id: taipei-culture
+    name: 臺北市政府文化局
+    category: gov
+    region: 台灣
+    url: https://culture.gov.taipei
+    method: html
+    default_tags: [補助]
+    verified: false
+
+  - id: clab
+    name: 臺灣當代文化實驗場 C-LAB
+    category: institution
+    region: 台灣
+    url: https://clab.org.tw
+    method: html
+    default_tags: [科技藝術]
+    verified: false
+
+  # ── 台灣：館方 / 機構 ──
+  - id: tfam
+    name: 臺北市立美術館
+    category: museum
+    region: 台灣
+    url: https://www.tfam.museum
+    method: html
+    default_tags: []
+    verified: false
+
+  - id: ntmofa
+    name: 國立臺灣美術館
+    category: museum
+    region: 台灣
+    url: https://www.ntmofa.gov.tw
+    method: html
+    default_tags: []
+    verified: false
+
+  - id: kmfa
+    name: 高雄市立美術館
+    category: museum
+    region: 台灣
+    url: https://www.kmfa.gov.tw
+    method: html
+    default_tags: []
+    verified: false
+
+  - id: daf
+    name: 數位藝術基金會
+    category: institution
+    region: 台灣
+    url: ""   # 待確認官網網址
+    method: html
+    default_tags: [新媒體]
+    verified: false
+
+  # ── 國際 ──
+  - id: ars-electronica
+    name: Ars Electronica / Prix Ars Electronica
+    category: institution
+    region: 歐洲
+    url: https://ars.electronica.art
+    method: rss
+    feed: https://ars.electronica.art/en/feed/
+    include: open call|call for|prix|award|residenc|submi|apply|application|competition|grant|fellowship
+    default_tags: [新媒體, 獎項]
+    verified: true           # feed 為一般新聞，以 include 過濾；無相關則 0 筆屬正常
+
+  - id: transmediale
+    name: transmediale
+    category: institution
+    region: 歐洲
+    url: https://transmediale.de
+    method: html
+    default_tags: [新媒體]
+    verified: false
+
+  - id: e-flux
+    name: e-flux announcements
+    category: platform
+    region: 全球/線上
+    url: https://www.e-flux.com/announcements/
+    method: rss
+    feed: ""   # /rss/announcements 回 404，待找正確 RSS 網址
+    default_tags: []
+    verified: false
+
+  - id: rhizome
+    name: Rhizome
+    category: institution
+    region: 北美
+    url: https://rhizome.org
+    method: manual
+    note: 網站有 Cloudflare 機器人驗證，不自動抓取；請用提交表單
+    default_tags: [新媒體]
+    verified: true
+
+  - id: artconnect
+    name: ArtConnect Opportunities
+    category: platform
+    region: 全球/線上
+    url: https://www.artconnect.com/opportunities
+    method: html
+    list_url: https://www.artconnect.com/opportunities/opencalls
+    item: a[href^="/opportunity/"]
+    exclude: '^See more'
+    default_tags: [徵件]
+    verified: true
+
+  - id: creative-capital
+    name: Creative Capital
+    category: institution
+    region: 北美
+    url: https://creative-capital.org
+    method: html
+    default_tags: [補助]
+    verified: false
+
+  - id: lumen-prize
+    name: Lumen Prize
+    category: institution
+    region: 全球/線上
+    url: https://www.lumenprize.com
+    method: html
+    default_tags: [獎項, 科技藝術]
+    verified: false
+
+  - id: eyebeam
+    name: Eyebeam
+    category: institution
+    region: 北美
+    url: https://www.eyebeam.org
+    method: html
+    default_tags: [科技藝術]
+    verified: false
+
+  - id: strp
+    name: STRP
+    category: institution
+    region: 歐洲
+    url: https://strp.nl
+    method: html
+    default_tags: [科技藝術]
+    verified: false
+
+  - id: transartists
+    name: TransArtists（駐村資料庫）
+    category: platform
+    region: 全球/線上
+    url: https://www.transartists.org
+    method: html
+    list_url: https://www.transartists.org/en/transartists-calls
+    item: td.views-field-field-body h2 a
+    default_tags: [駐村]
+    verified: true           # robots.txt crawl-delay 30 秒，scraper 會自動等待
+
+  # ── 社群 ──
+  # IG 機構帳號（第五階段啟用，需 Graph API token）
+  # - id: ig-example
+  #   name: 範例機構 IG
+  #   category: social
+  #   region: 台灣
+  #   method: instagram
+  #   account: example_account
+  #   default_tags: []
+
+  - id: inbox
+    name: 夥伴提交（Issue 表單：FB / X / Muse 整理 / 其他）
+    category: social
+    region: 全球/線上
+    method: manual
+    default_tags: []
+    verified: true

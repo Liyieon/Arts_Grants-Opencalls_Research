@@ -1,0 +1,83 @@
+name: 提交徵件／補助消息
+description: 把在 IG、FB、X、Muse 或其他地方看到的徵件、補助、駐村消息加進情報站
+title: "[提交] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        送出後會自動檢查並收錄（只處理本 repo 協作者的提交），完成後這張 Issue 會自動關閉。
+        用 Meta Muse 整理的消息，請先打開原始貼文確認截止日與連結。
+  - type: input
+    id: title
+    attributes:
+      label: 標題
+      placeholder: 例：2027 數位藝術創作補助
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 原始連結
+      description: 官方公告或原始貼文網址
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: org
+    attributes:
+      label: 主辦單位
+  - type: dropdown
+    id: type
+    attributes:
+      label: 類型
+      options: [徵件, 補助, 駐村, 合作/委託, 獎項, 展演徵件]
+    validations:
+      required: true
+  - type: dropdown
+    id: fields
+    attributes:
+      label: 領域
+      multiple: true
+      options: [新媒體, 影像/錄像, 動態影像/動畫, 聲音, 互動/裝置, AI/生成, XR/沉浸, 科技藝術, 跨域]
+  - type: dropdown
+    id: region
+    attributes:
+      label: 地區
+      options: [台灣, 亞洲, 歐洲, 北美, 全球/線上]
+    validations:
+      required: true
+  - type: dropdown
+    id: eligibility
+    attributes:
+      label: 資格
+      multiple: true
+      options: [個人, 團體, 學生/青年, 限國籍, 不限]
+  - type: input
+    id: deadline
+    attributes:
+      label: 截止日
+      description: 格式 YYYY-MM-DD；常態受理請留空
+      placeholder: 2027-01-31
+  - type: input
+    id: amount
+    attributes:
+      label: 金額
+      placeholder: 例：最高 NT$500,000、EUR 3,000 stipend
+  - type: dropdown
+    id: fee
+    attributes:
+      label: 報名費
+      options: [免報名費, 需報名費]
+  - type: textarea
+    id: summary
+    attributes:
+      label: 摘要
+      description: 一兩句：支持什麼、給誰、提供什麼
+  - type: dropdown
+    id: via
+    attributes:
+      label: 消息來源
+      options: [Muse 整理, 手動, 其他]
+    validations:
+      required: true

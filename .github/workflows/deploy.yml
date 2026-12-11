@@ -1,0 +1,45 @@
+# Publish the site to GitHub Pages (Settings → Pages → Source: GitHub Actions).
+# Bot pushes from weekly/inbox don't fire `push`, so this also runs when those workflows finish.
+name: deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [weekly, inbox]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Assemble site (only what the browser needs)
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp -r site _site/
+          cp data/opportunities.json data/sources_status.json _site/data/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v4

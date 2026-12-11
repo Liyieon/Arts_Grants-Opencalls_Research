@@ -1,0 +1,78 @@
+# Weekly update: scrape list pages, rule-extract, AI pass (Claude Code, subscription), rebuild, commit.
+# Monday 00:00 UTC = 08:00 Taiwan. Also runnable by hand (Actions tab → weekly → Run workflow).
+name: weekly
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+    inputs:
+      ai_items:
+        description: AI 本次最多整理幾筆
+        default: "40"
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      id-token: write
+    env:
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      AI_ITEMS: ${{ inputs.ai_items || '40' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Scrape sources
+        run: python -m scraper.main
+
+      - name: Rule extraction and diff
+        run: python -m scraper.build
+
+      - name: Commit rule results (local)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -q -m "weekly update $(date -u +%F)" || true
+
+      # AI layer. Detail-page text is untrusted, so Claude gets file tools only (no shell, no web),
+      # and anything it changes outside data/ai/ is discarded in the next step.
+      - name: AI enrichment (Claude Code)
+        if: env.HAS_CLAUDE == 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            依 scraper/prompts/enrich.md 處理 data/enrich_queue.json，MAX_ITEMS = ${{ env.AI_ITEMS }}。
+            只寫 data/ai/ 底下的檔案。不要做第 3 步（之後的流程會自己重建）。
+          claude_args: |
+            --allowedTools "Read,Write,Edit,Glob,Grep"
+            --disallowedTools "Bash,WebFetch,WebSearch"
+            --max-turns 150
+
+      - name: Keep only data/ai changes from the AI step
+        run: |
+          git checkout -- . ':!data/ai'
+          git clean -fdq -- . ':!data/ai'
+
+      - name: Merge AI results and push
+        run: |
+          python -m scraper.build --no-fetch
+          git add data
+          git commit -q -m "AI enrichment $(date -u +%F)" || true
+          git pull --rebase
+          git push
