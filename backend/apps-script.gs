@@ -18,7 +18,7 @@ const FAVS = 'favorites';
 const COLOR_RX = /^#[0-9a-fA-F]{6}$/;
 const ITEM_RX = /^[\w.-]{1,80}$/;
 const SEED = [['張揚', '#00ff00'], ['子子', '#00ffff'], ['小連', '#2568ff']];
-const MAX_FAILS = 20;            // wrong passwords per 10 minutes before locking out everyone
+const MAX_FAILS = 20;            // wrong passwords per 10 minutes before that password is locked (team and admin counted apart)
 
 function setup() {
   const ss = SpreadsheetApp.getActive();
@@ -68,10 +68,11 @@ function checkPass(given, prop) {
   const expected = PropertiesService.getScriptProperties().getProperty(prop);
   if (!expected) throw new Error('not_configured');
   const cache = CacheService.getScriptCache();
-  const fails = Number(cache.get('fails') || 0);
+  const key = 'fails_' + prop;
+  const fails = Number(cache.get(key) || 0);
   if (fails >= MAX_FAILS) throw new Error('locked');
   if (typeof given !== 'string' || given !== expected) {
-    cache.put('fails', String(fails + 1), 600);
+    cache.put(key, String(fails + 1), 600);
     throw new Error(prop === 'ADMIN_PASS' ? 'bad_admin' : 'bad_pass');
   }
 }
@@ -126,6 +127,7 @@ function saveUsers(list) {
     const id = existing.has(u.id) ? u.id : 'u' + Date.now().toString(36) + i;
     return [id, name, u.color.toLowerCase(), u.active !== false];
   });
+  if (new Set(clean.map(r => r[1])).size !== clean.length) throw new Error('duplicate_name');
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {

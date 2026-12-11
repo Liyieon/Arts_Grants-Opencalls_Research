@@ -575,6 +575,7 @@ function bindEvents() {
     const ok = await refreshTeam({ quiet: true }).catch(() => false);
     btn.disabled = false;
     if (!ok) {
+      Team.session.pass = '';   // keep only a passphrase the server accepted
       $('#gate-pass-error').textContent = Team.message(team.lastError || { code: 'bad_pass' });
       $('#gate-pass-input').select();
       return;

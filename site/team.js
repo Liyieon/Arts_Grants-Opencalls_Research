@@ -5,7 +5,7 @@
    in-browser fake with the same API so the UI can be tested without deploying. */
 const Team = (() => {
   // Apps Script web-app URL (…/exec), set once after deploying backend/apps-script.gs. Empty = favourites off.
-  const API_URL = '';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbyYGyUYPgtwzLvp6ztMmwFNHcJNK_6dwet-zqqBjnH6LCLUIv8_7f5DDRCx6UeXEGAq/exec';
   const LS_PASS = 'oc.teamPass';
   const LS_USER = 'oc.user';
   const COLOR_RX = /^#[0-9a-fA-F]{6}$/;
@@ -21,6 +21,9 @@ const Team = (() => {
     not_set_up: '試算表還沒執行 setup()。',
     unknown_user: '這位使用者已被移除，請重新選擇。',
     network: '連不上收藏伺服器，請稍後再試。',
+    duplicate_name: '有兩位使用者同名，請改成不同的名字。',
+    empty_name: '每位使用者都要有名字。',
+    bad_color: '顏色格式不對。',
   };
 
   function configure(url) { if (url) apiUrl = url; }

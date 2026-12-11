@@ -68,6 +68,8 @@
   });
   $('#save').addEventListener('click', async () => {
     if (users.some(u => !String(u.name).trim())) { status('每位使用者都要有名字。'); return; }
+    const names = users.map(u => String(u.name).trim());
+    if (new Set(names).size !== names.length) { status('有兩位使用者同名，請改成不同的名字。'); return; }
     status('儲存中…');
     try {
       users = (await Team.adminSave(sessionStorage.getItem(KEY), users)).users;
