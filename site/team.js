@@ -5,7 +5,7 @@
    in-browser fake with the same API so the UI can be tested without deploying. */
 const Team = (() => {
   // Apps Script web-app URL (…/exec), set once after deploying backend/apps-script.gs. Empty = favourites off.
-  const API_URL = 'https://script.google.com/macros/s/AKfycbyYGyUYPgtwzLvp6ztMmwFNHcJNK_6dwet-zqqBjnH6LCLUIv8_7f5DDRCx6UeXEGAq/exec';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbxR1YLVW-d7uvD1PFSSGJe3tLgqGhvDVrNoXh_PF0YPRkWlGmSa0zadfCwp66OqMhqM/exec';
   const LS_PASS = 'oc.teamPass';
   const LS_USER = 'oc.user';
   const COLOR_RX = /^#[0-9a-fA-F]{6}$/;
