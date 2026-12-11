@@ -145,32 +145,39 @@ function deadlineHtml(it) {
   if (it._status === 'closed') left = '已截止';
   else if (it._daysLeft === 0) left = '今天截止';
   else left = `剩 ${it._daysLeft} 天`;
-  return `<span class="deadline ${cls}">${fmtDate(it.deadline)}</span> <span class="muted">${left}</span>`;
+  return `<span class="deadline ${cls}">${fmtDate(it.deadline)}</span>　<span class="muted">${left}</span>`;
 }
 
-function badgesHtml(it) {
-  const b = [];
-  if (it._update === '本週新增') b.push('<span class="badge new">NEW</span>');
-  if (it._update === '本週變更') b.push('<span class="badge changed">已變更</span>');
-  if (it._status === 'soon') b.push('<span class="badge soon">即將截止</span>');
-  if (it._status === 'closed') b.push('<span class="badge closed">已截止</span>');
-  return b.length ? `<div class="badges">${b.join('')}</div>` : '';
+/* Days-left dot: solid = within closingSoonDays, outline = later, dashed ∞ = rolling, grey — = closed */
+function dotHtml(it) {
+  const s = it._status;
+  if (s === 'rolling') return '<span class="dot rolling" role="img" aria-label="常態開放">∞</span>';
+  if (s === 'closed') return '<span class="dot closed" role="img" aria-label="已截止">—</span>';
+  const n = it._daysLeft;
+  const label = n === 0 ? '今天截止' : `剩 ${n} 天`;
+  return `<span class="dot ${s}" role="img" aria-label="${label}">${n > 99 ? '99+' : n}</span>`;
+}
+
+function headHtml(it) {
+  const flags = [];
+  if (it._update === '本週新增') flags.push('<span class="pill pill-solid">新</span>');
+  if (it._update === '本週變更') flags.push('<span class="pill pill-solid">已變更</span>');
+  return `<div class="card-head">${dotHtml(it)}<span class="pill">${esc(it.type)}</span><span class="pill">${esc(it.region)}</span>${flags.join('')}</div>`;
 }
 
 function cardHtml(it, i) {
-  const tags = (it.fields || []).map(t => `<span class="tag">${esc(t)}</span>`).join('');
+  const tags = (it.fields || []).map(t => `<span class="pill pill-sm">${esc(t)}</span>`).join('');
+  const dl = it.deadline ? `截止 ${fmtDate(it.deadline)}` : '常態受理';
   return `<li class="card ${it._status === 'closed' ? 'is-closed' : ''}" tabindex="0" data-idx="${i}">
-    <div class="card-top"><span class="card-type">${esc(it.type)}</span><span>${esc(it.region)}</span></div>
-    <div class="card-main">
-      <h3>${esc(it.title)}</h3>
-      ${it.title_en ? `<p class="en">${esc(it.title_en)}</p>` : ''}
-      <p class="org">${esc(it.org)}</p>
-      <div class="tags">${tags}</div>
-    </div>
-    <div class="card-side">
-      ${badgesHtml(it)}
-      <div class="meta"><span>截止 ${deadlineHtml(it)}</span><span><strong>${esc(it.amount || '')}</strong></span></div>
-    </div>
+    ${headHtml(it)}
+    <h3>${esc(it.title)}</h3>
+    ${it.title_en ? `<p class="en">${esc(it.title_en)}</p>` : ''}
+    <p class="biblio">
+      <span>${esc(it.org)}</span>
+      <span>${dl}</span>
+      ${it.amount ? `<span class="amount">${esc(it.amount)}</span>` : ''}
+    </p>
+    ${tags ? `<div class="tags">${tags}</div>` : ''}
   </li>`;
 }
 
@@ -200,6 +207,7 @@ function renderResults() {
 function renderAll() {
   renderFacets();
   renderResults();
+  syncStats();
   writeUrl();
 }
 
@@ -208,38 +216,98 @@ function openDetail(it) {
   const url = safeUrl(it.url);
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
   $('#detail-body').innerHTML = `
-    <div class="card-top"><span class="card-type">${esc(it.type)}</span><span>${esc(it.region)}</span></div>
+    ${headHtml(it)}
     <h2>${esc(it.title)}</h2>
     ${it.title_en ? `<p class="en">${esc(it.title_en)}</p>` : ''}
-    ${badgesHtml(it)}
-    ${it.change_note ? `<p class="change-note">變更：${esc(it.change_note)}</p>` : ''}
+    ${it.change_note ? `<p class="change-note">本週變更：${esc(it.change_note)}</p>` : ''}
     <dl class="dl">
-      ${row('機構', esc(it.org))}
       ${row('截止', deadlineHtml(it))}
+      ${row('主辦', esc(it.org))}
       ${row('金額', esc(it.amount))}
       ${row('費用', esc(it.fee))}
       ${row('資格', esc((it.eligibility || []).join('、')))}
       ${row('領域', esc((it.fields || []).join('、')))}
       ${row('摘要', esc(it.summary))}
-      ${row('收錄', fmtDate(it.first_seen) + (it.last_changed && it.last_changed !== it.first_seen ? `（更新 ${fmtDate(it.last_changed)}）` : ''))}
+      ${row('收錄', fmtDate(it.first_seen) + (it.last_changed && it.last_changed !== it.first_seen ? `，${fmtDate(it.last_changed)} 更新` : ''))}
       ${row('來源', it.origin === 'inbox' ? `夥伴提交（${esc(it.via || '手動')}）` : '自動蒐集')}
-      ${it.enriched === false ? row('整理', '規則擷取，尚未經 AI 校對，請以原始公告為準') : ''}
+      ${it.enriched === false ? row('整理', '<span class="note">由規則自動擷取，尚未經 AI 校對，請以原始公告為準。</span>') : ''}
     </dl>
-    ${url ? `<a class="btn-primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">前往原始公告 ↗</a>` : ''}`;
+    ${url ? `<a class="btn-solid" href="${esc(url)}" target="_blank" rel="noopener noreferrer">前往原始公告</a>` : ''}`;
   $('#detail').showModal();
 }
 
 /* ── 頂部統計 ── */
+/* Stat buttons toggle the matching facet; pressed = that filter is on */
+const STATS = [
+  { facet: 'update', value: '本週新增', label: '本週新增' },
+  { facet: 'update', value: '本週變更', label: '本週變更' },
+  { facet: 'status', value: '即將截止', label: `${CONFIG.closingSoonDays} 天內截止` },
+];
+
 function renderLedger(generatedAt) {
   const open = state.items.filter(it => it._status !== 'closed').length;
-  const n = s => state.items.filter(it => it._update === s).length;
-  const soon = state.items.filter(it => it._status === 'soon').length;
+  const count = s => state.items.filter(it => (s.facet === 'update' ? it._update : STATUS_LABEL[it._status]) === s.value).length;
   $('#ledger').innerHTML = `
-    <span>上次更新 <b>${esc(fmtDate(generatedAt.slice(0, 10)))}</b></span>
-    <span>收錄 <b>${state.items.length}</b> 筆・開放中 <b>${open}</b></span>
-    <span class="k-new">本週新增 <b>${n('本週新增')}</b></span>
-    <span class="k-changed">本週變更 <b>${n('本週變更')}</b></span>
-    <span class="k-soon">${CONFIG.closingSoonDays} 天內截止 <b>${soon}</b></span>`;
+    <p class="ledger-updated">上次更新 ${esc(fmtDate(generatedAt.slice(0, 10)))}，收錄 ${state.items.length} 筆</p>
+    <div class="stat stat-static"><span class="stat-label">開放中</span><span class="stat-n">${open}</span></div>
+    ${STATS.map((s, i) => `<button type="button" class="stat" data-stat="${i}" aria-pressed="false">
+      <span class="stat-label">${s.label}</span><span class="stat-n">${count(s)}</span></button>`).join('')}`;
+  syncStats();
+  renderDial();
+  renderTicker(generatedAt);
+}
+
+function syncStats() {
+  document.querySelectorAll('[data-stat]').forEach(b => {
+    const s = STATS[b.dataset.stat];
+    b.setAttribute('aria-pressed', String(state.selected[s.facet].has(s.value)));
+  });
+}
+
+/* Deadline dial: next 30 days on a half circle, one tick per day, tick length = calls closing that day */
+function renderDial() {
+  const days = 30, cx = 160, cy = 170, r0 = 112;
+  const perDay = Array(days + 1).fill(0);
+  const upcoming = state.items.filter(it => it._daysLeft != null && it._daysLeft >= 0);
+  for (const it of upcoming) if (it._daysLeft <= days) perDay[it._daysLeft]++;
+  const ticks = perDay.map((n, d) => {
+    const a = Math.PI - (d / days) * Math.PI;
+    const len = n ? 14 + Math.min(n, 6) * 6 : d % 7 === 0 ? 12 : 8;
+    const x1 = cx + r0 * Math.cos(a), y1 = cy - r0 * Math.sin(a);
+    const x2 = cx + (r0 + len) * Math.cos(a), y2 = cy - (r0 + len) * Math.sin(a);
+    const when = d === 0 ? '今天' : `${d} 天後`;
+    return `<line class="tick ${n ? 'has' : d % 7 === 0 ? 'wk' : ''}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}">${n ? `<title>${when}：${n} 件截止</title>` : ''}</line>`;
+  }).join('');
+  $('#dial-svg').innerHTML = ticks;
+
+  const next = upcoming.sort((a, b) => a._daysLeft - b._daysLeft)[0];
+  const within = upcoming.filter(it => it._daysLeft <= days).length;
+  $('#dial-next').innerHTML = next ? `最近截止　<button type="button" class="link-btn" data-open="${esc(next.id)}">${esc(next.title)}</button>` : '';
+  $('#dial-summary').textContent = `未來 ${days} 天共有 ${within} 件截止。` + (next ? `最近一件是「${next.title}」，${next._daysLeft === 0 ? '今天' : `${next._daysLeft} 天後`}截止。` : '');
+  $('#dial-center').innerHTML = next
+    ? `<span class="dial-num">${next._daysLeft === 0 ? '今天' : `${next._daysLeft}<small>天</small>`}</span>
+       <span class="dial-cap">${next._daysLeft === 0 ? '截止' : '後截止'}，未來 30 天共 ${within} 件</span>
+`
+    : `<span class="dial-num">∞</span><span class="dial-cap">未來 30 天沒有截止的項目</span>`;
+}
+
+/* Ticker: this week's new items (else changed). Second copy is for the seamless loop only. */
+function renderTicker(generatedAt) {
+  let list = state.items.filter(it => it._update === '本週新增');
+  let label = '本週新增';
+  if (!list.length) { list = state.items.filter(it => it._update === '本週變更'); label = '本週變更'; }
+  const el = $('#ticker');
+  if (!list.length) {
+    el.innerHTML = `<span class="ticker-label">本週沒有新增或變更，上次更新 ${esc(fmtDate(generatedAt.slice(0, 10)))}</span>`;
+    return;
+  }
+  const total = list.length;
+  list = [...list].sort((a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999')).slice(0, 24);
+  const group = hidden => `<span class="ticker-group"${hidden ? ' aria-hidden="true"' : ''}>
+    <span class="ticker-label">${label} ${total} 筆</span>
+    ${list.map((it, i) => `<span class="sep${i % 2 ? ' o' : ''}"></span><button type="button" data-open="${esc(it.id)}"${hidden ? ' tabindex="-1"' : ''}>${esc(it.title)}</button>`).join('')}
+    <span class="sep o"></span></span>`;
+  el.innerHTML = `<div class="ticker-track" style="animation-duration:${Math.max(40, list.length * 6)}s">${group(false)}${group(true)}</div>`;
 }
 
 /* ── 來源頁 ── */
@@ -315,6 +383,21 @@ function bindEvents() {
     if (card) { e.preventDefault(); openDetail(visible[Number(card.dataset.idx)]); }
   });
   $('#detail').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+  $('#ledger').addEventListener('click', e => {
+    const b = e.target.closest('[data-stat]');
+    if (!b) return;
+    const s = STATS[b.dataset.stat];
+    const set = state.selected[s.facet];
+    set.has(s.value) ? set.delete(s.value) : set.add(s.value);
+    if (s.value === '即將截止') set.delete('已截止');
+    renderAll();
+  });
+  document.addEventListener('click', e => {   // ticker items and the dial's nearest-deadline link
+    const b = e.target.closest('[data-open]');
+    const it = b && state.items.find(x => x.id === b.dataset.open);
+    if (it) openDetail(it);
+  });
 
   const filters = $('#filters');
   $('#filters-open').addEventListener('click', e => { e.stopPropagation(); filters.classList.toggle('is-open'); });

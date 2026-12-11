@@ -6,84 +6,100 @@
   <title>徵件・補助情報站 Open Calls Index</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="masthead">
-    <div class="masthead-inner">
-      <div class="brand">
-        <p class="brand-kicker">OPEN CALLS · GRANTS · RESIDENCIES</p>
-        <h1>徵件・補助情報站</h1>
-      </div>
-      <nav class="tabs" aria-label="頁面">
-        <a href="#list" data-view-link="list" class="is-active">目錄</a>
-        <a href="#sources" data-view-link="sources">來源</a>
-        <a href="#" id="submit-link" target="_blank" rel="noopener">提交消息</a>
-      </nav>
-    </div>
-    <div class="ledger" id="ledger" aria-live="polite"></div>
+  <div class="ticker" id="ticker" aria-label="本週新增"></div>
+
+  <header class="top">
+    <a class="wordmark" href="#list">徵件・補助情報站<span class="wordmark-en">Open Calls Index</span></a>
+    <nav class="nav" aria-label="頁面">
+      <a href="#list" data-view-link="list" class="is-active">目錄</a>
+      <a href="#sources" data-view-link="sources">來源</a>
+      <a href="#" id="submit-link" class="btn-raised" target="_blank" rel="noopener">提交消息</a>
+    </nav>
   </header>
 
   <div id="sample-banner" class="sample-banner" hidden>
-    目前顯示的是<strong>範例資料</strong>，尚未接上真實來源。
+    目前顯示的是範例資料，尚未接上真實來源。
   </div>
 
-  <main id="view-list" class="layout">
-    <aside class="filters" id="filters" aria-label="篩選">
-      <div class="filters-head">
-        <h2>篩選</h2>
-        <button type="button" id="clear-filters" class="text-btn">清除</button>
-      </div>
-      <div id="facets"></div>
-      <label class="toggle">
-        <input type="checkbox" id="show-closed">
-        <span>顯示已截止</span>
-      </label>
-    </aside>
-
-    <section class="results" aria-label="結果">
-      <div class="toolbar">
-        <label class="search">
-          <span class="visually-hidden">搜尋</span>
-          <input type="search" id="q" placeholder="搜尋標題、機構、內容…" autocomplete="off">
-        </label>
-        <div class="toolbar-right">
-          <label class="select">
-            <span>排序</span>
-            <select id="sort">
-              <option value="deadline">截止日近 → 遠</option>
-              <option value="newest">最新加入</option>
-            </select>
-          </label>
-          <div class="seg" role="group" aria-label="檢視方式">
-            <button type="button" data-layout="grid" class="is-active" aria-pressed="true">卡片</button>
-            <button type="button" data-layout="rows" aria-pressed="false">列表</button>
-          </div>
-          <button type="button" id="filters-open" class="filters-open">篩選</button>
-        </div>
-      </div>
-      <p class="count" id="count"></p>
-      <div id="active-chips" class="chips"></div>
-      <ol id="cards" class="cards layout-grid"></ol>
-      <p id="empty" class="empty" hidden>沒有符合條件的項目。試著減少篩選條件。</p>
+  <main id="view-list">
+    <section class="panel overview" aria-label="截止與本週概況">
+      <figure class="dial">
+        <svg id="dial-svg" viewBox="0 0 320 180" role="img" aria-labelledby="dial-summary"></svg>
+        <figcaption class="dial-center" id="dial-center"></figcaption>
+        <p class="visually-hidden" id="dial-summary"></p>
+        <div class="dial-scale" aria-hidden="true"><span>今天</span><span>15 天</span><span>30 天</span></div>
+        <p class="dial-next" id="dial-next"></p>
+      </figure>
+      <div class="ledger" id="ledger" aria-live="polite"></div>
     </section>
+
+    <div class="panel dock">
+      <label class="search">
+        <span class="visually-hidden">搜尋</span>
+        <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+        <input type="search" id="q" placeholder="搜尋標題、機構、內容" autocomplete="off">
+      </label>
+      <label class="select">
+        <span class="visually-hidden">排序</span>
+        <select id="sort">
+          <option value="deadline">截止日近的在前</option>
+          <option value="newest">最新加入在前</option>
+        </select>
+      </label>
+      <div class="seg" role="group" aria-label="檢視方式">
+        <button type="button" data-layout="grid" class="is-active" aria-pressed="true">索引</button>
+        <button type="button" data-layout="rows" aria-pressed="false">列表</button>
+      </div>
+      <button type="button" id="filters-open" class="btn-raised filters-open" aria-controls="filters">篩選</button>
+    </div>
+
+    <div class="layout">
+      <aside class="panel filters" id="filters" aria-label="篩選">
+        <div class="filters-head">
+          <h2>篩選</h2>
+          <button type="button" id="clear-filters" class="text-btn">全部清除</button>
+        </div>
+        <div id="facets"></div>
+        <label class="switch">
+          <input type="checkbox" id="show-closed" role="switch">
+          <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+          <span>顯示已截止</span>
+        </label>
+      </aside>
+
+      <section class="results" aria-label="結果">
+        <div class="results-head">
+          <p class="count" id="count"></p>
+          <div id="active-chips" class="chips"></div>
+        </div>
+        <ol id="cards" class="cards layout-grid"></ol>
+        <p id="empty" class="empty" hidden>沒有符合條件的項目。拿掉幾個篩選條件再看看。</p>
+      </section>
+    </div>
   </main>
 
   <main id="view-sources" class="sources-view" hidden>
     <h2>消息來源</h2>
     <p class="muted" id="sources-note"></p>
-    <table class="sources-table">
-      <thead>
-        <tr><th>來源</th><th>類別</th><th>地區</th><th>方式</th><th>狀態</th></tr>
-      </thead>
-      <tbody id="sources-body"></tbody>
-    </table>
+    <div class="panel table-wrap">
+      <table class="sources-table">
+        <thead>
+          <tr><th>來源</th><th>類別</th><th>地區</th><th>方式</th><th>狀態</th></tr>
+        </thead>
+        <tbody id="sources-body"></tbody>
+      </table>
+    </div>
   </main>
 
   <dialog id="detail" class="detail">
     <form method="dialog" class="detail-close-row">
-      <button class="text-btn" aria-label="關閉">關閉 ✕</button>
+      <button class="btn-raised btn-icon" aria-label="關閉">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
     </form>
     <div id="detail-body"></div>
   </dialog>
