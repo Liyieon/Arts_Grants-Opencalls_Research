@@ -18,6 +18,7 @@
       <a href="#list" data-view-link="list" class="is-active">目錄</a>
       <a href="#sources" data-view-link="sources">來源</a>
       <a href="#" id="submit-link" class="btn-raised" target="_blank" rel="noopener">提交消息</a>
+      <button type="button" id="whoami" class="btn-raised whoami" hidden></button>
     </nav>
   </header>
 
@@ -104,10 +105,38 @@
     <div id="detail-body"></div>
   </dialog>
 
+  <dialog id="gate" class="gate" aria-labelledby="gate-title">
+    <form id="gate-pass" class="gate-step" autocomplete="off">
+      <h2 id="gate-title">輸入團隊密語</h2>
+      <p class="muted">輸入後可以收藏項目、看到夥伴的收藏。這台電腦會記住，下次不用再輸入。</p>
+      <label class="field">
+        <span class="visually-hidden">團隊密語</span>
+        <input type="password" id="gate-pass-input" placeholder="團隊密語" required>
+      </label>
+      <p class="gate-error" id="gate-pass-error" role="alert"></p>
+      <div class="gate-actions">
+        <button type="submit" class="btn-solid">進入</button>
+        <button type="button" class="text-btn" data-gate-skip>先瀏覽，不收藏</button>
+      </div>
+    </form>
+    <div id="gate-pick" class="gate-step" hidden>
+      <h2>你是哪位？</h2>
+      <ul class="pick-list" id="pick-list"></ul>
+      <p class="gate-error" id="gate-pick-error" role="alert"></p>
+      <div class="gate-actions">
+        <button type="button" class="text-btn" data-gate-skip>先瀏覽，不收藏</button>
+        <button type="button" class="text-btn" id="gate-logout" hidden>登出這台電腦</button>
+      </div>
+    </div>
+  </dialog>
+
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+
   <footer class="foot">
     <p>每週一 08:00（台灣時間）自動更新。資料僅供參考，申請前請以原始公告為準。</p>
   </footer>
 
+  <script src="team.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -82,6 +82,34 @@ py -m venv .venv
 
 安全設計：詳情頁文字視為不可信資料。AI 步驟只給讀寫檔案的工具（不能執行指令、不能上網），之後只保留它在 `data/ai/` 的變更。
 
+## 團隊收藏
+
+打開網站會先問團隊密語、再選「你是哪位」，選完右上角顯示「<名字> 上線中」。之後每張卡片右下角的書籤可以收藏；別人的收藏會在標籤旁顯示他的顏色圓點，篩選面板也多一組「收藏」。密語與身分記在這台電腦的瀏覽器裡，下次不用再輸入。不知道密語的人照樣能瀏覽，只是不能收藏。
+
+使用者清單與收藏存在一份 Google 試算表，由 Apps Script 提供讀寫（`backend/apps-script.gs`），不花錢。
+
+### 一次性設定（管理者）
+
+1. 開一份新的 Google 試算表 → 擴充功能 → Apps Script，把 `backend/apps-script.gs` 全部貼上，存檔。
+2. 上方函式選單選 `setup` → 執行（第一次會要求授權）。試算表會多出 `users`（已填入張揚、子子、小連）和 `favorites` 兩個分頁。
+3. 專案設定（齒輪）→ 指令碼屬性，新增兩個：
+   - `TEAM_PASS`：團隊密語，告訴夥伴。
+   - `ADMIN_PASS`：管理密碼，只有你知道。兩個請用不同的值。
+4. 部署 → 新增部署作業 → 類型「網頁應用程式」，執行身分「我」，存取權「所有人」→ 部署，複製結尾是 `/exec` 的網址。
+5. 把網址填進 `site/team.js` 最上面的 `API_URL`，commit、推送。
+
+之後改了 Apps Script 程式碼，要用「管理部署作業 → 編輯 → 新版本」更新，網址不變。
+
+### 管理使用者
+
+後台是 `site/` 裡一個檔名隨機的 `manage-….html`，網站上沒有任何連結指向它。輸入管理密碼後可以新增、改名、換顏色、停用或刪除使用者。停用的人不出現在登入選單但收藏保留；刪除會一併刪除他的收藏。
+
+注意：repo 是公開的，所以後台檔案本身任何人都找得到，**真正擋人的是管理密碼**（在 Apps Script 伺服器端檢查，不在網頁裡）。密碼連續錯 20 次會鎖 10 分鐘。團隊密語同理，只防路人，不是帳號系統：知道密語的人可以用任何身分收藏。
+
+### 本機測試（不用部署）
+
+網址加 `?mock=1`（只在 localhost 有效）會改用瀏覽器裡的假後台：團隊密語 `demo`、管理密碼 `admin`，資料存在 localStorage。
+
 ### 用 Meta Muse 找社群消息
 
 在 Muse 問類似：「列出 @帳號A、@帳號B 最近兩週發的徵件、補助、駐村貼文，每則給我標題、截止日、金額、原始貼文連結。」
@@ -100,7 +128,8 @@ data/details/               詳情頁文字快取
 data/ai/                    AI 整理結果（每筆一檔）
 data/changelog/             每次執行的新增/變更/移除紀錄
 scraper/                    main.py（爬列表）、build.py（整理合併）、extract.py、taxonomy.py、fetchers/、prompts/enrich.md
-site/                       網站：index.html、app.js、styles.css（純前端，無建置步驟）
+site/                       網站：index.html、app.js、styles.css、team.js（收藏後台連線）、manage-*.html＋admin.js（使用者管理）
+backend/apps-script.gs      團隊收藏後台（貼到 Google 試算表的 Apps Script）
 index.html                  導向 site/
 ```
 
@@ -131,6 +160,7 @@ index.html                  導向 site/
 
 - `site/app.js` 的 `CONFIG.repo`：填入 GitHub repo（如 `your-org/arts-opencalls`）後，「提交消息」會連到 Issue 表單。
 - `CONFIG.closingSoonDays`：「即將截止」的天數門檻，預設 14。
+- `site/team.js` 的 `API_URL`：團隊收藏後台網址（見「團隊收藏」）。空白時不顯示收藏功能。
 
 ## 路線圖
 

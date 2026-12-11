@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>使用者管理</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .admin { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+    .admin h1 { font-size: var(--t-head); font-weight: 400; letter-spacing: -.02em; margin-bottom: 8px; }
+    .admin > .muted { margin-bottom: 28px; font-size: var(--t-small); }
+    .admin .panel { padding: 28px; }
+    .admin .panel + .panel { margin-top: 32px; }
+    .login { display: flex; gap: 12px; flex-wrap: wrap; }
+    .login .field { flex: 1 1 220px; }
+    .u-head, .u-row { display: grid; grid-template-columns: 1fr 150px 84px 44px; gap: 12px; align-items: center; }
+    .u-head { font: var(--t-mono)/1.5 var(--mono); color: var(--ink-3); padding: 0 4px 8px; }
+    .u-row { padding: 10px 0; border-top: 1px solid rgba(0, 0, 0, .12); }
+    .u-row input[type=text] {
+      width: 100%; min-height: 42px; padding: 0 16px; border: 0; border-radius: 999px;
+      background: var(--surface); box-shadow: var(--press); font-size: var(--t-small);
+    }
+    .color { display: flex; align-items: center; gap: 8px; }
+    .color input[type=color] { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+    .color input[type=color]::-webkit-color-swatch-wrapper { padding: 0; }
+    .color input[type=color]::-webkit-color-swatch { border: 1px solid #000; border-radius: 50%; }
+    .color code { font: var(--t-mono)/1 var(--mono); }
+    .active-cell { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+    .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-top: 20px; }
+    .admin .status { min-height: 1.5em; margin-top: 16px; font-size: var(--t-small); }
+    @media (max-width: 560px) {
+      .u-head { display: none; }
+      .u-row { grid-template-columns: 1fr 44px; }
+      .u-row .color, .u-row .active-cell { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+  <main class="admin">
+    <h1>使用者管理</h1>
+    <p class="muted">新增、改名、換顏色或停用使用者。停用的人不會出現在登入選單，收藏會保留；刪除會一併刪除他的收藏。</p>
+
+    <form class="panel login" id="login">
+      <label class="field"><span class="visually-hidden">管理密碼</span>
+        <input type="password" id="admin-pass" placeholder="管理密碼" autocomplete="current-password" required></label>
+      <button type="submit" class="btn-solid">載入使用者</button>
+    </form>
+
+    <section class="panel" id="editor" hidden>
+      <div class="u-head"><span>名字</span><span>顏色</span><span>啟用</span><span></span></div>
+      <div id="rows"></div>
+      <div class="bar">
+        <button type="button" class="btn-raised" id="add">新增使用者</button>
+        <button type="button" class="btn-solid" id="save">儲存變更</button>
+      </div>
+    </section>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="team.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

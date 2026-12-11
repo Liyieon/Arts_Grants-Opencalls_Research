@@ -10,7 +10,21 @@ const CONFIG = {
 
 const STATUS_LABEL = { open: '開放中', soon: '即將截止', rolling: '常態開放', closed: '已截止' };
 
+/* ── 團隊收藏狀態 ── */
+const team = {
+  users: [],          // [{id, name, color}] active users, from the backend
+  favs: new Map(),    // itemId → Set(userId)
+  me: '',             // current user id ('' = browsing without login)
+};
+const userById = id => team.users.find(u => u.id === id);
+const favUsers = it => [...(team.favs.get(it.id) || [])].map(userById).filter(Boolean);
+const isMine = it => !!team.me && (team.favs.get(it.id) || new Set()).has(team.me);
+const swatch = (u, extra = '') => `<span class="udot${extra}" style="--c:${Team.safeColor(u.color)}" aria-hidden="true"></span>`;
+
 const FACETS = [
+  { key: 'fav', label: '收藏', get: it => favUsers(it).map(u => u.name),
+    get order() { return team.users.map(u => u.name); }, always: true,
+    color: v => team.users.find(u => u.name === v)?.color },
   { key: 'type', label: '類型', get: it => [it.type], order: ['徵件', '補助', '駐村', '合作/委託', '獎項', '展演徵件'] },
   { key: 'field', label: '領域', get: it => it.fields || [], order: ['新媒體', '影像/錄像', '動態影像/動畫', '聲音', '互動/裝置', 'AI/生成', 'XR/沉浸', '科技藝術', '跨域'] },
   { key: 'region', label: '地區', get: it => [it.region], order: ['台灣', '亞洲', '歐洲', '北美', '全球/線上'] },
@@ -112,6 +126,7 @@ function writeUrl() {
   if (state.sort !== 'deadline') p.set('sort', state.sort);
   if (state.layout !== 'grid') p.set('layout', state.layout);
   if (state.showClosed) p.set('closed', '1');
+  if (Team.mock) p.set('mock', '1');   // dev-only fake backend (localhost)
   const qs = p.toString();
   history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
 }
@@ -122,15 +137,16 @@ function renderFacets() {
     const pool = state.items.filter(it => matches(it, f.key));
     const counts = new Map();
     for (const it of pool) for (const v of f.get(it)) if (v) counts.set(v, (counts.get(v) || 0) + 1);
-    const all = new Set(state.items.flatMap(f.get).filter(Boolean));
+    const all = new Set([...(f.always ? f.order : []), ...state.items.flatMap(f.get).filter(Boolean)]);
     const values = [...f.order.filter(v => all.has(v)), ...[...all].filter(v => !f.order.includes(v)).sort()];
     if (!values.length) return '';
     const lis = values.map(v => {
       const n = counts.get(v) || 0;
       const checked = state.selected[f.key].has(v) ? 'checked' : '';
+      const sw = f.color ? swatch({ color: f.color(v) }) : '';
       return `<li class="${n ? '' : 'is-zero'}"><label>
         <input type="checkbox" data-facet="${f.key}" value="${esc(v)}" ${checked}>
-        <span>${esc(v)}</span><span class="n">${n}</span></label></li>`;
+        ${sw}<span>${esc(v)}</span><span class="n">${n}</span></label></li>`;
     }).join('');
     return `<section class="facet"><h3>${esc(f.label)}</h3><ul>${lis}</ul></section>`;
   }).join('');
@@ -162,7 +178,22 @@ function headHtml(it) {
   const flags = [];
   if (it._update === '本週新增') flags.push('<span class="pill pill-solid">新</span>');
   if (it._update === '本週變更') flags.push('<span class="pill pill-solid">已變更</span>');
-  return `<div class="card-head">${dotHtml(it)}<span class="pill">${esc(it.type)}</span><span class="pill">${esc(it.region)}</span>${flags.join('')}</div>`;
+  return `<div class="card-head">${dotHtml(it)}<span class="pill">${esc(it.type)}</span><span class="pill">${esc(it.region)}</span>${flags.join('')}<span class="marks" data-marks="${esc(it.id)}">${marksHtml(it)}</span></div>`;
+}
+
+/* Colour marks of everyone who saved this item, next to the tags */
+function marksHtml(it) {
+  const us = favUsers(it);
+  if (!us.length) return '';
+  return `<span class="marks-in" role="img" aria-label="${esc(us.map(u => u.name).join('、'))} 已收藏">${us.map(u => swatch(u)).join('')}</span>`;
+}
+
+function favBtnHtml(it, big = false) {
+  if (!Team.enabled()) return '';
+  const on = isMine(it);
+  const label = !team.me ? '登入後收藏' : on ? '取消收藏' : '收藏';
+  return `<button type="button" class="fav${big ? ' fav-big' : ''}" data-fav="${esc(it.id)}" aria-pressed="${on}" aria-label="${label}「${esc(it.title)}」" title="${label}">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h10v14l-5-3.6L5 17z"/></svg>${big ? `<span>${on ? '已收藏' : '收藏'}</span>` : ''}</button>`;
 }
 
 function cardHtml(it, i) {
@@ -177,7 +208,7 @@ function cardHtml(it, i) {
       <span>${dl}</span>
       ${it.amount ? `<span class="amount">${esc(it.amount)}</span>` : ''}
     </p>
-    ${tags ? `<div class="tags">${tags}</div>` : ''}
+    <div class="card-foot"><div class="tags">${tags}</div>${favBtnHtml(it)}</div>
   </li>`;
 }
 
@@ -231,9 +262,130 @@ function openDetail(it) {
       ${row('收錄', fmtDate(it.first_seen) + (it.last_changed && it.last_changed !== it.first_seen ? `，${fmtDate(it.last_changed)} 更新` : ''))}
       ${row('來源', it.origin === 'inbox' ? `夥伴提交（${esc(it.via || '手動')}）` : '自動蒐集')}
       ${it.enriched === false ? row('整理', '<span class="note">由規則自動擷取，尚未經 AI 校對，請以原始公告為準。</span>') : ''}
+      ${Team.enabled() ? `<dt>收藏</dt><dd data-fav-names="${esc(it.id)}">${favNamesHtml(it)}</dd>` : ''}
     </dl>
-    ${url ? `<a class="btn-solid" href="${esc(url)}" target="_blank" rel="noopener noreferrer">前往原始公告</a>` : ''}`;
-  $('#detail').showModal();
+    <div class="detail-actions">
+      ${url ? `<a class="btn-solid" href="${esc(url)}" target="_blank" rel="noopener noreferrer">前往原始公告</a>` : ''}
+      ${favBtnHtml(it, true)}
+    </div>`;
+  $('#detail').dataset.item = it.id;
+  if (!$('#detail').open) $('#detail').showModal();
+}
+
+function favNamesHtml(it) {
+  const us = favUsers(it);
+  return us.length ? us.map(u => `<span class="who">${swatch(u)}${esc(u.name)}</span>`).join('') : '<span class="muted">還沒有人收藏</span>';
+}
+
+/* ── 收藏：登入、切換、同步 ── */
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => { t.hidden = true; }, 3200);
+}
+
+function applyTeamState(data) {
+  team.users = (data.users || []).map(u => ({ id: String(u.id), name: String(u.name), color: Team.safeColor(u.color) }));
+  team.favs = new Map();
+  for (const [uid, item] of data.favorites || []) {
+    if (!team.favs.has(item)) team.favs.set(item, new Set());
+    team.favs.get(item).add(uid);
+  }
+  if (team.me && !userById(team.me)) { team.me = ''; Team.session.user = ''; }
+  // drop selected favourite filters for users that no longer exist
+  for (const v of [...state.selected.fav]) if (!team.users.some(u => u.name === v)) state.selected.fav.delete(v);
+}
+
+function renderWhoami() {
+  const b = $('#whoami');
+  if (!Team.enabled()) { b.hidden = true; return; }
+  b.hidden = false;
+  const me = userById(team.me);
+  b.innerHTML = me ? `${swatch(me)}<span>${esc(me.name)} 上線中</span>` : '<span>選擇使用者</span>';
+  b.setAttribute('aria-label', me ? `${me.name} 上線中，切換使用者` : '選擇使用者以收藏');
+}
+
+async function refreshTeam({ quiet = false } = {}) {
+  if (!Team.enabled() || !Team.session.pass) return false;
+  try {
+    applyTeamState(await Team.state(Team.session.pass));
+    return true;
+  } catch (e) {
+    team.lastError = e;
+    if (e.code === 'bad_pass') { Team.session.pass = ''; team.users = []; team.favs = new Map(); team.me = ''; }
+    if (!quiet) toast(Team.message(e));
+    return false;
+  }
+}
+
+function openGate(step) {
+  const gate = $('#gate');
+  const pick = step === 'pick' && Team.session.pass;
+  $('#gate-pass').hidden = !!pick;
+  $('#gate-pick').hidden = !pick;
+  $('#gate-pass-error').textContent = '';
+  $('#gate-pick-error').textContent = '';
+  if (pick) {
+    $('#pick-list').innerHTML = team.users.map(u => `<li><button type="button" class="pick${u.id === team.me ? ' is-me' : ''}" data-pick="${esc(u.id)}" aria-pressed="${u.id === team.me}">${swatch(u, ' udot-lg')}<span>${esc(u.name)}</span></button></li>`).join('')
+      || '<li class="muted">還沒有使用者，請管理者到後台新增。</li>';
+    $('#gate-logout').hidden = !team.me;
+  }
+  if (!gate.open) gate.showModal();
+  (pick ? gate.querySelector('[data-pick]') : $('#gate-pass-input'))?.focus();
+}
+
+function closeGate() { if ($('#gate').open) $('#gate').close(); }
+
+function rerenderAfterTeamChange() {
+  renderWhoami();
+  renderAll();
+  const open = $('#detail').open && state.items.find(x => x.id === $('#detail').dataset.item);
+  if (open) openDetail(open);
+}
+
+/* Optimistic toggle; reverts and explains on failure */
+async function toggleFav(id) {
+  const it = state.items.find(x => x.id === id);
+  if (!it) return;
+  if (!team.me) { openGate(Team.session.pass ? 'pick' : 'pass'); return; }
+  const on = !isMine(it);
+  const set = team.favs.get(id) || new Set();
+  on ? set.add(team.me) : set.delete(team.me);
+  team.favs.set(id, set);
+  paintFav(id);
+  try {
+    await Team.toggle(Team.session.pass, team.me, id, on);
+  } catch (e) {
+    on ? set.delete(team.me) : set.add(team.me);
+    paintFav(id);
+    toast(Team.message(e));
+    if (e.code === 'unknown_user' || e.code === 'bad_pass') { await refreshTeam({ quiet: true }); rerenderAfterTeamChange(); }
+  }
+}
+
+/* Repaint one item's favourite state in place, so keyboard focus stays put */
+function paintFav(id) {
+  const it = state.items.find(x => x.id === id);
+  if (state.selected.fav.size) {           // list membership may change
+    const focused = document.activeElement?.dataset?.fav;
+    renderAll();
+    if (focused) document.querySelector(`#cards [data-fav="${CSS.escape(focused)}"]`)?.focus();
+  } else {
+    renderFacets();
+    document.querySelectorAll(`[data-marks="${CSS.escape(id)}"]`).forEach(el => { el.innerHTML = marksHtml(it); });
+  }
+  const on = isMine(it);
+  const label = on ? '取消收藏' : '收藏';
+  document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(b => {
+    b.setAttribute('aria-pressed', String(on));
+    b.setAttribute('aria-label', `${label}「${it.title}」`);
+    b.title = label;
+    const txt = b.querySelector('span');
+    if (txt) txt.textContent = on ? '已收藏' : '收藏';
+  });
+  document.querySelectorAll(`[data-fav-names="${CSS.escape(id)}"]`).forEach(el => { el.innerHTML = favNamesHtml(it); });
 }
 
 /* ── 頂部統計 ── */
@@ -374,11 +526,13 @@ function bindEvents() {
 
   const cards = $('#cards');
   cards.addEventListener('click', e => {
+    if (e.target.closest('.fav')) return;          // handled by the favourite listener below
     const card = e.target.closest('.card');
     if (card) openDetail(visible[Number(card.dataset.idx)]);
   });
   cards.addEventListener('keydown', e => {
     if (e.key !== 'Enter' && e.key !== ' ') return;
+    if (e.target.closest('.fav')) return;
     const card = e.target.closest('.card');
     if (card) { e.preventDefault(); openDetail(visible[Number(card.dataset.idx)]); }
   });
@@ -406,6 +560,56 @@ function bindEvents() {
   });
 
   window.addEventListener('hashchange', applyView);
+
+  /* favourites + identity */
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-fav]');
+    if (b) { e.stopPropagation(); toggleFav(b.dataset.fav); }
+  });
+  $('#whoami').addEventListener('click', () => openGate(Team.session.pass ? 'pick' : 'pass'));
+  $('#gate-pass').addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = e.submitter || e.currentTarget.querySelector('[type=submit]');
+    btn.disabled = true;
+    Team.session.pass = $('#gate-pass-input').value.trim();
+    const ok = await refreshTeam({ quiet: true }).catch(() => false);
+    btn.disabled = false;
+    if (!ok) {
+      $('#gate-pass-error').textContent = Team.message(team.lastError || { code: 'bad_pass' });
+      $('#gate-pass-input').select();
+      return;
+    }
+    $('#gate-pass-input').value = '';
+    renderAll();
+    openGate('pick');
+  });
+  $('#pick-list').addEventListener('click', e => {
+    const b = e.target.closest('[data-pick]');
+    if (!b) return;
+    team.me = b.dataset.pick;
+    Team.session.user = team.me;
+    closeGate();
+    rerenderAfterTeamChange();
+    toast(`${userById(team.me).name} 上線中`);
+  });
+  document.querySelectorAll('[data-gate-skip]').forEach(b => b.addEventListener('click', () => {
+    sessionStorage.setItem('oc.skip', '1');
+    closeGate();
+  }));
+  $('#gate-logout').addEventListener('click', () => {
+    team.me = '';
+    Team.session.user = '';
+    Team.session.pass = '';
+    team.users = []; team.favs = new Map();
+    state.selected.fav.clear();
+    closeGate();
+    rerenderAfterTeamChange();
+    toast('已登出這台電腦');
+  });
+  // pick up teammates' new favourites when coming back to the tab
+  document.addEventListener('visibilitychange', async () => {
+    if (document.visibilityState === 'visible' && await refreshTeam({ quiet: true })) rerenderAfterTeamChange();
+  });
 
   const submit = $('#submit-link');
   if (CONFIG.repo) {
@@ -438,6 +642,15 @@ async function init() {
     $('#count').textContent = '資料載入失敗，請稍後再試。';
     console.error('load failed', e);
   }
+  await initTeam();
+}
+
+async function initTeam() {
+  if (!Team.enabled()) return;
+  team.me = Team.session.user;
+  renderWhoami();
+  if (await refreshTeam()) rerenderAfterTeamChange();
+  if (!team.me && !sessionStorage.getItem('oc.skip')) openGate(Team.session.pass ? 'pick' : 'pass');
 }
 
 init();
