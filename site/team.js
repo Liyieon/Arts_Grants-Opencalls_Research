@@ -24,6 +24,13 @@ const Team = (() => {
     duplicate_name: '有兩位使用者同名，請改成不同的名字。',
     empty_name: '每位使用者都要有名字。',
     bad_color: '顏色格式不對。',
+    missing_title: '請填標題。',
+    bad_url: '原始連結要是 http:// 或 https:// 開頭的網址。',
+    missing_type: '請選類型。',
+    missing_region: '請選地區。',
+    bad_deadline: '截止日格式不對，請用日期選擇器。',
+    too_many: '短時間內送出太多筆，請 10 分鐘後再試。',
+    bad_submission: '表單內容讀不到，請重新整理再試。',
   };
 
   function configure(url) { if (url) apiUrl = url; }
@@ -59,6 +66,7 @@ const Team = (() => {
   const api = {
     state: pass => call('state', { pass }),
     toggle: (pass, user, item, on) => call('toggle', { pass, user, item, on }),
+    submit: (pass, user, sub) => call('submit', { pass, user, sub }),
     adminGet: admin => call('admin_get', { admin }),
     adminSave: (admin, users) => call('admin_save', { admin, users }),
   };
@@ -90,6 +98,16 @@ const Team = (() => {
       if (p.on) db.favorites.push([p.user, p.item]);
       save();
       return { ok: true };
+    }
+    if (action === 'submit') {
+      if (p.pass !== 'demo') fail('bad_pass');
+      if (!db.users.some(u => u.id === p.user && u.active)) fail('unknown_user');
+      const s = p.sub || {};
+      if (!s.title) fail('missing_title');
+      if (!/^https?:\/\/\S+$/.test(s.url || '')) fail('bad_url');
+      if (!s.type) fail('missing_type');
+      if (!s.region) fail('missing_region');
+      return { ok: true, id: 's' + Date.now().toString(36) };
     }
     if (p.admin !== 'admin') fail('bad_admin');
     if (action === 'admin_get') return { ok: true, users: db.users };

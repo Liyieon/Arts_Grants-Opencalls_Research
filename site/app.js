@@ -2,7 +2,7 @@
 
 /* ── 設定 ── */
 const CONFIG = {
-  repo: 'Liyieon/Arts_Grants-Opencalls_Research',  // 設定後「提交消息」會連到 Issue 表單
+  repo: 'Liyieon/Arts_Grants-Opencalls_Research',  // 後台關閉時，「提交消息」改連到 GitHub Issue 表單
   closingSoonDays: 14,
   dataUrl: '../data/opportunities.json',
   sourcesUrl: '../data/sources_status.json',
@@ -612,13 +612,78 @@ function bindEvents() {
     if (document.visibilityState === 'visible' && await refreshTeam({ quiet: true })) rerenderAfterTeamChange();
   });
 
-  const submit = $('#submit-link');
-  if (CONFIG.repo) {
-    submit.href = `https://github.com/${CONFIG.repo}/issues/new?template=submit-call.yml`;
-  } else {
-    submit.setAttribute('aria-disabled', 'true');
-    submit.title = 'GitHub repo 尚未設定（site/app.js 的 CONFIG.repo）';
-    submit.addEventListener('click', e => e.preventDefault());
+  $('#submit-open').addEventListener('click', openSubmit);
+  $('#submit').querySelector('[data-sub-close]').addEventListener('click', () => $('#submit').close());
+  $('#sub-form').addEventListener('submit', sendSubmit);
+}
+
+/* ── 提交消息（網頁表單 → 後台試算表「人工提交」） ── */
+function openSubmit() {
+  if (!Team.enabled()) {   // no backend: fall back to the GitHub issue form
+    if (CONFIG.repo) window.open(`https://github.com/${CONFIG.repo}/issues/new?template=submit-call.yml`, '_blank', 'noopener');
+    return;
+  }
+  if (!team.me) {
+    toast('先選擇使用者，才能提交消息');
+    openGate(Team.session.pass ? 'pick' : 'pass');
+    return;
+  }
+  $('#sub-error').textContent = '';
+  $('#submit').showModal();
+  $('#sub-form').elements.title.focus();
+}
+
+function readSubmit(form) {
+  const f = form.elements;
+  const checked = name => [...form.querySelectorAll(`input[name="${name}"]:checked`)].map(i => i.value);
+  return {
+    title: f.title.value.trim(), url: f.url.value.trim(), type: f.type.value, region: f.region.value,
+    deadline: f.deadline.value, org: f.org.value.trim(), fields: checked('fields'),
+    eligibility: checked('eligibility'), amount: f.amount.value.trim(), fee: f.fee.value,
+    summary: f.summary.value.trim(), via: f.via.value,
+  };
+}
+
+/* Same checks as the backend, so most mistakes are caught before sending */
+function checkSubmit(sub) {
+  if (!sub.title) return ['missing_title', 'title'];
+  if (!/^https?:\/\/[^\s<>"']+$/.test(sub.url)) return ['bad_url', 'url'];
+  if (!sub.type) return ['missing_type', 'type'];
+  if (!sub.region) return ['missing_region', 'region'];
+  if (sub.deadline && !/^20\d\d-\d\d-\d\d$/.test(sub.deadline)) return ['bad_deadline', 'deadline'];
+  return null;
+}
+
+async function sendSubmit(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = form.querySelector('[type=submit]');
+  const sub = readSubmit(form);
+  const bad = checkSubmit(sub);
+  if (bad) {
+    $('#sub-error').textContent = Team.message({ code: bad[0] });
+    form.elements[bad[1]].focus();
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = '送出中…';
+  $('#sub-error').textContent = '';
+  try {
+    await Team.submit(Team.session.pass, team.me, sub);
+    form.reset();
+    $('#submit').close();
+    toast('已送出，約一小時內會出現在網站上');
+  } catch (err) {
+    $('#sub-error').textContent = Team.message(err);
+    if (err.code === 'unknown_user' || err.code === 'bad_pass') {
+      $('#submit').close();
+      await refreshTeam({ quiet: true });
+      rerenderAfterTeamChange();
+      openGate(Team.session.pass ? 'pick' : 'pass');
+    }
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '送出';
   }
 }
 

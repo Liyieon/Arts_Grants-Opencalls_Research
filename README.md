@@ -2,7 +2,7 @@
 
 蒐集國內外新媒體、影像、創作計畫的徵件、補助、駐村、合作消息，用標籤篩選，每週一自動更新並標出新增與變更。
 
-> 目前完成第一到第四階段與團隊收藏：自動爬取、整理、每週更新、Issue 表單提交、GitHub Pages 部署。
+> 目前完成第一到第四階段與團隊功能：自動爬取、整理、每週更新、網頁內提交表單、團隊收藏、試算表分類總表、GitHub Pages 部署。
 
 ## 使用方式（給夥伴）
 
@@ -10,7 +10,7 @@
 - 篩選結果會寫進網址，直接複製網址就能分享同一組條件。
 - 已截止的項目預設隱藏，勾「顯示已截止」或篩選「狀態：已截止」即可看到。
 - 卡片上的標記：`新` 本週新增、`已變更` 本週內容有更動；左上角圓點是剩餘天數，實心＝14 天內截止。
-- 看到社群上（FB / X / IG / Muse 整理）的消息，按「提交消息」填表（GitHub Issue 表單，需要是 repo 協作者）。
+- 看到社群上（FB / X / IG / Muse 整理）的消息，按「提交消息」在跳出的視窗填寫送出（需先輸入團隊密語、選好名字）。
 
 ## 本機預覽
 
@@ -81,15 +81,16 @@ py -m venv .venv
 | 工作流程 | 何時跑 | 做什麼 |
 |---|---|---|
 | `weekly.yml` | 每週一 08:00（台灣），或在 Actions 頁手動 Run | 爬取 → 規則整理 → Claude Code 校對（最多 40 筆）→ 合併 → commit |
-| `inbox.yml` | 有人用「提交消息」表單開 Issue | 檢查欄位 → 收錄 → 回覆並關閉 Issue；格式錯會留言請對方修改 |
-| `deploy.yml` | main 有更新，或上面兩個跑完 | 把網站與資料發布到 GitHub Pages |
+| `submissions.yml` | 每小時，或網站有人送出後立刻（後台設了 `GH_TOKEN`） | 讀試算表「人工提交」→ 檢查欄位 → 寫入 `data/inbox/` → 重建 → commit → 觸發部署；沒變動就什麼都不做 |
+| `inbox.yml` | 有人用 GitHub Issue 表單提交（備用管道，只收協作者） | 檢查欄位 → 收錄 → 回覆並關閉 Issue；格式錯會留言請對方修改 |
+| `deploy.yml` | main 有更新，或 weekly / inbox 跑完，或 submissions 推送後 | 把網站與資料發布到 GitHub Pages，再通知試算表刷新 |
 
 一次性設定（repo 擁有者）：
 
 1. Settings → Pages → Source 選 **GitHub Actions**。
 2. 在自己電腦執行 `claude setup-token`，把產生的 token 存到 Settings → Secrets and variables → Actions，名稱 `CLAUDE_CODE_OAUTH_TOKEN`。不要貼到聊天、Issue 或程式碼裡。
    沒設也能跑，只是不做 AI 校對。AI 用量算在你的 Claude 訂閱額度內。
-3. Settings → Collaborators 加入夥伴。表單只收錄協作者的提交（repo 是公開的，避免陌生人灌資料）。
+3. （選用）Settings → Collaborators 加入夥伴，他們才能用 GitHub Issue 備用管道提交。
 
 安全設計：詳情頁文字視為不可信資料。AI 步驟只給讀寫檔案的工具（不能執行指令、不能上網），之後只保留它在 `data/ai/` 的變更。
 
@@ -97,17 +98,33 @@ py -m venv .venv
 
 打開網站會先問團隊密語、再選「你是哪位」，選完右上角顯示「<名字> 上線中」。之後每張卡片右下角的書籤可以收藏；別人的收藏會在標籤旁顯示他的顏色圓點，篩選面板也多一組「收藏」。密語與身分記在這台電腦的瀏覽器裡，下次不用再輸入。不知道密語的人照樣能瀏覽，只是不能收藏。
 
-使用者清單與收藏存在一份 Google 試算表，由 Apps Script 提供讀寫（`backend/apps-script.gs`），不花錢。
+使用者清單、收藏與網頁提交都存在一份 Google 試算表，由 Apps Script 提供讀寫（`backend/apps-script.gs`），不花錢。
+
+試算表分頁：
+
+| 分頁 | 內容 | 誰寫入 |
+|---|---|---|
+| `users` | 使用者名單 | 後台頁 |
+| `favorites` | 每一筆收藏一列：收藏時間、使用者、項目標題、截止日、狀態、類型、領域、地區、資格、主辦、金額、連結、來源。前兩欄 `user_id`、`item_id` 給網站讀，**請勿手動修改**；其餘欄位每次收藏、改名、同步時自動重寫 | 網站、後台頁、同步 |
+| `人工提交` | 網站「提交消息」送出的每一筆；`狀態` 欄：待收錄 / 已收錄 / 已下架 / 刪除 | 網站送出；狀態由同步更新；可手動修改 |
+| `自動蒐集` | 網站自動抓到的全部項目，依截止日排序；`收藏者` 欄列出收藏了這筆的人 | 同步，每次覆寫；收藏者隨收藏即時更新 |
+| `被阻擋來源` | 不自動抓（Cloudflare、robots 禁止、需 JavaScript、每年一次）或目前抓取失敗的來源，附網址、原因、上次成功時間 | 同步，每次覆寫 |
+| `_items`（隱藏） | 網站上全部項目的對照表，用來把收藏的 id 換成文字 | 同步，每次覆寫 |
+
+同步時機：每次網站部署完成後（`deploy.yml` 呼叫 `?action=sync`，指定該次 commit），加上每天 09:00 一次。資料來源是 repo 裡公開的 `data/*.json`。
+
+改「人工提交」某一列，一小時內網站跟著更新；把 `狀態` 改成 `刪除` 或刪掉整列，網站就拿掉它。提交者名字只留在試算表，不進公開資料。
 
 ### 一次性設定（管理者）
 
 1. 開一份新的 Google 試算表 → 擴充功能 → Apps Script，把 `backend/apps-script.gs` 全部貼上，存檔。
-2. 上方函式選單選 `setup` → 執行（第一次會要求授權）。試算表會多出 `users`（已填入張揚、子子、小連）和 `favorites` 兩個分頁。
+2. 上方函式選單選 `setup` → 執行（第一次會要求授權，包含「連線到外部服務」與「定時執行」）。試算表會多出 `users`（已填入張揚、子子、小連）、`favorites`、`人工提交`、`自動蒐集`、`被阻擋來源`（和隱藏的 `_items`），並建立每天 09:00 的同步；既有收藏會在這時補上文字欄位。已經跑過舊版 `setup` 的話，更新程式碼後再跑一次即可，已有資料不會被覆蓋。
 3. 專案設定（齒輪）→ 指令碼屬性，新增兩個：
    - `TEAM_PASS`：團隊密語，告訴夥伴。
    - `ADMIN_PASS`：管理密碼，只有你知道。兩個請用不同的值。
 4. 部署 → 新增部署作業 → 類型「網頁應用程式」，執行身分「我」，存取權「所有人」→ 部署，複製結尾是 `/exec` 的網址。
 5. 把網址填進 `site/team.js` 最上面的 `API_URL`，commit、推送。
+6. （選用）讓提交幾分鐘內就上線：GitHub → Settings → Developer settings → Fine-grained tokens → 建一個只限這個 repo、權限只開 **Actions: Read and write** 的 token，存到 Apps Script 指令碼屬性 `GH_TOKEN`。沒設的話每小時整點過 23 分收一次。token 只放在指令碼屬性，不要貼到聊天或程式碼。
 
 之後改了 Apps Script 程式碼，要用「管理部署作業 → 編輯 → 新版本」更新，網址不變。
 
@@ -119,12 +136,12 @@ py -m venv .venv
 
 ### 本機測試（不用部署）
 
-網址加 `?mock=1`（只在 localhost 有效）會改用瀏覽器裡的假後台：團隊密語 `demo`、管理密碼 `admin`，資料存在 localStorage。
+網址加 `?mock=1`（只在 localhost 有效）會改用瀏覽器裡的假後台：團隊密語 `demo`、管理密碼 `admin`，資料存在 localStorage。提交表單在假後台只檢查欄位，不會寫入任何地方。
 
 ### 用 Meta Muse 找社群消息
 
 在 Muse 問類似：「列出 @帳號A、@帳號B 最近兩週發的徵件、補助、駐村貼文，每則給我標題、截止日、金額、原始貼文連結。」
-打開原始貼文確認後，用網站右上角「提交消息」填表，消息來源選「Muse 整理」。
+打開原始貼文確認後，用網站右上角「提交消息」填寫，消息來源選「Muse 整理」。
 
 ## 結構
 
@@ -138,9 +155,10 @@ data/raw/                   各來源列表頁候選項目（scraper.main 產生
 data/details/               詳情頁文字快取
 data/ai/                    AI 整理結果（每筆一檔）
 data/changelog/             每次執行的新增/變更/移除紀錄
-scraper/                    main.py（爬列表）、build.py（整理合併）、extract.py、taxonomy.py、fetchers/、prompts/enrich.md
+data/inbox/                 夥伴提交（s*.json 來自網站表單、數字檔名來自 Issue）
+scraper/                    main.py（爬列表）、build.py（整理合併）、inbox.py（收提交）、extract.py、taxonomy.py、fetchers/、prompts/enrich.md
 site/                       網站：index.html、app.js、styles.css、team.js（收藏後台連線）、manage-*.html＋admin.js（使用者管理）
-backend/apps-script.gs      團隊收藏後台（貼到 Google 試算表的 Apps Script）
+backend/apps-script.gs      團隊後台：收藏、提交、試算表同步（貼到 Google 試算表的 Apps Script）
 index.html                  導向 site/
 ```
 
@@ -169,7 +187,7 @@ index.html                  導向 site/
 
 ## 設定
 
-- `site/app.js` 的 `CONFIG.repo`：填入 GitHub repo（如 `your-org/arts-opencalls`）後，「提交消息」會連到 Issue 表單。
+- `site/app.js` 的 `CONFIG.repo`：GitHub repo。`API_URL` 空白（沒有後台）時，「提交消息」改連到這個 repo 的 Issue 表單。
 - `CONFIG.closingSoonDays`：「即將截止」的天數門檻，預設 14。
 - `site/team.js` 的 `API_URL`：團隊收藏後台網址（見「團隊收藏」）。空白時不顯示收藏功能。
 

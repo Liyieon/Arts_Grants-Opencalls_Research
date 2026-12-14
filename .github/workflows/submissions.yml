@@ -1,0 +1,47 @@
+# Pulls the website's submission form (Apps Script sheet 人工提交) into data/inbox/ and rebuilds.
+# Runs hourly; the Apps Script also starts it right after a submission when GH_TOKEN is set there.
+name: submissions
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write   # to start deploy after a push (bot pushes don't trigger it)
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull submissions   # stdlib only, so quiet hours cost a few seconds
+        id: pull
+        run: |
+          python -m scraper.inbox --pull
+          if [ -n "$(git status --porcelain data/inbox)" ]; then echo "changed=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Rebuild and push
+        if: steps.pull.outputs.changed == '1'
+        run: |
+          pip install -r requirements.txt
+          python -m scraper.build --no-fetch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "inbox: sync web submissions" || exit 0
+          git pull --rebase
+          git push
+          gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

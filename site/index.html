@@ -17,7 +17,7 @@
     <nav class="nav" aria-label="頁面">
       <a href="#list" data-view-link="list" class="is-active">目錄</a>
       <a href="#sources" data-view-link="sources">來源</a>
-      <a href="#" id="submit-link" class="btn-raised" target="_blank" rel="noopener">提交消息</a>
+      <button type="button" id="submit-open" class="btn-raised">提交消息</button>
       <button type="button" id="whoami" class="btn-raised whoami" hidden></button>
     </nav>
   </header>
@@ -128,6 +128,48 @@
         <button type="button" class="text-btn" id="gate-logout" hidden>登出這台電腦</button>
       </div>
     </div>
+  </dialog>
+
+  <dialog id="submit" class="gate sub" aria-labelledby="submit-title">
+    <form id="sub-form" novalidate>
+      <h2 id="submit-title">提交消息</h2>
+      <p class="muted">在社群、Muse 或別處看到的徵件與補助，填好送出後約一小時內出現在網站上。</p>
+      <div class="sub-grid">
+        <label class="field sub-wide"><span>標題</span><input name="title" maxlength="200" required></label>
+        <label class="field sub-wide"><span>原始連結</span><input name="url" type="url" inputmode="url" placeholder="https://" required></label>
+        <label class="field"><span>類型</span><select name="type" required><option value="">選擇</option><option>徵件</option><option>補助</option><option>駐村</option><option>合作/委託</option><option>獎項</option><option>展演徵件</option></select></label>
+        <label class="field"><span>地區</span><select name="region" required><option value="">選擇</option><option>台灣</option><option>亞洲</option><option>歐洲</option><option>北美</option><option>全球/線上</option></select></label>
+        <label class="field"><span>截止日</span><input name="deadline" type="date"><small>常態受理就留空</small></label>
+        <label class="field"><span>主辦單位</span><input name="org" maxlength="100"></label>
+        <fieldset class="field sub-wide sub-chips"><legend>領域</legend>
+          <label><input type="checkbox" name="fields" value="新媒體"><span>新媒體</span></label>
+          <label><input type="checkbox" name="fields" value="影像/錄像"><span>影像/錄像</span></label>
+          <label><input type="checkbox" name="fields" value="動態影像/動畫"><span>動態影像/動畫</span></label>
+          <label><input type="checkbox" name="fields" value="聲音"><span>聲音</span></label>
+          <label><input type="checkbox" name="fields" value="互動/裝置"><span>互動/裝置</span></label>
+          <label><input type="checkbox" name="fields" value="AI/生成"><span>AI/生成</span></label>
+          <label><input type="checkbox" name="fields" value="XR/沉浸"><span>XR/沉浸</span></label>
+          <label><input type="checkbox" name="fields" value="科技藝術"><span>科技藝術</span></label>
+          <label><input type="checkbox" name="fields" value="跨域"><span>跨域</span></label>
+        </fieldset>
+        <fieldset class="field sub-wide sub-chips"><legend>資格</legend>
+          <label><input type="checkbox" name="eligibility" value="個人"><span>個人</span></label>
+          <label><input type="checkbox" name="eligibility" value="團體"><span>團體</span></label>
+          <label><input type="checkbox" name="eligibility" value="學生/青年"><span>學生/青年</span></label>
+          <label><input type="checkbox" name="eligibility" value="限國籍"><span>限國籍</span></label>
+          <label><input type="checkbox" name="eligibility" value="不限"><span>不限</span></label>
+        </fieldset>
+        <label class="field"><span>金額</span><input name="amount" maxlength="80" placeholder="例：最高 NT$300,000"></label>
+        <label class="field"><span>報名費</span><select name="fee"><option value="">不確定</option><option>免報名費</option><option>需報名費</option></select></label>
+        <label class="field sub-wide"><span>摘要</span><textarea name="summary" rows="3" maxlength="400"></textarea></label>
+        <label class="field"><span>消息來源</span><select name="via"><option>手動</option><option>Muse 整理</option><option>其他</option></select></label>
+      </div>
+      <p class="gate-error" id="sub-error" role="alert"></p>
+      <div class="gate-actions">
+        <button type="submit" class="btn-solid">送出</button>
+        <button type="button" class="text-btn" data-sub-close>取消</button>
+      </div>
+    </form>
   </dialog>
 
   <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>

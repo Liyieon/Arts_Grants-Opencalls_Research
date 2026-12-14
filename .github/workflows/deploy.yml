@@ -1,5 +1,6 @@
 # Publish the site to GitHub Pages (Settings → Pages → Source: GitHub Actions).
-# Bot pushes from weekly/inbox don't fire `push`, so this also runs when those workflows finish.
+# Bot pushes from weekly/inbox don't fire `push`, so this also runs when those workflows finish;
+# `submissions` starts it by workflow_dispatch only when it pushed something.
 name: deploy
 
 on:
@@ -43,3 +44,9 @@ jobs:
           path: _site
       - id: pages
         uses: actions/deploy-pages@v4
+
+      - name: Refresh the team Google Sheet   # best effort; the sheet also refreshes daily on its own
+        continue-on-error: true
+        run: |
+          url=$(grep -oE "https://script\.google\.com/macros/s/[A-Za-z0-9_-]+/exec" site/team.js | head -1)
+          [ -n "$url" ] && curl -sSL --max-time 90 "$url?action=sync&ref=$(git rev-parse HEAD)" || true
