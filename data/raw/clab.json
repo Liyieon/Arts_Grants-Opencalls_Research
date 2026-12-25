@@ -1,12 +1,39 @@
 {
   "source_id": "clab",
-  "fetched_at": "2026-12-11T09:55:26Z",
-  "page_hash": "adb8c20bc1ee6ff3",
+  "fetched_at": "2026-12-25T10:41:45Z",
+  "page_hash": "0d4e8d32a6958cf4",
   "items": [
     {
       "source_id": "clab",
+      "title": "「2027龐畢度IRCAM ManiFeste國際交流計畫」徵選起跑",
+      "url": "https://clab.org.tw/news/2027-ircam-manifeste-open-call",
+      "date": "2026-12-21",
+      "snippet": "",
+      "extra": {},
+      "key": "d5478da40e4a1635"
+    },
+    {
+      "source_id": "clab",
+      "title": "2027年「CREATORS創作／研發支持計畫」徵件公告",
+      "url": "https://clab.org.tw/news/2027-creators-open-call",
+      "date": "2026-12-15",
+      "snippet": "",
+      "extra": {},
+      "key": "6c3aa172edc7d44b"
+    },
+    {
+      "source_id": "clab",
+      "title": "2027「IRCAM聲鬥陣：創作新秀進駐計畫」徵件起跑",
+      "url": "https://clab.org.tw/news/sound-off-2027-open-call",
+      "date": "2026-12-14",
+      "snippet": "",
+      "extra": {},
+      "key": "fa7d07550d067b9e"
+    },
+    {
+      "source_id": "clab",
       "title": "FUTURE VISION LAB 2027年展演計畫 開放徵件",
-      "url": "https://clab.org.tw/zh/news/future-vision-lab-2027-open-call",
+      "url": "https://clab.org.tw/news/future-vision-lab-2027-open-call",
       "date": "2026-11-17",
       "snippet": "",
       "extra": {},
@@ -15,7 +42,7 @@
     {
       "source_id": "clab",
       "title": "【徵件公告】2026「空總限動光廊」影像創作徵件公告",
-      "url": "https://clab.org.tw/zh/news/kong-zong-in-motion-opencall",
+      "url": "https://clab.org.tw/news/kong-zong-in-motion-opencall",
       "date": "2026-08-17",
       "snippet": "",
       "extra": {},
@@ -24,7 +51,7 @@
     {
       "source_id": "clab",
       "title": "臺灣聲響實驗室X法國IRCAM，第七屆「IRCAM工作坊」學員徵選開跑",
-      "url": "https://clab.org.tw/zh/news/7th-ircam-workshop-open-call",
+      "url": "https://clab.org.tw/news/7th-ircam-workshop-open-call",
       "date": "2026-08-13",
       "snippet": "",
       "extra": {},
@@ -33,20 +60,11 @@
     {
       "source_id": "clab",
       "title": "【徵件公告】沉浸式實驗室國際共創工作營徵選公告",
-      "url": "https://clab.org.tw/zh/news/open-call-immersive-labs-in-taipei",
+      "url": "https://clab.org.tw/news/open-call-immersive-labs-in-taipei",
       "date": "2026-08-03",
       "snippet": "",
       "extra": {},
       "key": "0fc6a93e35b6f532"
-    },
-    {
-      "source_id": "clab",
-      "title": "動畫創作者基地「第四屆動畫新秀孵育計畫」徵件起跑",
-      "url": "https://clab.org.tw/zh/news/2026antproject",
-      "date": "2026-04-28",
-      "snippet": "",
-      "extra": {},
-      "key": "516bea5523d66ba7"
     }
   ]
 }

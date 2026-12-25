@@ -1,8 +1,53 @@
 {
   "source_id": "transartists",
-  "fetched_at": "2026-12-11T09:57:47Z",
-  "page_hash": "ddd40524677e8857",
+  "fetched_at": "2026-12-25T10:42:06Z",
+  "page_hash": "3a9f784a27939fef",
   "items": [
+    {
+      "source_id": "transartists",
+      "title": "Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’",
+      "url": "https://www.transartists.org/en/news/recreate-europe-residencies-2027-recovery-war-and-aggression",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "243811f5e4249368"
+    },
+    {
+      "source_id": "transartists",
+      "title": "Artist Residency Open Calls at The Watermill Center",
+      "url": "https://www.transartists.org/en/news/artist-residency-open-calls-watermill-center",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "ec08d73f3cc8616c"
+    },
+    {
+      "source_id": "transartists",
+      "title": "ren AiR - a digital residency",
+      "url": "https://www.transartists.org/en/news/ren-air-digital-residency",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "edfe44d3d60dd95b"
+    },
+    {
+      "source_id": "transartists",
+      "title": "Jester: Development residencies 2027-28",
+      "url": "https://www.transartists.org/en/news/jester-development-residencies-2027-28",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "729323397ce88e71"
+    },
+    {
+      "source_id": "transartists",
+      "title": "Group Residency 2027 at Scottish Sculpture Workshop",
+      "url": "https://www.transartists.org/en/news/group-residency-2027-scottish-sculpture-workshop",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "670dd75fbdfba025"
+    },
     {
       "source_id": "transartists",
       "title": "AIR InSILo 2027",
@@ -47,51 +92,6 @@
       "snippet": "",
       "extra": {},
       "key": "5b137606beacb7ed"
-    },
-    {
-      "source_id": "transartists",
-      "title": "OBRAS- Marble carving residency and workshop",
-      "url": "https://www.transartists.org/en/news/obras-marble-carving-residency-and-workshop",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "21f35077ee50ed12"
-    },
-    {
-      "source_id": "transartists",
-      "title": "Way Beyond - Thematic residency in Finland, 2027",
-      "url": "https://www.transartists.org/en/news/way-beyond-thematic-residency-finland-2027",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "7893832eddc0dabb"
-    },
-    {
-      "source_id": "transartists",
-      "title": "Open Call Arcus",
-      "url": "https://www.transartists.org/en/news/open-call-arcus",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "dbd25b1bec4d3dbd"
-    },
-    {
-      "source_id": "transartists",
-      "title": "TRACES Art & Science @ Energypolis",
-      "url": "https://www.transartists.org/en/news/traces-art-science-energypolis",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "c3edce1108cbf665"
-    },
-    {
-      "source_id": "transartists",
-      "title": "Follow Fluxus - Scholarship 2026/27",
-      "url": "https://www.transartists.org/en/news/follow-fluxus-scholarship-202627",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "3a344dd1f3ef6728"
     }
   ]
 }

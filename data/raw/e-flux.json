@@ -1,6 +1,25 @@
 {
   "source_id": "e-flux",
-  "fetched_at": "2026-12-11T09:55:33Z",
-  "page_hash": "e3b0c44298fc1c14",
-  "items": []
+  "fetched_at": "2026-12-25T10:41:54Z",
+  "page_hash": "a02befd9a8e6e42e",
+  "items": [
+    {
+      "source_id": "e-flux",
+      "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
+      "url": "https://www.e-flux.com/announcements/6788913/call-for-applications-japanese-artists-abroad-support-program-for-international-biennales",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "520b078ff35b6f54"
+    },
+    {
+      "source_id": "e-flux",
+      "title": "Roxana Marcoci receives the 2026 Bega Art Prize",
+      "url": "https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "bf09bed4f2e4fbd6"
+    }
+  ]
 }

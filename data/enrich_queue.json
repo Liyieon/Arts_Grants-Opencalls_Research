@@ -1,48 +1,144 @@
 {
-  "generated_at": "2026-12-15T16:46:08+08:00",
+  "generated_at": "2026-12-25T18:42:07+08:00",
   "items": [
     {
-      "key": "74d435cfaef56ab4",
-      "source_id": "ars-electronica",
-      "source_name": "Ars Electronica / Prix Ars Electronica",
-      "title": "Prix Ars Electronica 2027",
-      "url": "https://ars.electronica.art/en/prix-ars-electronica-2027/",
-      "detail_path": "data/details/74d435cfaef56ab4.txt",
+      "key": "8df259d672f28247",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "West Bay View Foundation Fellowship 2027",
+      "url": "https://www.artconnect.com/opportunity/r6ecS1WI9hGvlpsZrPDhM",
+      "detail_path": "data/details/8df259d672f28247.txt",
       "list_extra": {},
-      "text_hash": "7dc7e6d0424a9aaf",
+      "text_hash": "ce8087464d043a8f",
       "rule": {
-        "title": "Prix Ars Electronica 2027",
+        "title": "West Bay View Foundation Fellowship 2027",
         "title_en": "",
-        "org": "Ars Electronica / Prix Ars Electronica",
-        "type": "獎項",
+        "org": "ArtConnect Opportunities",
+        "type": "補助",
         "fields": [
-          "新媒體",
-          "動態影像/動畫",
-          "AI/生成"
+          "聲音",
+          "XR/沉浸"
         ],
-        "region": "歐洲",
+        "region": "北美",
         "eligibility": [
-          "限國籍"
+          "團體",
+          "學生/青年"
         ],
-        "deadline": null,
+        "deadline": "2027-02-22",
         "open_date": null,
-        "amount": "10,000 euros",
+        "amount": "$30,000",
         "fee": "",
-        "summary": "and a prominent appearance at the renowned Ars Electronica Festival in Linz By starting the content, you agree that data will be transmitted to www.youtube.com.",
+        "summary": "Artists with papermaking training and an MFA Applicants able to relocate to New York Artists authorized to work in the US No visa sponsorship offered",
         "relevant": true
       }
     },
     {
-      "key": "0df7c171143c4f27",
+      "key": "9caa11f088c42668",
       "source_id": "artconnect",
       "source_name": "ArtConnect Opportunities",
-      "title": "Open Call for Exhibition Proposals 2027-28",
-      "url": "https://www.artconnect.com/opportunity/-2wXDpHQRPPSagyFT9Yat",
-      "detail_path": "data/details/0df7c171143c4f27.txt",
+      "title": "CICA Contemporary Art Solo Show Series Spring 2027",
+      "url": "https://www.artconnect.com/opportunity/R5oPIUxHSr6Y5dxkTPyG6",
+      "detail_path": "data/details/9caa11f088c42668.txt",
       "list_extra": {},
-      "text_hash": "1f82ee34dacbf406",
+      "text_hash": "93e1b819e5f71267",
       "rule": {
-        "title": "Open Call for Exhibition Proposals 2027-28",
+        "title": "CICA Contemporary Art Solo Show Series Spring 2027",
+        "title_en": "",
+        "org": "ArtConnect Opportunities",
+        "type": "駐村",
+        "fields": [
+          "新媒體",
+          "影像/錄像",
+          "聲音",
+          "互動/裝置"
+        ],
+        "region": "亞洲",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": "2026-12-26",
+        "open_date": null,
+        "amount": "",
+        "fee": "需報名費",
+        "summary": "Artists seeking a solo exhibition Artists working across any visual medium Applicants comfortable paying entry fees One-week solo show, roughly 44 m²",
+        "relevant": true
+      }
+    },
+    {
+      "key": "7834b73410bdaf59",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "Publication in Art Magazine, Times Square billboard showcase",
+      "url": "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2",
+      "detail_path": "data/details/7834b73410bdaf59.txt",
+      "list_extra": {},
+      "text_hash": "e7e0dbf70e13ce7a",
+      "rule": {
+        "title": "Publication in Art Magazine, Times Square billboard showcase",
+        "title_en": "",
+        "org": "ArtConnect Opportunities",
+        "type": "駐村",
+        "fields": [
+          "影像/錄像",
+          "聲音",
+          "互動/裝置",
+          "跨域"
+        ],
+        "region": "歐洲",
+        "eligibility": [
+          "團體",
+          "學生/青年"
+        ],
+        "deadline": "2026-12-27",
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "Emerging visual artists seeking publication Artists of any country, 18+ Artists working in any visual medium Times Square billboard showcase optional",
+        "relevant": true
+      }
+    },
+    {
+      "key": "01805837ddaeaff4",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "Open Call for Photographers — Visual Poetry Journal",
+      "url": "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
+      "detail_path": "data/details/01805837ddaeaff4.txt",
+      "list_extra": {},
+      "text_hash": "bfbc23dee281cb86",
+      "rule": {
+        "title": "Open Call for Photographers — Visual Poetry Journal",
+        "title_en": "",
+        "org": "ArtConnect Opportunities",
+        "type": "徵件",
+        "fields": [
+          "影像/錄像",
+          "聲音"
+        ],
+        "region": "歐洲",
+        "eligibility": [
+          "團體",
+          "不限"
+        ],
+        "deadline": "2026-12-27",
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "Photographers seeking magazine publication Artists of any nationality Photographers with a poetic visual style No payment to artists mentioned Billboard showcase only a possibility",
+        "relevant": true
+      }
+    },
+    {
+      "key": "3ecde0e3064f31a7",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "Exhibition in Madrid, Spain",
+      "url": "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80",
+      "detail_path": "data/details/3ecde0e3064f31a7.txt",
+      "list_extra": {},
+      "text_hash": "8f29ed19406926b3",
+      "rule": {
+        "title": "Exhibition in Madrid, Spain",
         "title_en": "",
         "org": "ArtConnect Opportunities",
         "type": "展演徵件",
@@ -55,124 +151,94 @@
         "region": "歐洲",
         "eligibility": [
           "團體",
-          "學生/青年"
+          "限國籍",
+          "不限"
         ],
-        "deadline": "2026-12-14",
+        "deadline": "2026-12-27",
         "open_date": null,
         "amount": "",
-        "fee": "",
-        "summary": "The Alexander Brest Gallery Artists based in the continental US Curators proposing group exhibitions Emerging or established artists in any medium",
+        "fee": "免報名費",
+        "summary": "Artists working in any medium Artists seeking international exhibition exposure Photographers and visual creators No application fee to submit Open to all nationalities and discipl…",
         "relevant": true
       }
     },
     {
-      "key": "7eb81255337e0413",
+      "key": "336c1393c8e2e30c",
       "source_id": "artconnect",
       "source_name": "ArtConnect Opportunities",
-      "title": "WHAT WE CAN CARRY - A Three Week Marble Carving Workshop",
-      "url": "https://www.artconnect.com/opportunity/5J8yQZwCc3O86uKuQ3_lb",
-      "detail_path": "data/details/7eb81255337e0413.txt",
+      "title": "The Value of a Quality Human-Authored Review",
+      "url": "https://www.artconnect.com/opportunity/6wIBH76LqyXOxnl4LLbi3",
+      "detail_path": "data/details/336c1393c8e2e30c.txt",
       "list_extra": {},
-      "text_hash": "4b9fe0cc87b2d7b6",
+      "text_hash": "4b630b8aa089f06b",
       "rule": {
-        "title": "WHAT WE CAN CARRY - A Three Week Marble Carving Workshop",
+        "title": "The Value of a Quality Human-Authored Review",
         "title_en": "",
         "org": "ArtConnect Opportunities",
         "type": "駐村",
         "fields": [
-          "聲音"
+          "影像/錄像",
+          "聲音",
+          "互動/裝置",
+          "跨域"
         ],
         "region": "全球/線上",
         "eligibility": [
           "團體"
         ],
-        "deadline": "2026-12-15",
+        "deadline": "2026-12-29",
         "open_date": null,
         "amount": "",
         "fee": "",
-        "summary": "Artists new to stone carving Sculptors wanting hands-on marble instruction Practitioners able to stay three weeks Workshop fee covers marble and tools",
+        "summary": "Point Pleasant Publishing 5 out of 5 from 10 reviews Conceptual and experimental visual artists Artists seeking critical recognition Artists building exhibition applications",
         "relevant": true
       }
     },
     {
-      "key": "5523a84fc0eb1037",
+      "key": "df84d6c1f2933adc",
       "source_id": "artconnect",
       "source_name": "ArtConnect Opportunities",
-      "title": "CHANEL Culture Fund Curatorial Fellowship",
-      "url": "https://www.artconnect.com/opportunity/j3L7ps8vRQxsWkse7-DCx",
-      "detail_path": "data/details/5523a84fc0eb1037.txt",
+      "title": "‘Vibrations Urbaines’ from 16 to 24 April 2027",
+      "url": "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S",
+      "detail_path": "data/details/df84d6c1f2933adc.txt",
       "list_extra": {},
-      "text_hash": "f15dfcc310956895",
+      "text_hash": "3e66fcd2f0a51fbd",
       "rule": {
-        "title": "CHANEL Culture Fund Curatorial Fellowship",
+        "title": "‘Vibrations Urbaines’ from 16 to 24 April 2027",
         "title_en": "",
         "org": "ArtConnect Opportunities",
-        "type": "補助",
-        "fields": [
-          "聲音"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "個人",
-          "團體",
-          "限國籍"
-        ],
-        "deadline": "2026-12-15",
-        "open_date": null,
-        "amount": "",
-        "fee": "",
-        "summary": "Art history graduates with MA or PhD Aspiring curators with museum experience Fluent English and Italian speakers Fluency in English and Italian required",
-        "relevant": true
-      }
-    },
-    {
-      "key": "0b451b9dd2393b31",
-      "source_id": "artconnect",
-      "source_name": "ArtConnect Opportunities",
-      "title": "International Photography Exhibition 168",
-      "url": "https://www.artconnect.com/opportunity/g93RC3tKNz-EI-b9Eq4ZQ",
-      "detail_path": "data/details/0b451b9dd2393b31.txt",
-      "list_extra": {},
-      "text_hash": "8d480e22ee635a40",
-      "rule": {
-        "title": "International Photography Exhibition 168",
-        "title_en": "",
-        "org": "ArtConnect Opportunities",
-        "type": "展演徵件",
+        "type": "駐村",
         "fields": [
           "影像/錄像",
           "聲音"
         ],
         "region": "歐洲",
         "eligibility": [
-          "團體",
-          "學生/青年",
-          "限國籍"
+          "團體"
         ],
-        "deadline": "2026-12-15",
+        "deadline": "2026-12-30",
         "open_date": null,
-        "amount": "Two £1000 awards plus RPS membership",
+        "amount": "",
         "fee": "",
-        "summary": "Royal Photographic Society Photographers at any career stage Image-makers seeking exhibition exposure Photographers under 30 seeking an award Anonymous selection process",
+        "summary": "Artists exploring urban themes Artists seeking a Paris gallery show Apply by email by 31 December 2026 Group show 16–24 April 2027 Work must address the theme of the city",
         "relevant": true
       }
     },
     {
-      "key": "ba3188c953bdfd27",
+      "key": "fccbd9e194942dc5",
       "source_id": "artconnect",
       "source_name": "ArtConnect Opportunities",
-      "title": "Call for Entries to EMAF 2027!",
-      "url": "https://www.artconnect.com/opportunity/PPbi8_dgI6ZD5AfpYiAOD",
-      "detail_path": "data/details/ba3188c953bdfd27.txt",
+      "title": "Global Artist Invitation -- Showcase Your Work on International Art Marketplace (IAM)",
+      "url": "https://www.artconnect.com/opportunity/NCB3a2yWOphEXsaAxkQgO",
+      "detail_path": "data/details/fccbd9e194942dc5.txt",
       "list_extra": {},
-      "text_hash": "665d2282141b1bf6",
+      "text_hash": "010b0663d13dac20",
       "rule": {
-        "title": "Call for Entries to EMAF 2027!",
+        "title": "Global Artist Invitation -- Showcase Your Work on International Art Marketplace (IAM)",
         "title_en": "",
         "org": "ArtConnect Opportunities",
-        "type": "徵件",
+        "type": "駐村",
         "fields": [
-          "新媒體",
           "影像/錄像",
           "聲音",
           "互動/裝置"
@@ -180,108 +246,190 @@
         "region": "歐洲",
         "eligibility": [
           "團體",
-          "學生/青年"
+          "學生/青年",
+          "限國籍"
         ],
-        "deadline": "2026-12-15",
+        "deadline": "2026-12-31",
         "open_date": null,
         "amount": "",
         "fee": "",
-        "summary": "European Media Art Festival (EMAF) Experimental filmmakers with recent work Media artists making installations about archives Artists creating performances or live events",
+        "summary": "International Art Market (IAM) Painters, sculptors and photographers selling work Digital and multidisciplinary artists Artists seeking direct collector sales",
         "relevant": true
       }
     },
     {
-      "key": "cb273f4675e35343",
+      "key": "fa4aa05e3786cf64",
       "source_id": "artconnect",
       "source_name": "ArtConnect Opportunities",
-      "title": "Festival Artisti di Strada Ascona 2027 for Street Artists",
-      "url": "https://www.artconnect.com/opportunity/iluWZiAvLJLdIq51d_EgT",
-      "detail_path": "data/details/cb273f4675e35343.txt",
+      "title": "Georgetown Festival 2027 International Open Call",
+      "url": "https://www.artconnect.com/opportunity/mxBnDy5Yb5zwDmBbBXVks",
+      "detail_path": "data/details/fa4aa05e3786cf64.txt",
       "list_extra": {},
-      "text_hash": "5e05809e5e9d0e54",
+      "text_hash": "7ae922881b1caea1",
       "rule": {
-        "title": "Festival Artisti di Strada Ascona 2027 for Street Artists",
+        "title": "Georgetown Festival 2027 International Open Call",
         "title_en": "",
         "org": "ArtConnect Opportunities",
         "type": "展演徵件",
-        "fields": [
-          "聲音",
-          "跨域"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "團體"
-        ],
-        "deadline": "2026-12-15",
-        "open_date": null,
-        "amount": "Travel reimbursement capped at 500 EUR",
-        "fee": "",
-        "summary": "Street performers with hat-passing shows Touring artists able to travel to Switzerland Performers of parades or moving entertainment Each show performed five times over weekend",
-        "relevant": true
-      }
-    },
-    {
-      "key": "70e703dddf594d3f",
-      "source_id": "artconnect",
-      "source_name": "ArtConnect Opportunities",
-      "title": "Portraits with Power | 14th Portrait Competition | TERAVARNA",
-      "url": "https://www.artconnect.com/opportunity/PnMF5gfTE6HpdX0kK_ymS",
-      "detail_path": "data/details/70e703dddf594d3f.txt",
-      "list_extra": {},
-      "text_hash": "4bffa5b905755f40",
-      "rule": {
-        "title": "Portraits with Power | 14th Portrait Competition | TERAVARNA",
-        "title_en": "",
-        "org": "ArtConnect Opportunities",
-        "type": "獎項",
-        "fields": [
-          "新媒體",
-          "影像/錄像",
-          "聲音"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "團體",
-          "限國籍"
-        ],
-        "deadline": "2026-12-15",
-        "open_date": null,
-        "amount": "$20 entry fee per artwork",
-        "fee": "需報名費",
-        "summary": "Artists working with portraits and figures Painters, photographers and digital artists $20 entry fee per artwork Winners featured on Artsy for 6 months",
-        "relevant": true
-      }
-    },
-    {
-      "key": "b0b742154438def8",
-      "source_id": "artconnect",
-      "source_name": "ArtConnect Opportunities",
-      "title": "A Deeper Dialogue: Hardcover Book Editions & Online",
-      "url": "https://www.artconnect.com/opportunity/EaIicfk6PpVvsNd7EYdT7",
-      "detail_path": "data/details/b0b742154438def8.txt",
-      "list_extra": {},
-      "text_hash": "0e65f1ee5d77555d",
-      "rule": {
-        "title": "A Deeper Dialogue: Hardcover Book Editions & Online",
-        "title_en": "",
-        "org": "ArtConnect Opportunities",
-        "type": "駐村",
         "fields": [
           "影像/錄像",
           "聲音",
           "互動/裝置",
           "跨域"
         ],
-        "region": "全球/線上",
+        "region": "歐洲",
         "eligibility": [
           "團體",
           "限國籍"
         ],
-        "deadline": "2026-12-15",
+        "deadline": "2026-12-31",
         "open_date": null,
         "amount": "",
-        "fee": "免報名費",
-        "summary": "Point Pleasant Publishing 5 out of 5 from 9 reviews Conceptual and experimental visual artists Artists with interdisciplinary practices Artists making provocative or socially relev…",
+        "fee": "",
+        "summary": "Artists and groups proposing festival programmes International collaborations across genres Practitioners engaging themes of co-existence Budget and expenditure breakdown required",
+        "relevant": true
+      }
+    },
+    {
+      "key": "d6d79dcd9d0ad7d1",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "Dancing Routes Komotini: What Remains?",
+      "url": "https://www.artconnect.com/opportunity/nOBuLEXQWwUI3Oi2as2X4",
+      "detail_path": "data/details/d6d79dcd9d0ad7d1.txt",
+      "list_extra": {},
+      "text_hash": "cd7d48e99c1b1284",
+      "rule": {
+        "title": "Dancing Routes Komotini: What Remains?",
+        "title_en": "",
+        "org": "ArtConnect Opportunities",
+        "type": "駐村",
+        "fields": [
+          "聲音",
+          "跨域"
+        ],
+        "region": "全球/線上",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": "2026-12-31",
+        "open_date": null,
+        "amount": "Travel covered up to 150 EUR",
+        "fee": "",
+        "summary": "Contemporary dance artists and companies Performers working in unconventional outdoor spaces Dance teachers proposing movement workshops Performances must last 10–30 minutes",
+        "relevant": true
+      }
+    },
+    {
+      "key": "abdf8222b6996fd6",
+      "source_id": "artconnect",
+      "source_name": "ArtConnect Opportunities",
+      "title": "Qiankun (乾坤) 2027 Open Call",
+      "url": "https://www.artconnect.com/opportunity/0IC1vQeYZUKmPIcgn7oJs",
+      "detail_path": "data/details/abdf8222b6996fd6.txt",
+      "list_extra": {},
+      "text_hash": "0225f1a2a981ccdb",
+      "rule": {
+        "title": "Qiankun (乾坤) 2027 Open Call",
+        "title_en": "",
+        "org": "ArtConnect Opportunities",
+        "type": "徵件",
+        "fields": [
+          "影像/錄像",
+          "聲音",
+          "互動/裝置",
+          "跨域"
+        ],
+        "region": "歐洲",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": "2026-12-31",
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "Association Esthétique de l'Est Artists working across cultural boundaries Practices engaging identity and memory Artists able to exhibit in Paris",
+        "relevant": true
+      }
+    },
+    {
+      "key": "d5478da40e4a1635",
+      "source_id": "clab",
+      "source_name": "臺灣當代文化實驗場 C-LAB",
+      "title": "「2027龐畢度IRCAM ManiFeste國際交流計畫」徵選起跑",
+      "url": "https://clab.org.tw/news/2027-ircam-manifeste-open-call",
+      "detail_path": null,
+      "list_extra": {},
+      "text_hash": "c96d3b053a33ba75",
+      "rule": {
+        "title": "「2027龐畢度IRCAM ManiFeste國際交流計畫」徵選起跑",
+        "title_en": "",
+        "org": "臺灣當代文化實驗場 C-LAB",
+        "type": "徵件",
+        "fields": [
+          "科技藝術"
+        ],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "",
+        "relevant": true
+      }
+    },
+    {
+      "key": "6c3aa172edc7d44b",
+      "source_id": "clab",
+      "source_name": "臺灣當代文化實驗場 C-LAB",
+      "title": "2027年「CREATORS創作／研發支持計畫」徵件公告",
+      "url": "https://clab.org.tw/news/2027-creators-open-call",
+      "detail_path": null,
+      "list_extra": {},
+      "text_hash": "184c465c86365f98",
+      "rule": {
+        "title": "2027年「CREATORS創作／研發支持計畫」徵件公告",
+        "title_en": "",
+        "org": "臺灣當代文化實驗場 C-LAB",
+        "type": "徵件",
+        "fields": [
+          "科技藝術"
+        ],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "",
+        "relevant": true
+      }
+    },
+    {
+      "key": "fa7d07550d067b9e",
+      "source_id": "clab",
+      "source_name": "臺灣當代文化實驗場 C-LAB",
+      "title": "2027「IRCAM聲鬥陣：創作新秀進駐計畫」徵件起跑",
+      "url": "https://clab.org.tw/news/sound-off-2027-open-call",
+      "detail_path": null,
+      "list_extra": {},
+      "text_hash": "c7a4076a4ac09395",
+      "rule": {
+        "title": "2027「IRCAM聲鬥陣：創作新秀進駐計畫」徵件起跑",
+        "title_en": "",
+        "org": "臺灣當代文化實驗場 C-LAB",
+        "type": "徵件",
+        "fields": [
+          "科技藝術"
+        ],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "",
         "relevant": true
       }
     },
@@ -290,7 +438,7 @@
       "source_id": "clab",
       "source_name": "臺灣當代文化實驗場 C-LAB",
       "title": "FUTURE VISION LAB 2027年展演計畫 開放徵件",
-      "url": "https://clab.org.tw/zh/news/future-vision-lab-2027-open-call",
+      "url": "https://clab.org.tw/news/future-vision-lab-2027-open-call",
       "detail_path": null,
       "list_extra": {},
       "text_hash": "833d09da3facce71",
@@ -317,7 +465,7 @@
       "source_id": "clab",
       "source_name": "臺灣當代文化實驗場 C-LAB",
       "title": "【徵件公告】2026「空總限動光廊」影像創作徵件公告",
-      "url": "https://clab.org.tw/zh/news/kong-zong-in-motion-opencall",
+      "url": "https://clab.org.tw/news/kong-zong-in-motion-opencall",
       "detail_path": null,
       "list_extra": {},
       "text_hash": "c7551036c8dfc005",
@@ -345,7 +493,7 @@
       "source_id": "clab",
       "source_name": "臺灣當代文化實驗場 C-LAB",
       "title": "臺灣聲響實驗室X法國IRCAM，第七屆「IRCAM工作坊」學員徵選開跑",
-      "url": "https://clab.org.tw/zh/news/7th-ircam-workshop-open-call",
+      "url": "https://clab.org.tw/news/7th-ircam-workshop-open-call",
       "detail_path": null,
       "list_extra": {},
       "text_hash": "af89a1f403dbe899",
@@ -373,7 +521,7 @@
       "source_id": "clab",
       "source_name": "臺灣當代文化實驗場 C-LAB",
       "title": "【徵件公告】沉浸式實驗室國際共創工作營徵選公告",
-      "url": "https://clab.org.tw/zh/news/open-call-immersive-labs-in-taipei",
+      "url": "https://clab.org.tw/news/open-call-immersive-labs-in-taipei",
       "detail_path": null,
       "list_extra": {},
       "text_hash": "081b49a8456356b0",
@@ -397,30 +545,63 @@
       }
     },
     {
-      "key": "516bea5523d66ba7",
-      "source_id": "clab",
-      "source_name": "臺灣當代文化實驗場 C-LAB",
-      "title": "動畫創作者基地「第四屆動畫新秀孵育計畫」徵件起跑",
-      "url": "https://clab.org.tw/zh/news/2026antproject",
-      "detail_path": null,
+      "key": "520b078ff35b6f54",
+      "source_id": "e-flux",
+      "source_name": "e-flux announcements",
+      "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
+      "url": "https://www.e-flux.com/announcements/6788913/call-for-applications-japanese-artists-abroad-support-program-for-international-biennales",
+      "detail_path": "data/details/520b078ff35b6f54.txt",
       "list_extra": {},
-      "text_hash": "20b59ee768d388d4",
+      "text_hash": "4d5f592e05848319",
       "rule": {
-        "title": "動畫創作者基地「第四屆動畫新秀孵育計畫」徵件起跑",
+        "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
         "title_en": "",
-        "org": "臺灣當代文化實驗場 C-LAB",
+        "org": "e-flux announcements",
         "type": "徵件",
         "fields": [
-          "動態影像/動畫",
-          "科技藝術"
+          "互動/裝置"
         ],
-        "region": "台灣",
-        "eligibility": [],
+        "region": "亞洲",
+        "eligibility": [
+          "團體",
+          "限國籍"
+        ],
+        "deadline": "2027-01-31",
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "National Center for Art Research Top row, from left: Kenjiro Katayama (Sogetsu ikebana), 2026. View of , 59th Carnegie International, 2026. evala, Ayako Tanaka,",
+        "relevant": true
+      }
+    },
+    {
+      "key": "bf09bed4f2e4fbd6",
+      "source_id": "e-flux",
+      "source_name": "e-flux announcements",
+      "title": "Roxana Marcoci receives the 2026 Bega Art Prize",
+      "url": "https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize",
+      "detail_path": "data/details/bf09bed4f2e4fbd6.txt",
+      "list_extra": {},
+      "text_hash": "6f5b8a8d45542eb4",
+      "rule": {
+        "title": "Roxana Marcoci receives the 2026 Bega Art Prize",
+        "title_en": "",
+        "org": "e-flux announcements",
+        "type": "獎項",
+        "fields": [
+          "影像/錄像"
+        ],
+        "region": "北美",
+        "eligibility": [
+          "團體",
+          "學生/青年",
+          "限國籍"
+        ],
         "deadline": null,
         "open_date": null,
         "amount": "",
         "fee": "",
-        "summary": "",
+        "summary": "Calea Circumvalațiunii 10 The curation of visibility / the intellectual style of free thinking Marcoci practices curating from within the zones of power, without allowing power to …",
         "relevant": true
       }
     },
@@ -1412,33 +1593,6 @@
       }
     },
     {
-      "key": "3d6f6cbaa8334807",
-      "source_id": "ncaf",
-      "source_name": "國家文化藝術基金會（國藝會）",
-      "title": "116年「Taiwan Top演藝團隊年度獎助專案」11月1日至30日受理申請，歡迎參加11月4日申請說明會",
-      "url": "https://www.ncafroc.org.tw/news_detail.html?sid=876",
-      "detail_path": "data/details/3d6f6cbaa8334807.txt",
-      "list_extra": {},
-      "text_hash": "1839e57e139f3b87",
-      "rule": {
-        "title": "116年「Taiwan Top演藝團隊年度獎助專案」11月1日至30日受理申請，歡迎參加11月4日申請說明會",
-        "title_en": "",
-        "org": "國家文化藝術基金會（國藝會）",
-        "type": "補助",
-        "fields": [],
-        "region": "台灣",
-        "eligibility": [
-          "團體"
-        ],
-        "deadline": "2026-10-06",
-        "open_date": null,
-        "amount": "",
-        "fee": "免報名費",
-        "summary": "為使國內表演藝術得以長期發展，鼓勵團隊在穩健經營機制下，積極追求優質藝術展現，特訂定「演藝團隊年度獎助專案辦法」（亦稱TAIWAN TOP演藝團隊專案）。 本會將於11月4日（三）下午2點辦理 「116年度演藝團隊年度獎助專案」申請說明會，針對專案補助精神及線上申請操作方式進行說明，歡迎有意申請本專案之團隊報名參加，並於10月29日（四）前完成報名。",
-        "relevant": true
-      }
-    },
-    {
       "key": "f4fd4c4164510ea1",
       "source_id": "taipei-culture",
       "source_name": "臺北市政府文化局",
@@ -1453,6 +1607,60 @@
         "org": "臺北市政府文化局",
         "type": "補助",
         "fields": [],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "",
+        "relevant": true
+      }
+    },
+    {
+      "key": "b10758bfe00c652d",
+      "source_id": "taipei-culture",
+      "source_name": "臺北市政府文化局",
+      "title": "轉知文化部函送補助社團法人台灣技術劇場協會（簡稱TATT）研擬「藝文展演場館職業安全工作指引」及其來函供參。",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=E3BF3B5D0A6998F2",
+      "detail_path": "data/details/b10758bfe00c652d.txt",
+      "list_extra": {},
+      "text_hash": "b44dd3b01fcfe258",
+      "rule": {
+        "title": "轉知文化部函送補助社團法人台灣技術劇場協會（簡稱TATT）研擬「藝文展演場館職業安全工作指引」及其來函供參。",
+        "title_en": "",
+        "org": "臺北市政府文化局",
+        "type": "補助",
+        "fields": [],
+        "region": "台灣",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "",
+        "relevant": true
+      }
+    },
+    {
+      "key": "67cefe5012bf5197",
+      "source_id": "taipei-culture",
+      "source_name": "臺北市政府文化局",
+      "title": "116年「花蓮縣文化局影視音製作及推廣活動」補助簡章暨相關表件",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=6BC1A6E651EB5806",
+      "detail_path": "data/details/67cefe5012bf5197.txt",
+      "list_extra": {},
+      "text_hash": "1c29d5a772a24fc6",
+      "rule": {
+        "title": "116年「花蓮縣文化局影視音製作及推廣活動」補助簡章暨相關表件",
+        "title_en": "",
+        "org": "臺北市政府文化局",
+        "type": "補助",
+        "fields": [
+          "影像/錄像"
+        ],
         "region": "台灣",
         "eligibility": [],
         "deadline": null,
@@ -1517,6 +1725,150 @@
         "amount": "",
         "fee": "免報名費",
         "summary": "：水墨、書法、篆刻、膠彩、油畫、水彩、版畫、雕塑、攝影、新媒體藝術、 一、具中華民國國籍或持有中華民國居留證之個人或團體，以團體參賽者，需有二分之一以上持有中華民國國籍或在臺居住證明。 二、參賽作品須為民國114年以後（含民國114年）之創作，且不曾參加國內公立機關（構）（學校內競賽不在此限）競賽得獎。本展覽及前述競賽並同時獲得入選以上之獎項者，視同不符參賽…",
+        "relevant": true
+      }
+    },
+    {
+      "key": "243811f5e4249368",
+      "source_id": "transartists",
+      "source_name": "TransArtists（駐村資料庫）",
+      "title": "Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’",
+      "url": "https://www.transartists.org/en/news/recreate-europe-residencies-2027-recovery-war-and-aggression",
+      "detail_path": "data/details/243811f5e4249368.txt",
+      "list_extra": {},
+      "text_hash": "14f5e8f18fe460df",
+      "rule": {
+        "title": "Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’",
+        "title_en": "",
+        "org": "TransArtists（駐村資料庫）",
+        "type": "駐村",
+        "fields": [],
+        "region": "歐洲",
+        "eligibility": [
+          "學生/青年",
+          "限國籍"
+        ],
+        "deadline": "2027-01-31",
+        "open_date": null,
+        "amount": "",
+        "fee": "",
+        "summary": "Villa Decius, Krakow, Poland (bird view) The second project year in 2027 focuses on “Recovery from War and Aggression”, exploring how art and culture can contribute to resilience, …",
+        "relevant": true
+      }
+    },
+    {
+      "key": "ec08d73f3cc8616c",
+      "source_id": "transartists",
+      "source_name": "TransArtists（駐村資料庫）",
+      "title": "Artist Residency Open Calls at The Watermill Center",
+      "url": "https://www.transartists.org/en/news/artist-residency-open-calls-watermill-center",
+      "detail_path": "data/details/ec08d73f3cc8616c.txt",
+      "list_extra": {},
+      "text_hash": "b21b0d5271b6aeda",
+      "rule": {
+        "title": "Artist Residency Open Calls at The Watermill Center",
+        "title_en": "",
+        "org": "TransArtists（駐村資料庫）",
+        "type": "駐村",
+        "fields": [],
+        "region": "北美",
+        "eligibility": [
+          "個人",
+          "團體",
+          "學生/青年",
+          "限國籍"
+        ],
+        "deadline": "2026-12-22",
+        "open_date": "2026-12-02",
+        "amount": "",
+        "fee": "",
+        "summary": "Courtesy of The Watermill Center The Watermill Center is a laboratory for the arts and humanities providing a global community the time, space and freedom to create and inspire.",
+        "relevant": true
+      }
+    },
+    {
+      "key": "edfe44d3d60dd95b",
+      "source_id": "transartists",
+      "source_name": "TransArtists（駐村資料庫）",
+      "title": "ren AiR - a digital residency",
+      "url": "https://www.transartists.org/en/news/ren-air-digital-residency",
+      "detail_path": "data/details/edfe44d3d60dd95b.txt",
+      "list_extra": {},
+      "text_hash": "93d4559b63b8494e",
+      "rule": {
+        "title": "ren AiR - a digital residency",
+        "title_en": "",
+        "org": "TransArtists（駐村資料庫）",
+        "type": "駐村",
+        "fields": [
+          "影像/錄像"
+        ],
+        "region": "歐洲",
+        "eligibility": [],
+        "deadline": "2026-12-31",
+        "open_date": null,
+        "amount": "$5,000",
+        "fee": "",
+        "summary": "ren is a discovery platform where you share everything that goes into your artistic practice. As part of the programme, four selected artists will each receive",
+        "relevant": true
+      }
+    },
+    {
+      "key": "729323397ce88e71",
+      "source_id": "transartists",
+      "source_name": "TransArtists（駐村資料庫）",
+      "title": "Jester: Development residencies 2027-28",
+      "url": "https://www.transartists.org/en/news/jester-development-residencies-2027-28",
+      "detail_path": "data/details/729323397ce88e71.txt",
+      "list_extra": {},
+      "text_hash": "2fd93ced02a233f0",
+      "rule": {
+        "title": "Jester: Development residencies 2027-28",
+        "title_en": "",
+        "org": "TransArtists（駐村資料庫）",
+        "type": "駐村",
+        "fields": [
+          "影像/錄像"
+        ],
+        "region": "歐洲",
+        "eligibility": [
+          "團體",
+          "限國籍"
+        ],
+        "deadline": "2027-01-24",
+        "open_date": null,
+        "amount": "€5,000",
+        "fee": "需報名費",
+        "summary": "The two-month residency in Genk supports artists who want to deepen their practice through focused research, and offers the space and support for an active",
+        "relevant": true
+      }
+    },
+    {
+      "key": "670dd75fbdfba025",
+      "source_id": "transartists",
+      "source_name": "TransArtists（駐村資料庫）",
+      "title": "Group Residency 2027 at Scottish Sculpture Workshop",
+      "url": "https://www.transartists.org/en/news/group-residency-2027-scottish-sculpture-workshop",
+      "detail_path": "data/details/670dd75fbdfba025.txt",
+      "list_extra": {},
+      "text_hash": "19e61db8a63e853a",
+      "rule": {
+        "title": "Group Residency 2027 at Scottish Sculpture Workshop",
+        "title_en": "",
+        "org": "TransArtists（駐村資料庫）",
+        "type": "駐村",
+        "fields": [
+          "影像/錄像"
+        ],
+        "region": "全球/線上",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": "2027-01-13",
+        "open_date": null,
+        "amount": "£600",
+        "fee": "",
+        "summary": "Scottish Sculpture Workshop Courtesy of Scottish Sculpture Workshop Wednesday 16 December 2026 12:00 want to test out new ideas or directions in their work",
         "relevant": true
       }
     },
@@ -1639,153 +1991,6 @@
         "amount": "EUR 1,000",
         "fee": "",
         "summary": "Democracy residency European dream Courtesy of Democracy residency European dream Over the course of three weeks, residents will develop activities to be included in the programme …",
-        "relevant": true
-      }
-    },
-    {
-      "key": "21f35077ee50ed12",
-      "source_id": "transartists",
-      "source_name": "TransArtists（駐村資料庫）",
-      "title": "OBRAS- Marble carving residency and workshop",
-      "url": "https://www.transartists.org/en/news/obras-marble-carving-residency-and-workshop",
-      "detail_path": "data/details/21f35077ee50ed12.txt",
-      "list_extra": {},
-      "text_hash": "7a3835958dca847f",
-      "rule": {
-        "title": "OBRAS- Marble carving residency and workshop",
-        "title_en": "",
-        "org": "TransArtists（駐村資料庫）",
-        "type": "駐村",
-        "fields": [],
-        "region": "全球/線上",
-        "eligibility": [
-          "團體"
-        ],
-        "deadline": "2026-12-15",
-        "open_date": null,
-        "amount": "The cost for the three weeks is €1,795 per person.",
-        "fee": "",
-        "summary": "Marble carving workshop at OBRAS Courtesy of OBRAS Residency Participants will be introduced to the fundamentals of working with marble, from understanding and selecting the materi…",
-        "relevant": true
-      }
-    },
-    {
-      "key": "7893832eddc0dabb",
-      "source_id": "transartists",
-      "source_name": "TransArtists（駐村資料庫）",
-      "title": "Way Beyond - Thematic residency in Finland, 2027",
-      "url": "https://www.transartists.org/en/news/way-beyond-thematic-residency-finland-2027",
-      "detail_path": "data/details/7893832eddc0dabb.txt",
-      "list_extra": {},
-      "text_hash": "241ca30d23b42cc2",
-      "rule": {
-        "title": "Way Beyond - Thematic residency in Finland, 2027",
-        "title_en": "",
-        "org": "TransArtists（駐村資料庫）",
-        "type": "駐村",
-        "fields": [
-          "跨域"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "個人",
-          "團體",
-          "學生/青年"
-        ],
-        "deadline": "2026-10-29",
-        "open_date": null,
-        "amount": "",
-        "fee": "",
-        "summary": "This program is designed for curious, questioning, open-minded, and critically thinking individuals from across the fields of art, creativity, science, and",
-        "relevant": true
-      }
-    },
-    {
-      "key": "dbd25b1bec4d3dbd",
-      "source_id": "transartists",
-      "source_name": "TransArtists（駐村資料庫）",
-      "title": "Open Call Arcus",
-      "url": "https://www.transartists.org/en/news/open-call-arcus",
-      "detail_path": "data/details/dbd25b1bec4d3dbd.txt",
-      "list_extra": {},
-      "text_hash": "64815f1396522620",
-      "rule": {
-        "title": "Open Call Arcus",
-        "title_en": "",
-        "org": "TransArtists（駐村資料庫）",
-        "type": "徵件",
-        "fields": [],
-        "region": "亞洲",
-        "eligibility": [],
-        "deadline": "2026-12-16",
-        "open_date": null,
-        "amount": "One-month residency: JPY270,000",
-        "fee": "",
-        "summary": "ARCUS Research is a short-term and self-funded program that offers uninterrupted time and a contemplative environment for creative experimentation,",
-        "relevant": true
-      }
-    },
-    {
-      "key": "c3edce1108cbf665",
-      "source_id": "transartists",
-      "source_name": "TransArtists（駐村資料庫）",
-      "title": "TRACES Art & Science @ Energypolis",
-      "url": "https://www.transartists.org/en/news/traces-art-science-energypolis",
-      "detail_path": "data/details/c3edce1108cbf665.txt",
-      "list_extra": {},
-      "text_hash": "15112a64b7a22f4c",
-      "rule": {
-        "title": "TRACES Art & Science @ Energypolis",
-        "title_en": "",
-        "org": "TransArtists（駐村資料庫）",
-        "type": "駐村",
-        "fields": [
-          "影像/錄像",
-          "互動/裝置",
-          "科技藝術",
-          "跨域"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "學生/青年",
-          "限國籍"
-        ],
-        "deadline": "2026-11-22",
-        "open_date": null,
-        "amount": "",
-        "fee": "",
-        "summary": "Visual proposal — photoluminescence of perovskite crystals Courtesy of TRACES · Art & Science @ Energypolis TRACES is an Art&Science residency program supported by the Foundation f…",
-        "relevant": true
-      }
-    },
-    {
-      "key": "3a344dd1f3ef6728",
-      "source_id": "transartists",
-      "source_name": "TransArtists（駐村資料庫）",
-      "title": "Follow Fluxus - Scholarship 2026/27",
-      "url": "https://www.transartists.org/en/news/follow-fluxus-scholarship-202627",
-      "detail_path": "data/details/3a344dd1f3ef6728.txt",
-      "list_extra": {},
-      "text_hash": "615663c445036797",
-      "rule": {
-        "title": "Follow Fluxus - Scholarship 2026/27",
-        "title_en": "",
-        "org": "TransArtists（駐村資料庫）",
-        "type": "駐村",
-        "fields": [
-          "影像/錄像",
-          "聲音",
-          "跨域"
-        ],
-        "region": "歐洲",
-        "eligibility": [
-          "限國籍"
-        ],
-        "deadline": null,
-        "open_date": null,
-        "amount": "€10.000",
-        "fee": "",
-        "summary": "The scholarship is open to international and national artists from all fields of visual and performing arts who can demonstrate a completed art‑studies degree",
         "relevant": true
       }
     },
@@ -4419,6 +4624,83 @@
       }
     },
     {
+      "key": "08072eaaf47e5d35",
+      "source_id": "taipei-culture",
+      "source_name": "臺北市政府文化局",
+      "title": "★116年「臺北市年度演藝團隊徵選與獎勵計畫」至116年3月5日受理申請，歡迎踴躍投件★",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=63F36AA6E434AD08&sms=78D644F2755ACCAA&s=CF627DF23E62BFB2",
+      "detail_path": "data/details/08072eaaf47e5d35.txt",
+      "list_extra": {},
+      "text_hash": "04463df999ef0e51",
+      "rule": {
+        "title": "★116年「臺北市年度演藝團隊徵選與獎勵計畫」至116年3月5日受理申請，歡迎踴躍投件★",
+        "title_en": "",
+        "org": "臺北市政府文化局",
+        "type": "獎項",
+        "fields": [],
+        "region": "台灣",
+        "eligibility": [
+          "團體"
+        ],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "",
+        "relevant": false
+      }
+    },
+    {
+      "key": "6a2e0e20e2c9686c",
+      "source_id": "taipei-culture",
+      "source_name": "臺北市政府文化局",
+      "title": "文化部「2027Made In Taiwan-新人推薦特區」徵件至116年2月26日止",
+      "url": "https://short.moc.gov.tw/s/ux982qe",
+      "detail_path": null,
+      "list_extra": {},
+      "text_hash": "76f29c807b6a28fa",
+      "rule": {
+        "title": "文化部「2027Made In Taiwan-新人推薦特區」徵件至116年2月26日止",
+        "title_en": "",
+        "org": "臺北市政府文化局",
+        "type": "徵件",
+        "fields": [],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "",
+        "relevant": false
+      }
+    },
+    {
+      "key": "f4bf9656eb8298be",
+      "source_id": "taipei-culture",
+      "source_name": "臺北市政府文化局",
+      "title": "高雄市立美術館辦理2027縫隙計畫KMFA:In-Between徵件",
+      "url": "https://culture.gov.taipei/RelData.aspx?sms=5EAAEFFFF7E20428&ParentSN=C7CBE672DC513234",
+      "detail_path": null,
+      "list_extra": {},
+      "text_hash": "a51d94da08166cd1",
+      "rule": {
+        "title": "高雄市立美術館辦理2027縫隙計畫KMFA:In-Between徵件",
+        "title_en": "",
+        "org": "臺北市政府文化局",
+        "type": "徵件",
+        "fields": [],
+        "region": "台灣",
+        "eligibility": [],
+        "deadline": null,
+        "open_date": null,
+        "amount": "",
+        "fee": "免報名費",
+        "summary": "",
+        "relevant": false
+      }
+    },
+    {
       "key": "239ee307e26bd59d",
       "source_id": "taipei-culture",
       "source_name": "臺北市政府文化局",
@@ -4460,33 +4742,6 @@
         "fields": [],
         "region": "台灣",
         "eligibility": [],
-        "deadline": null,
-        "open_date": null,
-        "amount": "",
-        "fee": "免報名費",
-        "summary": "",
-        "relevant": false
-      }
-    },
-    {
-      "key": "29e4b5d85ab36995",
-      "source_id": "taipei-culture",
-      "source_name": "臺北市政府文化局",
-      "title": "國發會地方創生專案辦公室辦理116年度「地方創生青年培力工作站」補助申請案，歡迎符合申請資格之單位踴躍提出申請。",
-      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=5174061BD7763402",
-      "detail_path": "data/details/29e4b5d85ab36995.txt",
-      "list_extra": {},
-      "text_hash": "a9603c1805e7e841",
-      "rule": {
-        "title": "國發會地方創生專案辦公室辦理116年度「地方創生青年培力工作站」補助申請案，歡迎符合申請資格之單位踴躍提出申請。",
-        "title_en": "",
-        "org": "臺北市政府文化局",
-        "type": "補助",
-        "fields": [],
-        "region": "台灣",
-        "eligibility": [
-          "學生/青年"
-        ],
         "deadline": null,
         "open_date": null,
         "amount": "",

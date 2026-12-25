@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:46:08+08:00",
+  "generated_at": "2026-12-25T18:42:07+08:00",
   "sample": false,
   "items": [
     {
@@ -29,63 +29,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "ncaf-3d6f6cba",
-      "key": "3d6f6cbaa8334807",
-      "title": "116年「Taiwan Top演藝團隊年度獎助專案」11月1日至30日受理申請，歡迎參加11月4日申請說明會",
-      "title_en": "",
-      "org": "國家文化藝術基金會（國藝會）",
-      "source_id": "ncaf",
-      "url": "https://www.ncafroc.org.tw/news_detail.html?sid=876",
-      "type": "補助",
-      "fields": [],
-      "region": "台灣",
-      "eligibility": [
-        "團體"
-      ],
-      "deadline": "2026-10-06",
-      "open_date": null,
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為使國內表演藝術得以長期發展，鼓勵團隊在穩健經營機制下，積極追求優質藝術展現，特訂定「演藝團隊年度獎助專案辦法」（亦稱TAIWAN TOP演藝團隊專案）。 本會將於11月4日（三）下午2點辦理 「116年度演藝團隊年度獎助專案」申請說明會，針對專案補助精神及線上申請操作方式進行說明，歡迎有意申請本專案之團隊報名參加，並於10月29日（四）前完成報名。",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-15",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "transartists-7893832e",
-      "key": "7893832eddc0dabb",
-      "title": "Way Beyond - Thematic residency in Finland, 2027",
-      "title_en": "",
-      "org": "TransArtists（駐村資料庫）",
-      "source_id": "transartists",
-      "url": "https://www.transartists.org/en/news/way-beyond-thematic-residency-finland-2027",
-      "type": "駐村",
-      "fields": [
-        "跨域"
-      ],
-      "region": "歐洲",
-      "eligibility": [
-        "個人",
-        "團體",
-        "學生/青年"
-      ],
-      "deadline": "2026-10-29",
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "This program is designed for curious, questioning, open-minded, and critically thinking individuals from across the fields of art, creativity, science, and",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -115,40 +59,8 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": true,
-      "origin": "scraper"
-    },
-    {
-      "id": "transartists-c3edce11",
-      "key": "c3edce1108cbf665",
-      "title": "TRACES Art & Science @ Energypolis",
-      "title_en": "",
-      "org": "TransArtists（駐村資料庫）",
-      "source_id": "transartists",
-      "url": "https://www.transartists.org/en/news/traces-art-science-energypolis",
-      "type": "駐村",
-      "fields": [
-        "影像/錄像",
-        "互動/裝置",
-        "科技藝術",
-        "跨域"
-      ],
-      "region": "歐洲",
-      "eligibility": [
-        "學生/青年",
-        "限國籍"
-      ],
-      "deadline": "2026-11-22",
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "Visual proposal — photoluminescence of perovskite crystals Courtesy of TRACES · Art & Science @ Energypolis TRACES is an Art&Science residency program supported by the Foundation f…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-15",
-      "enriched": false,
       "origin": "scraper"
     },
     {
@@ -266,7 +178,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -295,7 +207,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -563,6 +475,192 @@
       "origin": "scraper"
     },
     {
+      "id": "transartists-ec08d73f",
+      "key": "ec08d73f3cc8616c",
+      "title": "Artist Residency Open Calls at The Watermill Center",
+      "title_en": "",
+      "org": "TransArtists（駐村資料庫）",
+      "source_id": "transartists",
+      "url": "https://www.transartists.org/en/news/artist-residency-open-calls-watermill-center",
+      "type": "駐村",
+      "fields": [],
+      "region": "北美",
+      "eligibility": [
+        "個人",
+        "團體",
+        "學生/青年",
+        "限國籍"
+      ],
+      "deadline": "2026-12-22",
+      "open_date": "2026-12-02",
+      "amount": "",
+      "fee": "",
+      "summary": "Courtesy of The Watermill Center The Watermill Center is a laboratory for the arts and humanities providing a global community the time, space and freedom to create and inspire.",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-9caa11f0",
+      "key": "9caa11f088c42668",
+      "title": "CICA Contemporary Art Solo Show Series Spring 2027",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/R5oPIUxHSr6Y5dxkTPyG6",
+      "type": "駐村",
+      "fields": [
+        "新媒體",
+        "影像/錄像",
+        "聲音",
+        "互動/裝置"
+      ],
+      "region": "亞洲",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2026-12-26",
+      "open_date": null,
+      "amount": "",
+      "fee": "需報名費",
+      "summary": "Artists seeking a solo exhibition Artists working across any visual medium Applicants comfortable paying entry fees One-week solo show, roughly 44 m²",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-3ecde0e3",
+      "key": "3ecde0e3064f31a7",
+      "title": "Exhibition in Madrid, Spain",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80",
+      "type": "展演徵件",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置",
+        "跨域"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "限國籍",
+        "不限"
+      ],
+      "deadline": "2026-12-27",
+      "open_date": null,
+      "amount": "",
+      "fee": "免報名費",
+      "summary": "Artists working in any medium Artists seeking international exhibition exposure Photographers and visual creators No application fee to submit Open to all nationalities and discipl…",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-01805837",
+      "key": "01805837ddaeaff4",
+      "title": "Open Call for Photographers — Visual Poetry Journal",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
+      "type": "徵件",
+      "fields": [
+        "影像/錄像",
+        "聲音"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "不限"
+      ],
+      "deadline": "2026-12-27",
+      "open_date": null,
+      "amount": "",
+      "fee": "免報名費",
+      "summary": "Photographers seeking magazine publication Artists of any nationality Photographers with a poetic visual style No payment to artists mentioned Billboard showcase only a possibility",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-7834b734",
+      "key": "7834b73410bdaf59",
+      "title": "Publication in Art Magazine, Times Square billboard showcase",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置",
+        "跨域"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "學生/青年"
+      ],
+      "deadline": "2026-12-27",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Emerging visual artists seeking publication Artists of any country, 18+ Artists working in any visual medium Times Square billboard showcase optional",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-336c1393",
+      "key": "336c1393c8e2e30c",
+      "title": "The Value of a Quality Human-Authored Review",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/6wIBH76LqyXOxnl4LLbi3",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置",
+        "跨域"
+      ],
+      "region": "全球/線上",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2026-12-29",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Point Pleasant Publishing 5 out of 5 from 10 reviews Conceptual and experimental visual artists Artists seeking critical recognition Artists building exhibition applications",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
       "id": "transartists-b44fe099",
       "key": "b44fe099d0146d0f",
       "title": "AIR InSILo 2027",
@@ -587,7 +685,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": true,
       "origin": "scraper"
     },
@@ -620,7 +718,36 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-df84d6c1",
+      "key": "df84d6c1f2933adc",
+      "title": "‘Vibrations Urbaines’ from 16 to 24 April 2027",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像",
+        "聲音"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2026-12-30",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Artists exploring urban themes Artists seeking a Paris gallery show Apply by email by 31 December 2026 Group show 16–24 April 2027 Work must address the theme of the city",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -648,7 +775,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -676,7 +803,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -706,7 +833,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -736,7 +863,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -766,7 +893,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -796,7 +923,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -824,7 +951,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -854,7 +981,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -884,7 +1011,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -912,7 +1039,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -938,7 +1065,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -967,7 +1094,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -996,7 +1123,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1026,7 +1153,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1056,7 +1183,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1086,7 +1213,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1116,7 +1243,157 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-d6d79dcd",
+      "key": "d6d79dcd9d0ad7d1",
+      "title": "Dancing Routes Komotini: What Remains?",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/nOBuLEXQWwUI3Oi2as2X4",
+      "type": "駐村",
+      "fields": [
+        "聲音",
+        "跨域"
+      ],
+      "region": "全球/線上",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2026-12-31",
+      "open_date": null,
+      "amount": "Travel covered up to 150 EUR",
+      "fee": "",
+      "summary": "Contemporary dance artists and companies Performers working in unconventional outdoor spaces Dance teachers proposing movement workshops Performances must last 10–30 minutes",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-fa4aa05e",
+      "key": "fa4aa05e3786cf64",
+      "title": "Georgetown Festival 2027 International Open Call",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/mxBnDy5Yb5zwDmBbBXVks",
+      "type": "展演徵件",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置",
+        "跨域"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "限國籍"
+      ],
+      "deadline": "2026-12-31",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Artists and groups proposing festival programmes International collaborations across genres Practitioners engaging themes of co-existence Budget and expenditure breakdown required",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-fccbd9e1",
+      "key": "fccbd9e194942dc5",
+      "title": "Global Artist Invitation -- Showcase Your Work on International Art Marketplace (IAM)",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/NCB3a2yWOphEXsaAxkQgO",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "學生/青年",
+        "限國籍"
+      ],
+      "deadline": "2026-12-31",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "International Art Market (IAM) Painters, sculptors and photographers selling work Digital and multidisciplinary artists Artists seeking direct collector sales",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "artconnect-abdf8222",
+      "key": "abdf8222b6996fd6",
+      "title": "Qiankun (乾坤) 2027 Open Call",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/0IC1vQeYZUKmPIcgn7oJs",
+      "type": "徵件",
+      "fields": [
+        "影像/錄像",
+        "聲音",
+        "互動/裝置",
+        "跨域"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2026-12-31",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Association Esthétique de l'Est Artists working across cultural boundaries Practices engaging identity and memory Artists able to exhibit in Paris",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "transartists-edfe44d3",
+      "key": "edfe44d3d60dd95b",
+      "title": "ren AiR - a digital residency",
+      "title_en": "",
+      "org": "TransArtists（駐村資料庫）",
+      "source_id": "transartists",
+      "url": "https://www.transartists.org/en/news/ren-air-digital-residency",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "歐洲",
+      "eligibility": [],
+      "deadline": "2026-12-31",
+      "open_date": null,
+      "amount": "$5,000",
+      "fee": "",
+      "summary": "ren is a discovery platform where you share everything that goes into your artistic practice. As part of the programme, four selected artists will each receive",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1147,7 +1424,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1177,7 +1454,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1207,7 +1484,64 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "transartists-670dd75f",
+      "key": "670dd75fbdfba025",
+      "title": "Group Residency 2027 at Scottish Sculpture Workshop",
+      "title_en": "",
+      "org": "TransArtists（駐村資料庫）",
+      "source_id": "transartists",
+      "url": "https://www.transartists.org/en/news/group-residency-2027-scottish-sculpture-workshop",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "全球/線上",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": "2027-01-13",
+      "open_date": null,
+      "amount": "£600",
+      "fee": "",
+      "summary": "Scottish Sculpture Workshop Courtesy of Scottish Sculpture Workshop Wednesday 16 December 2026 12:00 want to test out new ideas or directions in their work",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "transartists-72932339",
+      "key": "729323397ce88e71",
+      "title": "Jester: Development residencies 2027-28",
+      "title_en": "",
+      "org": "TransArtists（駐村資料庫）",
+      "source_id": "transartists",
+      "url": "https://www.transartists.org/en/news/jester-development-residencies-2027-28",
+      "type": "駐村",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "歐洲",
+      "eligibility": [
+        "團體",
+        "限國籍"
+      ],
+      "deadline": "2027-01-24",
+      "open_date": null,
+      "amount": "€5,000",
+      "fee": "需報名費",
+      "summary": "The two-month residency in Genk supports artists who want to deepen their practice through focused research, and offers the space and support for an active",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1237,7 +1571,63 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "e-flux-520b078f",
+      "key": "520b078ff35b6f54",
+      "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
+      "title_en": "",
+      "org": "e-flux announcements",
+      "source_id": "e-flux",
+      "url": "https://www.e-flux.com/announcements/6788913/call-for-applications-japanese-artists-abroad-support-program-for-international-biennales",
+      "type": "徵件",
+      "fields": [
+        "互動/裝置"
+      ],
+      "region": "亞洲",
+      "eligibility": [
+        "團體",
+        "限國籍"
+      ],
+      "deadline": "2027-01-31",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "National Center for Art Research Top row, from left: Kenjiro Katayama (Sogetsu ikebana), 2026. View of , 59th Carnegie International, 2026. evala, Ayako Tanaka,",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "transartists-243811f5",
+      "key": "243811f5e4249368",
+      "title": "Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’",
+      "title_en": "",
+      "org": "TransArtists（駐村資料庫）",
+      "source_id": "transartists",
+      "url": "https://www.transartists.org/en/news/recreate-europe-residencies-2027-recovery-war-and-aggression",
+      "type": "駐村",
+      "fields": [],
+      "region": "歐洲",
+      "eligibility": [
+        "學生/青年",
+        "限國籍"
+      ],
+      "deadline": "2027-01-31",
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Villa Decius, Krakow, Poland (bird view) The second project year in 2027 focuses on “Recovery from War and Aggression”, exploring how art and culture can contribute to resilience, …",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1268,10 +1658,40 @@
       "first_seen": "2026-12-14",
       "last_changed": "2026-12-14",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": true,
       "origin": "inbox",
       "via": "手動"
+    },
+    {
+      "id": "artconnect-8df259d6",
+      "key": "8df259d672f28247",
+      "title": "West Bay View Foundation Fellowship 2027",
+      "title_en": "",
+      "org": "ArtConnect Opportunities",
+      "source_id": "artconnect",
+      "url": "https://www.artconnect.com/opportunity/r6ecS1WI9hGvlpsZrPDhM",
+      "type": "補助",
+      "fields": [
+        "聲音",
+        "XR/沉浸"
+      ],
+      "region": "北美",
+      "eligibility": [
+        "團體",
+        "學生/青年"
+      ],
+      "deadline": "2027-02-22",
+      "open_date": null,
+      "amount": "$30,000",
+      "fee": "",
+      "summary": "Artists with papermaking training and an MFA Applicants able to relocate to New York Artists authorized to work in the US No visa sponsorship offered",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
     },
     {
       "id": "moc-grants-0b3bb0d0",
@@ -1300,7 +1720,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": true,
       "origin": "scraper"
     },
@@ -1330,7 +1750,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1360,7 +1780,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1387,7 +1807,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1417,7 +1837,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1447,7 +1867,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1477,7 +1897,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1506,7 +1926,33 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "taipei-culture-67cefe50",
+      "key": "67cefe5012bf5197",
+      "title": "116年「花蓮縣文化局影視音製作及推廣活動」補助簡章暨相關表件",
+      "title_en": "",
+      "org": "臺北市政府文化局",
+      "source_id": "taipei-culture",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=6BC1A6E651EB5806",
+      "type": "補助",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "台灣",
+      "eligibility": [],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "免報名費",
+      "summary": "",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1530,10 +1976,62 @@
       "first_seen": "2026-12-14",
       "last_changed": "2026-12-14",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": true,
       "origin": "inbox",
       "via": "手動"
+    },
+    {
+      "id": "clab-fa7d0755",
+      "key": "fa7d07550d067b9e",
+      "title": "2027「IRCAM聲鬥陣：創作新秀進駐計畫」徵件起跑",
+      "title_en": "",
+      "org": "臺灣當代文化實驗場 C-LAB",
+      "source_id": "clab",
+      "url": "https://clab.org.tw/news/sound-off-2027-open-call",
+      "type": "徵件",
+      "fields": [
+        "科技藝術"
+      ],
+      "region": "台灣",
+      "eligibility": [],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "clab-6c3aa172",
+      "key": "6c3aa172edc7d44b",
+      "title": "2027年「CREATORS創作／研發支持計畫」徵件公告",
+      "title_en": "",
+      "org": "臺灣當代文化實驗場 C-LAB",
+      "source_id": "clab",
+      "url": "https://clab.org.tw/news/2027-creators-open-call",
+      "type": "徵件",
+      "fields": [
+        "科技藝術"
+      ],
+      "region": "台灣",
+      "eligibility": [],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
     },
     {
       "id": "clab-ffb63fc7",
@@ -1542,7 +2040,7 @@
       "title_en": "",
       "org": "臺灣當代文化實驗場 C-LAB",
       "source_id": "clab",
-      "url": "https://clab.org.tw/zh/news/future-vision-lab-2027-open-call",
+      "url": "https://clab.org.tw/news/future-vision-lab-2027-open-call",
       "type": "展演徵件",
       "fields": [
         "科技藝術"
@@ -1557,7 +2055,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1622,6 +2120,36 @@
       "origin": "scraper"
     },
     {
+      "id": "e-flux-bf09bed4",
+      "key": "bf09bed4f2e4fbd6",
+      "title": "Roxana Marcoci receives the 2026 Bega Art Prize",
+      "title_en": "",
+      "org": "e-flux announcements",
+      "source_id": "e-flux",
+      "url": "https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize",
+      "type": "獎項",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "北美",
+      "eligibility": [
+        "團體",
+        "學生/青年",
+        "限國籍"
+      ],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "Calea Circumvalațiunii 10 The curation of visibility / the intellectual style of free thinking Marcoci practices curating from within the zones of power, without allowing power to …",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
       "id": "transartists-d0eab494",
       "key": "d0eab494916ab3c1",
       "title": "The Gibbons Samuel Beckett Creative Fellow at Trinity College Dublin",
@@ -1645,7 +2173,33 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "clab-d5478da4",
+      "key": "d5478da40e4a1635",
+      "title": "「2027龐畢度IRCAM ManiFeste國際交流計畫」徵選起跑",
+      "title_en": "",
+      "org": "臺灣當代文化實驗場 C-LAB",
+      "source_id": "clab",
+      "url": "https://clab.org.tw/news/2027-ircam-manifeste-open-call",
+      "type": "徵件",
+      "fields": [
+        "科技藝術"
+      ],
+      "region": "台灣",
+      "eligibility": [],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "",
+      "summary": "",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1656,7 +2210,7 @@
       "title_en": "",
       "org": "臺灣當代文化實驗場 C-LAB",
       "source_id": "clab",
-      "url": "https://clab.org.tw/zh/news/kong-zong-in-motion-opencall",
+      "url": "https://clab.org.tw/news/kong-zong-in-motion-opencall",
       "type": "徵件",
       "fields": [
         "影像/錄像",
@@ -1672,7 +2226,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1683,7 +2237,7 @@
       "title_en": "",
       "org": "臺灣當代文化實驗場 C-LAB",
       "source_id": "clab",
-      "url": "https://clab.org.tw/zh/news/open-call-immersive-labs-in-taipei",
+      "url": "https://clab.org.tw/news/open-call-immersive-labs-in-taipei",
       "type": "徵件",
       "fields": [
         "XR/沉浸",
@@ -1699,7 +2253,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1750,7 +2304,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1774,7 +2328,7 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     },
@@ -1785,7 +2339,7 @@
       "title_en": "",
       "org": "臺灣當代文化實驗場 C-LAB",
       "source_id": "clab",
-      "url": "https://clab.org.tw/zh/news/7th-ircam-workshop-open-call",
+      "url": "https://clab.org.tw/news/7th-ircam-workshop-open-call",
       "type": "徵件",
       "fields": [
         "聲音",
@@ -1801,7 +2355,33 @@
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "enriched": false,
+      "origin": "scraper"
+    },
+    {
+      "id": "taipei-culture-b10758bf",
+      "key": "b10758bfe00c652d",
+      "title": "轉知文化部函送補助社團法人台灣技術劇場協會（簡稱TATT）研擬「藝文展演場館職業安全工作指引」及其來函供參。",
+      "title_en": "",
+      "org": "臺北市政府文化局",
+      "source_id": "taipei-culture",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=E3BF3B5D0A6998F2",
+      "type": "補助",
+      "fields": [],
+      "region": "台灣",
+      "eligibility": [
+        "團體"
+      ],
+      "deadline": null,
+      "open_date": null,
+      "amount": "",
+      "fee": "免報名費",
+      "summary": "",
+      "first_seen": "2026-12-25",
+      "last_changed": "2026-12-25",
+      "change_note": "",
+      "last_seen": "2026-12-25",
       "enriched": false,
       "origin": "scraper"
     }

@@ -1,8 +1,17 @@
 {
   "source_id": "taipei-culture",
-  "fetched_at": "2026-12-11T09:55:25Z",
-  "page_hash": "0470dc343aaddd78",
+  "fetched_at": "2026-12-25T10:41:43Z",
+  "page_hash": "e3cc9bb72e7cfc17",
   "items": [
+    {
+      "source_id": "taipei-culture",
+      "title": "★116年「臺北市年度演藝團隊徵選與獎勵計畫」至116年3月5日受理申請，歡迎踴躍投件★",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=63F36AA6E434AD08&sms=78D644F2755ACCAA&s=CF627DF23E62BFB2",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "08072eaaf47e5d35"
+    },
     {
       "source_id": "taipei-culture",
       "title": "臺北市政府文化局116年度公共藝術補助116年1月15日起受理申請",
@@ -11,6 +20,42 @@
       "snippet": "",
       "extra": {},
       "key": "f4fd4c4164510ea1"
+    },
+    {
+      "source_id": "taipei-culture",
+      "title": "轉知文化部函送補助社團法人台灣技術劇場協會（簡稱TATT）研擬「藝文展演場館職業安全工作指引」及其來函供參。",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=E3BF3B5D0A6998F2",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "b10758bfe00c652d"
+    },
+    {
+      "source_id": "taipei-culture",
+      "title": "文化部「2027Made In Taiwan-新人推薦特區」徵件至116年2月26日止",
+      "url": "https://short.moc.gov.tw/s/ux982qe",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "6a2e0e20e2c9686c"
+    },
+    {
+      "source_id": "taipei-culture",
+      "title": "116年「花蓮縣文化局影視音製作及推廣活動」補助簡章暨相關表件",
+      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=6BC1A6E651EB5806",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "67cefe5012bf5197"
+    },
+    {
+      "source_id": "taipei-culture",
+      "title": "高雄市立美術館辦理2027縫隙計畫KMFA:In-Between徵件",
+      "url": "https://culture.gov.taipei/RelData.aspx?sms=5EAAEFFFF7E20428&ParentSN=C7CBE672DC513234",
+      "date": "",
+      "snippet": "",
+      "extra": {},
+      "key": "f4bf9656eb8298be"
     },
     {
       "source_id": "taipei-culture",
@@ -47,15 +92,6 @@
       "snippet": "",
       "extra": {},
       "key": "6fda1b3c1d3b02d9"
-    },
-    {
-      "source_id": "taipei-culture",
-      "title": "國發會地方創生專案辦公室辦理116年度「地方創生青年培力工作站」補助申請案，歡迎符合申請資格之單位踴躍提出申請。",
-      "url": "https://culture.gov.taipei/News_Content.aspx?n=FCD29F5F5B71E77C&sms=5EAAEFFFF7E20428&s=5174061BD7763402",
-      "date": "",
-      "snippet": "",
-      "extra": {},
-      "key": "29e4b5d85ab36995"
     }
   ]
 }
