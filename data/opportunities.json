@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-25T18:42:07+08:00",
+  "generated_at": "2026-12-25T18:47:37+08:00",
   "sample": false,
   "items": [
+    {
+      "id": "moc-grants-c951105d",
+      "key": "c951105db9ebfd5e",
+      "title": "(115年)第48屆徵選優良電影劇本徵件須知｜徵選優良電影劇本須知",
+      "title_en": "",
+      "org": "財團法人中華民國電影事業發展基金會／台北金馬影展執行委員會",
+      "source_id": "moc-grants",
+      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6a6LpqA60zJx7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
+      "type": "獎項",
+      "fields": [
+        "影像/錄像"
+      ],
+      "region": "台灣",
+      "eligibility": [
+        "個人"
+      ],
+      "deadline": "2026-01-19",
+      "open_date": "2025-12-29",
+      "amount": "",
+      "fee": "免報名費",
+      "summary": "獎勵優秀電影劇本創作者的徵選，由金馬影展執委會受文化部補助辦理。報名期間為 2025-12-29 至 2026-01-19，已截止。",
+      "first_seen": "2026-12-11",
+      "last_changed": "2026-12-11",
+      "change_note": "",
+      "last_seen": "2026-12-25",
+      "enriched": true,
+      "origin": "scraper"
+    },
     {
       "id": "eyebeam-66728b7b",
       "key": "66728b7b866301d1",
@@ -17,20 +45,18 @@
       ],
       "region": "北美",
       "eligibility": [
-        "個人",
-        "團體",
-        "學生/青年"
+        "個人"
       ],
-      "deadline": "2026-09-28",
+      "deadline": "2026-11-15",
       "open_date": "2026-09-21",
-      "amount": "$2,000",
+      "amount": "US$2,000–5,000 stipend",
       "fee": "",
-      "summary": "This year at Eyebeam, the theme of AGENCY will guide a shared research agenda for our artists, staff, audiences, and collaborators. Applications are now open for our Virtual Reside…",
+      "summary": "Eyebeam「AGENCY」主題駐村，聚焦 AI 與自主性，分線上（US$2,000）與紐約（US$5,000）兩組，提供導師與技術支援。僅限個人、非全職學生；兩組截止日（10/11、11/15）均已過。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -151,64 +177,6 @@
       "change_note": "",
       "last_seen": "2026-12-15",
       "enriched": true,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-051df344",
-      "key": "051df344d8f722b0",
-      "title": "(116年)電影人才培訓輔導要點(116年適用)｜電影人才培訓輔導要點_個人",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnptN4oUV0w4eHVvOaib48Hqc7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體"
-      ],
-      "deadline": "2026-12-15",
-      "open_date": "2026-11-15",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為鼓勵辦理電影人才培訓活動，以提升電影人才素質及技術水準，特訂定本要點。 (二)開放參與電影片前製、攝製、後製、發行實習活動。 (三)邀請國外電影專業人士來臺進行國產電影片技術指導。 (四)參加海外電影專業機構、製作公司或大學主辦之電影專業培訓、實習等活動。 *請留意要點已於1150728修正發布，務必請詳閱要點。",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-eb112b12",
-      "key": "eb112b12cc2651d0",
-      "title": "(116年)電影人才培訓輔導要點(116年適用)｜電影人才培訓輔導要點_團體",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnptN4oUV0w4eHVvOaib48Hqc7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體"
-      ],
-      "deadline": "2026-12-15",
-      "open_date": "2026-11-15",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為鼓勵辦理電影人才培訓活動，以提升電影人才素質及技術水準，特訂定本要點。 (二)開放參與電影片前製、攝製、後製、發行實習活動。 (三)邀請國外電影專業人士來臺進行國產電影片技術指導。 (四)參加海外電影專業機構、製作公司或大學主辦之電影專業培訓、實習等活動。 *請留意要點已於1150728修正發布，務必請詳閱要點。",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
       "origin": "scraper"
     },
     {
@@ -508,30 +476,28 @@
       "key": "9caa11f088c42668",
       "title": "CICA Contemporary Art Solo Show Series Spring 2027",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "CICA Museum",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/R5oPIUxHSr6Y5dxkTPyG6",
-      "type": "駐村",
+      "type": "展演徵件",
       "fields": [
         "新媒體",
-        "影像/錄像",
-        "聲音",
-        "互動/裝置"
+        "影像/錄像"
       ],
-      "region": "亞洲",
+      "region": "全球/線上",
       "eligibility": [
-        "團體"
+        "個人"
       ],
       "deadline": "2026-12-26",
       "open_date": null,
       "amount": "",
       "fee": "需報名費",
-      "summary": "Artists seeking a solo exhibition Artists working across any visual medium Applicants comfortable paying entry fees One-week solo show, roughly 44 m²",
+      "summary": "面向全球藝術家的個展系列徵件，類別含繪畫、攝影、雕塑裝置、行為與影像／新媒體。入選者可在約 44 平方公尺空間辦一週個展，並收錄於電子書 CICA Art Now 2027；需繳報名費。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -539,7 +505,7 @@
       "key": "3ecde0e3064f31a7",
       "title": "Exhibition in Madrid, Spain",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Visual Art Group",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80",
       "type": "展演徵件",
@@ -551,20 +517,18 @@
       ],
       "region": "歐洲",
       "eligibility": [
-        "團體",
-        "限國籍",
         "不限"
       ],
       "deadline": "2026-12-27",
       "open_date": null,
       "amount": "",
       "fee": "免報名費",
-      "summary": "Artists working in any medium Artists seeking international exhibition exposure Photographers and visual creators No application fee to submit Open to all nationalities and discipl…",
+      "summary": "西班牙馬德里國際聯展徵件，不限媒材、風格與國籍。入選者在馬德里展場展出，獲官網與社群曝光及展覽攝影；參展可能費用未說明。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -572,7 +536,7 @@
       "key": "01805837ddaeaff4",
       "title": "Open Call for Photographers — Visual Poetry Journal",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Visual Poetry Journal",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
       "type": "徵件",
@@ -580,21 +544,20 @@
         "影像/錄像",
         "聲音"
       ],
-      "region": "歐洲",
+      "region": "全球/線上",
       "eligibility": [
-        "團體",
         "不限"
       ],
       "deadline": "2026-12-27",
       "open_date": null,
       "amount": "",
       "fee": "免報名費",
-      "summary": "Photographers seeking magazine publication Artists of any nationality Photographers with a poetic visual style No payment to artists mentioned Billboard showcase only a possibility",
+      "summary": "向全球攝影師徵集作品，刊登於期刊紙本與數位版。入選者獲 PDF 樣刊、官網與 Instagram 曝光，並可能列入時代廣場看板展示；未提及酬勞。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -602,42 +565,10 @@
       "key": "7834b73410bdaf59",
       "title": "Publication in Art Magazine, Times Square billboard showcase",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Visual Art Group",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2",
-      "type": "駐村",
-      "fields": [
-        "影像/錄像",
-        "聲音",
-        "互動/裝置",
-        "跨域"
-      ],
-      "region": "歐洲",
-      "eligibility": [
-        "團體",
-        "學生/青年"
-      ],
-      "deadline": "2026-12-27",
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "Emerging visual artists seeking publication Artists of any country, 18+ Artists working in any visual medium Times Square billboard showcase optional",
-      "first_seen": "2026-12-25",
-      "last_changed": "2026-12-25",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "artconnect-336c1393",
-      "key": "336c1393c8e2e30c",
-      "title": "The Value of a Quality Human-Authored Review",
-      "title_en": "",
-      "org": "ArtConnect Opportunities",
-      "source_id": "artconnect",
-      "url": "https://www.artconnect.com/opportunity/6wIBH76LqyXOxnl4LLbi3",
-      "type": "駐村",
+      "type": "徵件",
       "fields": [
         "影像/錄像",
         "聲音",
@@ -646,18 +577,18 @@
       ],
       "region": "全球/線上",
       "eligibility": [
-        "團體"
+        "不限"
       ],
-      "deadline": "2026-12-29",
+      "deadline": "2026-12-27",
       "open_date": null,
       "amount": "",
-      "fee": "",
-      "summary": "Point Pleasant Publishing 5 out of 5 from 10 reviews Conceptual and experimental visual artists Artists seeking critical recognition Artists building exhibition applications",
+      "fee": "免報名費",
+      "summary": "面向 18 歲以上新銳視覺藝術家的雜誌徵件，不限國家與媒材。入選者刊登於紙本與數位版，可獲 PDF 樣刊，並有機會參與紐約時代廣場看板展示。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -727,10 +658,10 @@
       "key": "df84d6c1f2933adc",
       "title": "‘Vibrations Urbaines’ from 16 to 24 April 2027",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Art Field",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S",
-      "type": "駐村",
+      "type": "展演徵件",
       "fields": [
         "影像/錄像",
         "聲音"
@@ -743,68 +674,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "Artists exploring urban themes Artists seeking a Paris gallery show Apply by email by 31 December 2026 Group show 16–24 April 2027 Work must address the theme of the city",
+      "summary": "巴黎六區畫廊 2027 年 4 月 16–24 日聯展徵件，作品需呼應「城市」主題，不限媒材，以電子郵件申請。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-98e6b7bf",
-      "key": "98e6b7bfb5dd5474",
-      "title": "(115年)國外影視製作業在我國製作影視內容補助要點",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6Z3AQsjAcdZn7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "團體"
-      ],
-      "deadline": "2026-12-31",
-      "open_date": "2026-01-01",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "國外影視製作業在我國製作影視內容補助要點(1121120修正發布).pdf 國外影視製作業在我國製作影視內容補助要點英文版(1121120修正發布).pdf 電影產業組 劉小姐 02-23758368 分機1428 廣播電視產業組 李小姐 02-23758368 分機1532",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-51d57426",
-      "key": "51d57426de7a4ae3",
-      "title": "(115年)國產電影片應用數位視覺特效及虛擬製作獎助要點",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6W6IAQOJgm4E7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "團體"
-      ],
-      "deadline": "2026-12-31",
-      "open_date": "2026-01-01",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為鼓勵我國電影片製作業有效應用數位視覺特效、數位虛擬製作等技術(以下統稱數位視覺特效)產製國產電影片(以下簡稱國片)，以促進多元類型電影創意故事題材之實現與製作，豐富國片類型，提高國片製作效率與品質，並扶植實際執行國片數位視覺特效工作之我國事業，特訂定本要點。 一、申請者及獲補助獎勵(以下簡稱獎補助)者應由應用數位視覺特效製作國片之我國電影片製作業，以及受前…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -960,7 +835,7 @@
       "key": "91473cc65c126d78",
       "title": "(115年)補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點｜補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點_個人",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6WasMgzPj71E7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "補助",
@@ -970,19 +845,18 @@
       ],
       "region": "台灣",
       "eligibility": [
-        "個人",
-        "團體"
+        "個人"
       ],
       "deadline": "2026-12-31",
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點 （以下簡稱本局）為鼓勵入圍(選)或獲得國內外重要影展獎項之電影片之我國影視事業及導演，持續製作、執導電影片，特訂定本要點。 入圍(選)或獲得國內外重要影展獎項(包含影片獎、導演個人獎)之劇情短片、動畫短片、劇情長片、動畫長片、紀錄片並無下列情事者，可向申請本局補助製作下一…",
+      "summary": "補助曾入圍或獲國內外重要影展獎項的導演與影視事業，製作下一部劇情／動畫短片、長片或紀錄片。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -990,7 +864,7 @@
       "key": "efc913552c5d97c7",
       "title": "(115年)補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點｜補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點_團體",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6WasMgzPj71E7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "補助",
@@ -1000,47 +874,18 @@
       ],
       "region": "台灣",
       "eligibility": [
-        "個人",
         "團體"
       ],
       "deadline": "2026-12-31",
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "補助入圍(選)或獲國內外重要影展獎項電影片之影視事業及導演製作下一部電影片審議作業要點 （以下簡稱本局）為鼓勵入圍(選)或獲得國內外重要影展獎項之電影片之我國影視事業及導演，持續製作、執導電影片，特訂定本要點。 入圍(選)或獲得國內外重要影展獎項(包含影片獎、導演個人獎)之劇情短片、動畫短片、劇情長片、動畫長片、紀錄片並無下列情事者，可向申請本局補助製作下一…",
+      "summary": "補助曾入圍或獲國內外重要影展獎項的影視事業與導演，製作下一部劇情／動畫短片、長片或紀錄片。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-7b9eae01",
-      "key": "7b9eae01bae64be0",
-      "title": "(115年)補助國產電影片國外行銷作業要點(115年度適用）｜(115年度)補助國產電影片國外行銷作業要點",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6fOyQjGPA5TR7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "團體"
-      ],
-      "deadline": "2026-12-31",
-      "open_date": "2026-01-01",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為協助製作業及發行業參加世界重要市場展拓展國片海外市場，執行電影法第四條規定及預算書所列其他對電影事業及電影從業人員參加國際市場展相關補助事項，特訂定本要點。 以中華民國（臺灣）名義參加國際電影市場展銷售我國電影片之製作業及發行業。 依本要點申請國際電影市場展行銷補助金者，應於國際電影市場展結束次日起三十日內，檢具要點規定各款之文件，向本局提出申請；屆期未提…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1074,7 +919,7 @@
       "key": "8495c00609614888",
       "title": "(115年)電影事業及電影從業人員參加國際影展獎勵輔導執行要點(獎勵)｜電影事業及電影從業人員參加國際影展獎勵輔導執行要點_個人",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6Z9KjBeH6NmO7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "獎項",
@@ -1084,18 +929,18 @@
       "region": "台灣",
       "eligibility": [
         "個人",
-        "團體"
+        "限國籍"
       ],
       "deadline": "2026-12-31",
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "電影事業及電影從業人員參加國際影展獎勵輔導執行要點(獎勵) 依本要點申請參加國際影展獎勵輔導者，參展前(即影展前)先取得國片證明，請參照要點第九點規定。 請於期限內，成功送出申請並交付相關文件。逾期申請者，不予受理。 電影事業及電影從業人員參加國際影展獎勵輔導執行要點_個人 115/01/01 ~ 115/12/31 23:59:59",
+      "summary": "獎勵我國電影從業人員個人參加國際影展的成果；參展前須先取得國片證明。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1103,7 +948,7 @@
       "key": "9df3640e8b0a0aa0",
       "title": "(115年)電影事業及電影從業人員參加國際影展獎勵輔導執行要點(獎勵)｜電影事業及電影從業人員參加國際影展獎勵輔導執行要點_公司",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6Z9KjBeH6NmO7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "獎項",
@@ -1112,19 +957,19 @@
       ],
       "region": "台灣",
       "eligibility": [
-        "個人",
-        "團體"
+        "團體",
+        "限國籍"
       ],
       "deadline": "2026-12-31",
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "電影事業及電影從業人員參加國際影展獎勵輔導執行要點(獎勵) 依本要點申請參加國際影展獎勵輔導者，參展前(即影展前)先取得國片證明，請參照要點第九點規定。 請於期限內，成功送出申請並交付相關文件。逾期申請者，不予受理。 電影事業及電影從業人員參加國際影展獎勵輔導執行要點_個人 115/01/01 ~ 115/12/31 23:59:59",
+      "summary": "獎勵我國電影製作業參加國際影展的成果；參展前須先取得國片證明。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1132,7 +977,7 @@
       "key": "cfab0bb8285b2e31",
       "title": "(115年)電影事業及電影從業人員參加國際影展獎勵輔導執行要點(補助)｜此為個人申請之表單",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6cAQrHQlHdvn7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "補助",
@@ -1142,19 +987,18 @@
       "region": "台灣",
       "eligibility": [
         "個人",
-        "團體",
         "限國籍"
       ],
       "deadline": "2026-12-31",
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "電影事業及電影從業人員參加國際影展獎勵輔導執行要點(補助) 依本要點申請參加國際影展獎勵輔導者，參展前(即影展前)先取得國片證明，請參照要點第九點規定。 請於期限內，成功送出申請並交付相關文件。逾期申請者，不予受理。 115/01/01 ~ 115/12/31 23:59:59 N-中央政府各機關派赴大陸地區、香港及澳門出差人員生活費日支數額表.pdf",
+      "summary": "補助我國電影從業人員個人參加國際影展的相關支出；參展前須先取得國片證明。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1162,7 +1006,7 @@
       "key": "1f8832d88658d0d9",
       "title": "(115年)電影事業及電影從業人員參加國際影展獎勵輔導執行要點(補助)｜此為團體/公司行號申請之表單",
       "title_en": "",
-      "org": "文化部 電影產業組",
+      "org": "文化部 影視及流行音樂產業局",
       "source_id": "moc-grants",
       "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6cAQrHQlHdvn7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
       "type": "補助",
@@ -1171,7 +1015,6 @@
       ],
       "region": "台灣",
       "eligibility": [
-        "個人",
         "團體",
         "限國籍"
       ],
@@ -1179,12 +1022,12 @@
       "open_date": "2026-01-01",
       "amount": "",
       "fee": "免報名費",
-      "summary": "電影事業及電影從業人員參加國際影展獎勵輔導執行要點(補助) 依本要點申請參加國際影展獎勵輔導者，參展前(即影展前)先取得國片證明，請參照要點第九點規定。 請於期限內，成功送出申請並交付相關文件。逾期申請者，不予受理。 115/01/01 ~ 115/12/31 23:59:59 N-中央政府各機關派赴大陸地區、香港及澳門出差人員生活費日支數額表.pdf",
+      "summary": "補助我國電影製作業參加國際影展的相關支出；參展前須先取得國片證明。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1248,96 +1091,32 @@
       "origin": "scraper"
     },
     {
-      "id": "artconnect-d6d79dcd",
-      "key": "d6d79dcd9d0ad7d1",
-      "title": "Dancing Routes Komotini: What Remains?",
-      "title_en": "",
-      "org": "ArtConnect Opportunities",
-      "source_id": "artconnect",
-      "url": "https://www.artconnect.com/opportunity/nOBuLEXQWwUI3Oi2as2X4",
-      "type": "駐村",
-      "fields": [
-        "聲音",
-        "跨域"
-      ],
-      "region": "全球/線上",
-      "eligibility": [
-        "團體"
-      ],
-      "deadline": "2026-12-31",
-      "open_date": null,
-      "amount": "Travel covered up to 150 EUR",
-      "fee": "",
-      "summary": "Contemporary dance artists and companies Performers working in unconventional outdoor spaces Dance teachers proposing movement workshops Performances must last 10–30 minutes",
-      "first_seen": "2026-12-25",
-      "last_changed": "2026-12-25",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
       "id": "artconnect-fa4aa05e",
       "key": "fa4aa05e3786cf64",
       "title": "Georgetown Festival 2027 International Open Call",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "George Town Festival",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/mxBnDy5Yb5zwDmBbBXVks",
       "type": "展演徵件",
       "fields": [
-        "影像/錄像",
-        "聲音",
-        "互動/裝置",
         "跨域"
       ],
-      "region": "歐洲",
+      "region": "亞洲",
       "eligibility": [
-        "團體",
-        "限國籍"
+        "個人",
+        "團體"
       ],
       "deadline": "2026-12-31",
       "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "Artists and groups proposing festival programmes International collaborations across genres Practitioners engaging themes of co-existence Budget and expenditure breakdown required",
+      "amount": "提供旅費、住宿與餐食",
+      "fee": "免報名費",
+      "summary": "馬來西亞檳城喬治市藝術節 2027（8 月 6–15 日）向藝術家與團體徵集節目提案，主題為「共存」。涵蓋視覺、表演、影像等跨類型合作，並提供旅費、住宿與餐食。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "artconnect-fccbd9e1",
-      "key": "fccbd9e194942dc5",
-      "title": "Global Artist Invitation -- Showcase Your Work on International Art Marketplace (IAM)",
-      "title_en": "",
-      "org": "ArtConnect Opportunities",
-      "source_id": "artconnect",
-      "url": "https://www.artconnect.com/opportunity/NCB3a2yWOphEXsaAxkQgO",
-      "type": "駐村",
-      "fields": [
-        "影像/錄像",
-        "聲音",
-        "互動/裝置"
-      ],
-      "region": "歐洲",
-      "eligibility": [
-        "團體",
-        "學生/青年",
-        "限國籍"
-      ],
-      "deadline": "2026-12-31",
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "International Art Market (IAM) Painters, sculptors and photographers selling work Digital and multidisciplinary artists Artists seeking direct collector sales",
-      "first_seen": "2026-12-25",
-      "last_changed": "2026-12-25",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1345,14 +1124,11 @@
       "key": "abdf8222b6996fd6",
       "title": "Qiankun (乾坤) 2027 Open Call",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Association Esthétique de l'Est",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/0IC1vQeYZUKmPIcgn7oJs",
-      "type": "徵件",
+      "type": "展演徵件",
       "fields": [
-        "影像/錄像",
-        "聲音",
-        "互動/裝置",
         "跨域"
       ],
       "region": "歐洲",
@@ -1362,13 +1138,13 @@
       "deadline": "2026-12-31",
       "open_date": null,
       "amount": "",
-      "fee": "",
-      "summary": "Association Esthétique de l'Est Artists working across cultural boundaries Practices engaging identity and memory Artists able to exhibit in Paris",
+      "fee": "免報名費",
+      "summary": "巴黎文化空間展覽徵件，邀請跨文化、跨領域藝術家以身份、記憶、身體等主題重新詮釋傳統哲學。以電子郵件申請，參展條件個案商議。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1421,66 +1197,6 @@
       "amount": "",
       "fee": "免報名費",
       "summary": "：水墨、書法、篆刻、膠彩、油畫、水彩、版畫、雕塑、攝影、新媒體藝術、 一、具中華民國國籍或持有中華民國居留證之個人或團體，以團體參賽者，需有二分之一以上持有中華民國國籍或在臺居住證明。 二、參賽作品須為民國114年以後（含民國114年）之創作，且不曾參加國內公立機關（構）（學校內競賽不在此限）競賽得獎。本展覽及前述競賽並同時獲得入選以上之獎項者，視同不符參賽…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-73970714",
-      "key": "739707142ca33515",
-      "title": "(116年)文化部文化體驗內容徵選補助作業要點｜文化部文化體驗內容徵選補助作業要點_個人",
-      "title_en": "",
-      "org": "文化部 藝術發展司",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHVbi2kE/bKaA7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體",
-        "學生/青年"
-      ],
-      "deadline": "2027-01-08",
-      "open_date": "2026-12-01",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "一、本部為促進文化與教育資源整合，增加學生接觸及體驗藝文內涵機會，與教育部共同推動「文化體驗教育計畫」，特訂定本要點。 二、鼓勵藝文團隊及藝文工作者，提供引發學生對於藝文活動感知與興趣的文化體驗內容，透過由文化藝術或教育領域專業人士組成之研發中心與共創平台，協助發展及修整文化體驗內容。",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-97c0a8cd",
-      "key": "97c0a8cdaf971427",
-      "title": "(116年)文化部文化體驗內容徵選補助作業要點｜文化部文化體驗內容徵選補助作業要點_團體",
-      "title_en": "",
-      "org": "文化部 藝術發展司",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=cLrxa7TesBlN4oUV0w4eHVbi2kE/bKaA7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體",
-        "學生/青年"
-      ],
-      "deadline": "2027-01-08",
-      "open_date": "2026-12-01",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "一、本部為促進文化與教育資源整合，增加學生接觸及體驗藝文內涵機會，與教育部共同推動「文化體驗教育計畫」，特訂定本要點。 二、鼓勵藝文團隊及藝文工作者，提供引發學生對於藝文活動感知與興趣的文化體驗內容，透過由文化藝術或教育領域專業人士組成之研發中心與共創平台，協助發展及修整文化體驗內容。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
@@ -1576,35 +1292,6 @@
       "origin": "scraper"
     },
     {
-      "id": "e-flux-520b078f",
-      "key": "520b078ff35b6f54",
-      "title": "Call for applications: Japanese Artists Abroad―Support Program for International Biennales",
-      "title_en": "",
-      "org": "e-flux announcements",
-      "source_id": "e-flux",
-      "url": "https://www.e-flux.com/announcements/6788913/call-for-applications-japanese-artists-abroad-support-program-for-international-biennales",
-      "type": "徵件",
-      "fields": [
-        "互動/裝置"
-      ],
-      "region": "亞洲",
-      "eligibility": [
-        "團體",
-        "限國籍"
-      ],
-      "deadline": "2027-01-31",
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "National Center for Art Research Top row, from left: Kenjiro Katayama (Sogetsu ikebana), 2026. View of , 59th Carnegie International, 2026. evala, Ayako Tanaka,",
-      "first_seen": "2026-12-25",
-      "last_changed": "2026-12-25",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
       "id": "transartists-243811f5",
       "key": "243811f5e4249368",
       "title": "Re:Create Europe Residencies 2027 ‘Recovery from War and Aggression’",
@@ -1668,29 +1355,28 @@
       "key": "8df259d672f28247",
       "title": "West Bay View Foundation Fellowship 2027",
       "title_en": "",
-      "org": "ArtConnect Opportunities",
+      "org": "Dieu Donné",
       "source_id": "artconnect",
       "url": "https://www.artconnect.com/opportunity/r6ecS1WI9hGvlpsZrPDhM",
-      "type": "補助",
+      "type": "駐村",
       "fields": [
         "聲音",
         "XR/沉浸"
       ],
       "region": "北美",
       "eligibility": [
-        "團體",
-        "學生/青年"
+        "個人"
       ],
       "deadline": "2027-02-22",
       "open_date": null,
-      "amount": "$30,000",
+      "amount": "US$30,000 stipend",
       "fee": "",
-      "summary": "Artists with papermaking training and an MFA Applicants able to relocate to New York Artists authorized to work in the US No visa sponsorship offered",
+      "summary": "為期六個月、全職駐點紐約 Dieu Donné 造紙工作室的版畫／造紙藝術家獎助，需具造紙訓練與 MFA。提供 US$30,000 生活津貼、駐地導師指導與一週專屬工作室使用。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1722,66 +1408,6 @@
       "change_note": "",
       "last_seen": "2026-12-25",
       "enriched": true,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-da35b6cf",
-      "key": "da35b6cf802a3793",
-      "title": "(116年)文化部補助文化團體及個人從事文化交流活動處理要點｜專案補助-表演藝術國際經紀合作補助_個人",
-      "title_en": "",
-      "org": "文化部 文化交流司",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=hIftoXD6fphN4oUV0w4eHXOCBftQhWqx7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體",
-        "限國籍"
-      ],
-      "deadline": "2027-03-08",
-      "open_date": "2026-12-07",
-      "amount": "【補助額度】每案以新臺幣三百五十萬元為上限。",
-      "fee": "免報名費",
-      "summary": "文化部為鼓勵民間團體、個人參與或協力推辦文化交流活動，特訂定本要點。 １、具中華民國國籍，且具有文化相關學識、經驗之個人。 ２、依中華民國法律設立登記或經政府立案，且從事與文化相關事務之法人、團體、機關（構）。 以赴國外、大陸地區或香港、澳門辦理表演、視覺、文學、動漫、影視音、文創等國際文化交流活動或薦邀外籍特定區域之人士來臺文化交流合作，及其他依本部認定之…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-b7e7e007",
-      "key": "b7e7e0070b5f5953",
-      "title": "(116年)文化部補助文化團體及個人從事文化交流活動處理要點｜專案補助-表演藝術國際經紀合作補助_團體",
-      "title_en": "",
-      "org": "文化部 文化交流司",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=hIftoXD6fphN4oUV0w4eHXOCBftQhWqx7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體",
-        "限國籍"
-      ],
-      "deadline": "2027-03-08",
-      "open_date": "2026-12-07",
-      "amount": "【補助額度】每案以新臺幣三百五十萬元為上限。",
-      "fee": "免報名費",
-      "summary": "文化部為鼓勵民間團體、個人參與或協力推辦文化交流活動，特訂定本要點。 １、具中華民國國籍，且具有文化相關學識、經驗之個人。 ２、依中華民國法律設立登記或經政府立案，且從事與文化相關事務之法人、團體、機關（構）。 以赴國外、大陸地區或香港、澳門辦理表演、視覺、文學、動漫、影視音、文創等國際文化交流活動或薦邀外籍特定區域之人士來臺文化交流合作，及其他依本部認定之…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
       "origin": "scraper"
     },
     {
@@ -1826,19 +1452,18 @@
       "region": "台灣",
       "eligibility": [
         "個人",
-        "團體",
         "限國籍"
       ],
       "deadline": "2027-12-31",
       "open_date": "2026-11-01",
-      "amount": "【補助額度】每案以新臺幣三百五十萬元為上限。",
+      "amount": "每案最高 NT$3,500,000",
       "fee": "免報名費",
-      "summary": "文化部為鼓勵民間團體、個人參與或協力推辦文化交流活動，特訂定本要點。 １、具中華民國國籍，且具有文化相關學識、經驗之個人。 ２、依中華民國法律設立登記或經政府立案，且從事與文化相關事務之法人、團體、機關（構）。 以赴國外、大陸地區或香港、澳門辦理表演、視覺、文學、動漫、影視音、文創等國際文化交流活動或薦邀外籍特定區域之人士來臺文化交流合作，及其他依本部認定之…",
+      "summary": "補助具中華民國國籍的文化工作者赴海外辦理表演、視覺、影視音等國際文化交流，或邀請外籍人士來臺交流。全年受理，須於活動開始前兩個月申請。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1855,79 +1480,19 @@
       ],
       "region": "台灣",
       "eligibility": [
-        "個人",
         "團體",
         "限國籍"
       ],
       "deadline": "2027-12-31",
       "open_date": "2026-11-01",
-      "amount": "【補助額度】每案以新臺幣三百五十萬元為上限。",
+      "amount": "每案最高 NT$3,500,000",
       "fee": "免報名費",
-      "summary": "文化部為鼓勵民間團體、個人參與或協力推辦文化交流活動，特訂定本要點。 １、具中華民國國籍，且具有文化相關學識、經驗之個人。 ２、依中華民國法律設立登記或經政府立案，且從事與文化相關事務之法人、團體、機關（構）。 以赴國外、大陸地區或香港、澳門辦理表演、視覺、文學、動漫、影視音、文創等國際文化交流活動或薦邀外籍特定區域之人士來臺文化交流合作，及其他依本部認定之…",
+      "summary": "補助依法登記的文化團體赴海外辦理表演、視覺、影視音等國際文化交流，或邀請外籍人士來臺交流。全年受理，須於活動開始前兩個月申請。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-bc0fa6c6",
-      "key": "bc0fa6c62f68fa07",
-      "title": "(116年)文化部補助文化團體及個人從事文化交流活動處理要點｜文化部補助文化團體及個人從事文化交流活動處理要點(非專案補助項目)_縣市政府",
-      "title_en": "",
-      "org": "文化部 文化交流司",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=hIftoXD6fphN4oUV0w4eHXOCBftQhWqx7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "補助",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體",
-        "限國籍"
-      ],
-      "deadline": "2027-12-31",
-      "open_date": "2026-11-01",
-      "amount": "【補助額度】每案以新臺幣三百五十萬元為上限。",
-      "fee": "免報名費",
-      "summary": "文化部為鼓勵民間團體、個人參與或協力推辦文化交流活動，特訂定本要點。 １、具中華民國國籍，且具有文化相關學識、經驗之個人。 ２、依中華民國法律設立登記或經政府立案，且從事與文化相關事務之法人、團體、機關（構）。 以赴國外、大陸地區或香港、澳門辦理表演、視覺、文學、動漫、影視音、文創等國際文化交流活動或薦邀外籍特定區域之人士來臺文化交流合作，及其他依本部認定之…",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
-      "id": "moc-grants-c951105d",
-      "key": "c951105db9ebfd5e",
-      "title": "(115年)第48屆徵選優良電影劇本徵件須知｜徵選優良電影劇本須知",
-      "title_en": "",
-      "org": "文化部 電影產業組",
-      "source_id": "moc-grants",
-      "url": "https://grants.moc.gov.tw/Web/PointDetail.jsp?__viewstate=nfztlCvvnpugRsrb7EaY6a6LpqA60zJx7oJCOHz4L408lIe/efs7z+WTtc3mBJBkYvZhpy/Mg9Q=",
-      "type": "徵件",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "台灣",
-      "eligibility": [
-        "個人",
-        "團體"
-      ],
-      "deadline": null,
-      "open_date": "2025-12-29",
-      "amount": "",
-      "fee": "免報名費",
-      "summary": "為豐富我國電影劇作內涵，並獎勵優秀電影劇本之創作者，鼓勵編劇人才持續創作，財團法人中華民國電影事業發展基金會／台北金馬影展執行委員會受補助辦理本徵選活動，並訂定本徵件須知。 報名網址：https://ghsa.org.tw/esa/",
-      "first_seen": "2026-12-11",
-      "last_changed": "2026-12-11",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -1989,9 +1554,9 @@
       "org": "臺灣當代文化實驗場 C-LAB",
       "source_id": "clab",
       "url": "https://clab.org.tw/news/sound-off-2027-open-call",
-      "type": "徵件",
+      "type": "駐村",
       "fields": [
-        "科技藝術"
+        "聲音"
       ],
       "region": "台灣",
       "eligibility": [],
@@ -1999,12 +1564,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告 2027 IRCAM 聲鬥陣創作新秀進駐計畫開始徵件，細節請見官方公告。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2025,12 +1590,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告 2027 年 CREATORS 創作／研發支持計畫徵件，細節請見官方公告。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2051,12 +1616,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告 FUTURE VISION LAB 2027 年展演計畫開放徵件，細節請見官方公告。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2120,36 +1685,6 @@
       "origin": "scraper"
     },
     {
-      "id": "e-flux-bf09bed4",
-      "key": "bf09bed4f2e4fbd6",
-      "title": "Roxana Marcoci receives the 2026 Bega Art Prize",
-      "title_en": "",
-      "org": "e-flux announcements",
-      "source_id": "e-flux",
-      "url": "https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize",
-      "type": "獎項",
-      "fields": [
-        "影像/錄像"
-      ],
-      "region": "北美",
-      "eligibility": [
-        "團體",
-        "學生/青年",
-        "限國籍"
-      ],
-      "deadline": null,
-      "open_date": null,
-      "amount": "",
-      "fee": "",
-      "summary": "Calea Circumvalațiunii 10 The curation of visibility / the intellectual style of free thinking Marcoci practices curating from within the zones of power, without allowing power to …",
-      "first_seen": "2026-12-25",
-      "last_changed": "2026-12-25",
-      "change_note": "",
-      "last_seen": "2026-12-25",
-      "enriched": false,
-      "origin": "scraper"
-    },
-    {
       "id": "transartists-d0eab494",
       "key": "d0eab494916ab3c1",
       "title": "The Gibbons Samuel Beckett Creative Fellow at Trinity College Dublin",
@@ -2195,12 +1730,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告 2027 龐畢度 IRCAM ManiFeste 國際交流計畫開始徵選，細節請見官方公告。",
       "first_seen": "2026-12-25",
       "last_changed": "2026-12-25",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2213,8 +1748,7 @@
       "url": "https://clab.org.tw/news/kong-zong-in-motion-opencall",
       "type": "徵件",
       "fields": [
-        "影像/錄像",
-        "科技藝術"
+        "影像/錄像"
       ],
       "region": "台灣",
       "eligibility": [],
@@ -2222,12 +1756,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告 2026「空總限動光廊」影像創作徵件，細節請見官方公告。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2240,8 +1774,7 @@
       "url": "https://clab.org.tw/news/open-call-immersive-labs-in-taipei",
       "type": "徵件",
       "fields": [
-        "XR/沉浸",
-        "科技藝術"
+        "XR/沉浸"
       ],
       "region": "台灣",
       "eligibility": [],
@@ -2249,12 +1782,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "C-LAB 公告沉浸式實驗室國際共創工作營徵選，細節請見官方公告。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
@@ -2342,8 +1875,7 @@
       "url": "https://clab.org.tw/news/7th-ircam-workshop-open-call",
       "type": "徵件",
       "fields": [
-        "聲音",
-        "科技藝術"
+        "聲音"
       ],
       "region": "台灣",
       "eligibility": [],
@@ -2351,12 +1883,12 @@
       "open_date": null,
       "amount": "",
       "fee": "",
-      "summary": "",
+      "summary": "臺灣聲響實驗室與法國 IRCAM 合辦第七屆 IRCAM 工作坊，開始徵選學員，細節請見官方公告。",
       "first_seen": "2026-12-11",
       "last_changed": "2026-12-11",
       "change_note": "",
       "last_seen": "2026-12-25",
-      "enriched": false,
+      "enriched": true,
       "origin": "scraper"
     },
     {
