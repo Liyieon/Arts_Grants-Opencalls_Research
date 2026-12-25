@@ -1,10 +1,10 @@
 # Weekly update: scrape list pages, rule-extract, AI pass (Claude Code, subscription), rebuild, commit.
-# Monday 00:00 UTC = 08:00 Taiwan. Also runnable by hand (Actions tab → weekly → Run workflow).
+# Sunday 23:17 UTC = Monday 07:17 Taiwan (off the hour: GitHub delays on-the-hour schedules most). Also runnable by hand (Actions tab → weekly → Run workflow).
 name: weekly
 
 on:
   schedule:
-    - cron: "0 0 * * 1"
+    - cron: "17 23 * * 0"
   workflow_dispatch:
     inputs:
       ai_items:
@@ -41,12 +41,15 @@ jobs:
       - name: Rule extraction and diff
         run: python -m scraper.build
 
-      - name: Commit rule results (local)
+      # Pushed before the AI step, so nothing that goes wrong there can hold back the week's data.
+      - name: Commit and push rule results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add data
           git commit -q -m "weekly update $(date -u +%F)" || true
+          git pull --rebase
+          git push
 
       # AI layer. Detail-page text is untrusted, so Claude gets file tools only (no shell, no web),
       # and anything it changes outside data/ai/ is discarded in the next step.
@@ -69,8 +72,16 @@ jobs:
           git checkout -- . ':!data/ai'
           git clean -fdq -- . ':!data/ai'
 
+      # claude-code-action replaces the checkout credentials with its own token and revokes it when done,
+      # so git needs this job's token (and bot name) back before it can push.
       - name: Merge AI results and push
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           python -m scraper.build --no-fetch
           git add data
           git commit -q -m "AI enrichment $(date -u +%F)" || true

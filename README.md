@@ -80,7 +80,7 @@ py -m venv .venv
 
 | 工作流程 | 何時跑 | 做什麼 |
 |---|---|---|
-| `weekly.yml` | 每週一 08:00（台灣），或在 Actions 頁手動 Run | 爬取 → 規則整理 → Claude Code 校對（最多 40 筆）→ 合併 → commit |
+| `weekly.yml` | 每週一約 07:17（台灣，GitHub 可能延遲數小時），或在 Actions 頁手動 Run | 爬取 → 規則整理 → Claude Code 校對（最多 40 筆）→ 合併 → commit |
 | `submissions.yml` | 每小時，或網站有人送出後立刻（後台設了 `GH_TOKEN`） | 讀試算表「人工提交」→ 檢查欄位 → 寫入 `data/inbox/` → 重建 → commit → 觸發部署；沒變動就什麼都不做 |
 | `inbox.yml` | 有人用 GitHub Issue 表單提交（備用管道，只收協作者） | 檢查欄位 → 收錄 → 回覆並關閉 Issue；格式錯會留言請對方修改 |
 | `deploy.yml` | main 有更新，或 weekly / inbox 跑完，或 submissions 推送後 | 把網站與資料發布到 GitHub Pages，再通知試算表刷新 |
@@ -196,6 +196,6 @@ index.html                  導向 site/
 1. ✅ 骨架：結構、來源清單、範例資料、篩選網站
 2. ✅ RSS / HTML 爬取，跑通 5 個代表來源（文化部、國藝會、TransArtists、ArtConnect、Ars Electronica）
 3. ✅ 規則式整理 + Claude Code（訂閱）校對層、變更偵測、changelog
-4. ✅ GitHub Actions 每週一 08:00（台灣）排程、Issue 表單、Pages 部署
+4. ✅ GitHub Actions 每週一早上（台灣）排程、Issue 表單、Pages 部署
 5. IG Graph API（Business Discovery）；查證 Meta Model API 是否開放 `content_search`
 6. 擴充完整來源、README 補 Muse 提問範本
